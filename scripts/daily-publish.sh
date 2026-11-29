@@ -641,10 +641,19 @@ LAST_ATTEMPT_REASON=""
 # work, not runaways. Raised to 10.00: ~2x the current single-briefing spend, which
 # comfortably covers a 2–3 briefing day while still catching a genuinely runaway
 # agent. The 30-min PUBLISH_TIMEOUT is the orthogonal wall-clock backstop.
+#
+# --model/--effort are pinned on purpose. With no --model, `claude -p` takes the
+# machine default from ~/.claude/settings.json, which was "fable[1m]" until
+# 2026-11-28, so every publish through 2026-11-27 ran on Fable at ~$3-12 a run.
+# Pinning keeps a change to the machine default (a /model in any session rewrites
+# it) from moving this job. Mike, 2026-11-29: "Can we reduce that to opus medium
+# at least?"
 run_publish() {
   set +e
   : > "$ATTEMPT_OUT"
   timeout -k 30 "$PUBLISH_TIMEOUT" claude -p \
+    --model opus \
+    --effort medium \
     --dangerously-skip-permissions \
     --verbose \
     --max-budget-usd 10.00 \

@@ -102,7 +102,7 @@ related_briefings:
 
 *Opinion. Mike Dion runs Kratom News Today.*
 
-[Drink Yum](https://drinkyum.com) is a Miami company that makes a flavored kratom extract shot, sold in 30 ml and 14 ml bottles in Bubble Gum and Tropical Breeze. The shot is built around mitragynine, the main alkaloid in kratom leaf. Drink Yum aims to keep 7-hydroxymitragynine (7-OH) in every batch below what its lab can measure, and posts results by lot. The DEA's proposed 7-OH rule would judge products by those same two numbers.
+[Drink Yum](https://drinkyum.com) is a Miami company that makes a flavored kratom extract shot, sold in 30 ml and 14 ml bottles in Bubble Gum and Tropical Breeze. The shot is built around mitragynine, the main alkaloid in kratom leaf. Drink Yum aims to keep the amount of 7-hydroxymitragynine (7-OH) in every batch below what its lab can measure, and posts results by lot. The DEA's proposed rule on concentrated 7-OH would judge products by the amount of 7-OH in them and by its ratio to mitragynine, the same two numbers.
 
 ## Two kinds of 7-OH
 
@@ -124,13 +124,13 @@ A lab figure like this is an amount. It says how much 7-OH the shot holds, and s
 
 Ivan was plain that he isn't the chemist. Asked whether there are techniques that keep 7-OH low, he said he couldn't explain how it's removed because "it's just not my area of expertise." What he could describe was the routine. "We have to lab test every batch," he said, and for each barrel the aim is to get 7-OH "below level of quantification."
 
-He gave two reasons for building the shot around mitragynine. The first was taste. "The whole concept of Drink Yum was always just about the flavor," he said, and with leaf it was too hard to get the taste right: "the only way to get the taste right was with extract." The second was 7-OH itself. "There's so much conflict going on with 7-OH," he said, "and frankly it's just not the type of product that we want to sell."
+He gave two reasons for building the shot around mitragynine. The first was taste. "The whole concept of Drink Yum was always just about the flavor," he said, and with leaf it was too hard to get the taste right: "the only way to get the taste right was with extract." The second was concentrated 7-OH, as he used the term. "There's so much conflict going on with 7-OH," he said, "and frankly it's just not the type of product that we want to sell."
 
 ## What the proposed rule measures: amount, not origin
 
 On October 14 the DEA published a notice of intent (91 FR 65370) to temporarily place 7-OH and mitragynine pseudoindoxyl in Schedule I above a set threshold. A product would be covered if it holds more than 1 mg of 7-OH per gram, for solids, or per milliliter, for liquids. It would also be covered if the mass of mitragynine divided by the mass of 7-OH comes out under 100, whatever the concentration. The same two tests apply to mitragynine pseudoindoxyl, and to the two substances combined when a product has both.
 
-The tests sort products by how much 7-OH they hold. Leaf-level 7-OH sits below both lines by design, according to the Justice Department's account of why HHS set them. Concentrated 7-OH sits above them. The notice does not ask where a product's 7-OH came from.
+The tests sort products by how much 7-OH they hold. Leaf-level 7-OH sits below both lines by design, according to the Justice Department's account of why HHS set them. Concentrated 7-OH sits above them. The notice does not ask whether a product's 7-OH, leaf-level or concentrated, was made in a lab or taken from the leaf.
 
 [That notice](/briefings/hhs-dea-new-7oh-mgpi-threshold-1-mg-per-gram-100-to-1-mitragynine-ratio-withdraw-july-notice-kennedy-christine-blanche-aka-litigation-resolved-federal-register-october-14/) replaced the July 6 version (91 FR 40917), which the DEA withdrew when it published the new one. The July version had its own test for botanical material. The October notice applies the same two numbers to everything it covers.
 
@@ -148,7 +148,7 @@ On November 20 the 7-HOPE Alliance said it had filed [two petitions](/briefings/
 
 ## "Natural leaf derived" is not the same as leaf-level
 
-Ivan was clear about where Drink Yum's 7-OH comes from. Asked about synthetic 7-OH, he said, "I'm not familiar with it, frankly. I see something like synthetic 7-OH and, to me, it looks a little scary." Then: "Ours isn't synthetic. Ours is natural leaf derived."
+Ivan was clear about where the 7-OH in Drink Yum's shot comes from. Asked about synthetic 7-OH, he said, "I'm not familiar with it, frankly. I see something like synthetic 7-OH and, to me, it looks a little scary." Then: "Ours isn't synthetic. Ours is natural leaf derived."
 
 Those are two separate claims, and a reader can mistake one for the other. "Leaf derived" describes the raw material: the shot is an extract made from kratom leaf. "Leaf-level" describes an amount: the trace 7-OH a leaf holds by itself. An extract is leaf derived, and it can still carry concentrated 7-OH if the process raises the 7-OH above leaf levels. Drink Yum's lab figure is what speaks to the amount, and Ivan's description speaks to the origin.
 

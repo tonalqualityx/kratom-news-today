@@ -130,7 +130,7 @@ He gave two reasons for building the shot around mitragynine. The first was tast
 
 On October 14 the DEA published a notice of intent (91 FR 65370) to temporarily place 7-OH and mitragynine pseudoindoxyl in Schedule I above a set threshold. A product would be covered if it holds more than 1 mg of 7-OH per gram, for solids, or per milliliter, for liquids. It would also be covered if the mass of mitragynine divided by the mass of 7-OH comes out under 100, whatever the concentration. The same two tests apply to mitragynine pseudoindoxyl, and to the two substances combined when a product has both.
 
-The tests sort products by how much 7-OH they hold. Leaf-level 7-OH sits below both lines by design, according to the Justice Department's account of why HHS set them. Concentrated 7-OH sits above them. The notice does not ask whether a product's 7-OH, leaf-level or concentrated, was made in a lab or taken from the leaf.
+The tests sort products by how much 7-OH they hold. Leaf-level 7-OH sits below both lines by design, according to the Justice Department's account of why HHS set them. Concentrated 7-OH sits above them. The notice does not ask whether the 7-OH in a product was made in a lab or taken from the leaf. It asks how much is there.
 
 [That notice](/briefings/hhs-dea-new-7oh-mgpi-threshold-1-mg-per-gram-100-to-1-mitragynine-ratio-withdraw-july-notice-kennedy-christine-blanche-aka-litigation-resolved-federal-register-october-14/) replaced the July 6 version (91 FR 40917), which the DEA withdrew when it published the new one. The July version had its own test for botanical material. The October notice applies the same two numbers to everything it covers.
 

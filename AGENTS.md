@@ -45,6 +45,7 @@ A push to `main` builds and deploys through `.github/workflows/deploy.yml`: vali
 - A briefing edit that changes the story gets an update note: `{% update date="..." %}text{% endupdate %}`, plus `date_modified` in the frontmatter.
 - `src/assets/styles.css` and the files in `src/assets/js/` are bundled and hashed by `.eleventy.js` (`ASSET_ENTRIES`). A new top-level CSS or JS file must be added there or it is not emitted under a hashed name.
 - Outbound herbapumps.com links get their `utm_*` parameters from `lib/utm-links.js` at build time; hand-written ones are replaced.
+- The `adImg` shortcode in `.eleventy.js` is synchronous on purpose. Nunjucks does not keep output order for an async shortcode inside a for loop or an include, so an async one moves the in-feed ad out of the briefing list. Keep shortcodes used in templates synchronous.
 - Cache rules (`_site/.htaccess`) are written by `.eleventy.js` at build, not kept as a file in the repo.
 - `agent-docs/` is build history, written before the rollout. `agent-docs/publishing-workflow.md`, `agent-docs/editorial-rules.md`, `agent-docs/seo-spec.md` and `agent-docs/site-overview.md` still describe the process, rules and purpose and can be read for background. `agent-docs/build-process.md`, `agent-docs/templates.md`, `agent-docs/components.md`, `agent-docs/knt-prelaunch-checklist.md` and `agent-docs/deploy-liveness-gate-plan.md` are history: their file trees and layout paths predate the move to the organisms folder. `agent-docs/research/` holds one-off research files.
 

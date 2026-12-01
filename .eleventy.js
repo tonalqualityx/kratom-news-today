@@ -291,19 +291,31 @@ module.exports = function (eleventyConfig) {
   // Responsive ad images: generate width variants + srcset at build time so a
   // phone pulls a ~200px image instead of the full-size one. Source lives in
   // src/assets/ads/<file>; variants are written hashed into _site/assets/ads/.
+  //
+  // Synchronous on purpose: Nunjucks does not keep output order for an async
+  // shortcode inside a for loop or an include, so an async adImg pushed the
+  // in-feed ad out of the briefing list. The markup comes from statsSync; the
+  // files are written by the async Image() call, awaited in eleventy.after.
   // ---------------------------------------------------------------------------
-  eleventyConfig.addNunjucksAsyncShortcode("adImg", async function (file, alt, opts) {
+  const pendingAdImages = [];
+  eleventyConfig.addShortcode("adImg", function (file, alt, opts) {
     opts = opts || {};
-    const metadata = await Image(path.join("src/assets/ads", file), {
+    const src = path.join("src/assets/ads", file);
+    const imgOptions = {
       widths: opts.widths || [200, 400, 600, 900],
       formats: ["webp"],
       outputDir: "_site/assets/ads/",
       urlPath: "/assets/ads/",
-    });
+    };
+    pendingAdImages.push(Image(src, imgOptions));
+    const metadata = Image.statsSync(src, imgOptions);
     const attrs = { alt: alt || "", sizes: opts.sizes || "100vw", loading: opts.loading || "lazy", decoding: "async" };
     if (opts.class) attrs.class = opts.class;
     if (opts.fetchpriority) attrs.fetchpriority = opts.fetchpriority;
     return Image.generateHTML(metadata, attrs);
+  });
+  eleventyConfig.on("eleventy.after", async () => {
+    await Promise.all(pendingAdImages.splice(0));
   });
 
   // ---------------------------------------------------------------------------

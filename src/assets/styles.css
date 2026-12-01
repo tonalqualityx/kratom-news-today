@@ -164,7 +164,7 @@ hr {
   padding: 0 var(--space-6);
 }
 
-#main-content {
+#main {
   max-width: var(--max-width);
   margin: 0 auto;
   padding: var(--space-8) var(--space-6);
@@ -200,14 +200,14 @@ hr {
 }
 
 @media (min-width: 900px) {
-  #main-content:has(.home-featured) {
+  #main:has(.home-featured) {
     display: grid;
     grid-template-columns: 1fr var(--sidebar-width);
     gap: var(--space-12);
   }
 
-  #main-content:has(.home-featured) > .ad-slot-header,
-  #main-content:has(.home-featured) > .ad-slot-footer {
+  #main:has(.home-featured) > .ad-slot-header,
+  #main:has(.home-featured) > .ad-slot-footer {
     grid-column: 1 / -1;
   }
 
@@ -1183,7 +1183,7 @@ hr {
     --text-4xl: 2.125rem;    /* 34px */
   }
 
-  #main-content {
+  #main {
     padding: var(--space-6) var(--space-4);
   }
 
@@ -1222,4 +1222,26 @@ hr {
   html {
     scroll-behavior: auto;
   }
+}
+
+/* Skip link: first focusable element; visible on keyboard focus only */
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: 0;
+  z-index: 1000;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-accent);
+  color: var(--color-white);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-120%);
+}
+
+.skip-link:focus {
+  transform: translateY(var(--space-2));
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
 }

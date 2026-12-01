@@ -1,0 +1,20 @@
+{
+  "site_type": "eleventy",
+  "slug": "kratom-news-today",
+  "content_dir": "content",
+  "output_dir": "_site",
+  "image_dir": "src/assets",
+  "domains": {
+    "prod": "kratomnewstoday.com",
+    "staging": "none"
+  },
+  "deploy": {
+    "target": "cloudways",
+    "method": "github-actions-rsync",
+    "pages_project": "none",
+    "branch_env": {
+      "prod": "main"
+    },
+    "notes": "GitHub Actions (.github/workflows/deploy.yml) builds on push to main and on a daily 15:00 UTC cron, then rsyncs _site/ to Cloudways and purges the Varnish and Cloudflare caches. No Cloudflare Pages project and no staging branch. The Herald daily publish commits briefings to content/ at the repo root."
+  }
+}

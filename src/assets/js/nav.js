@@ -1,7 +1,7 @@
 // Mobile navigation toggle
 (function () {
   var toggle = document.querySelector('.nav-toggle');
-  var menu = document.getElementById('nav-menu');
+  var menu = document.getElementById('nav-panel');
   if (!toggle || !menu) return;
 
   toggle.addEventListener('click', function () {

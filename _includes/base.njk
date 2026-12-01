@@ -71,15 +71,17 @@
   {% block head %}{% endblock %}
 </head>
 <body>
-  {% include "partials/header.njk" %}
+  <a href="#main" class="skip-link">Skip to content</a>
 
-  <main id="main-content">
+  {% include "organisms/site-header.njk" %}
+
+  <main id="main">
     {% block content %}
       {{ content | safe }}
     {% endblock %}
   </main>
 
-  {% include "partials/footer.njk" %}
+  {% include "organisms/site-footer.njk" %}
 
   <script src="{{ asset.nav }}" defer></script>
   <script src="{{ asset.newsletter }}" defer></script>

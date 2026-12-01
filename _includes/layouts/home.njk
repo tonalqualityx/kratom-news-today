@@ -1,5 +1,5 @@
 ---
-layout: layouts/base.njk
+layout: base.njk
 ---
 
 {% block content %}
@@ -41,7 +41,7 @@ layout: layouts/base.njk
 <aside class="home-sidebar">
   {% include "components/newsletter-signup.njk" %}
 
-  <nav class="beat-nav">
+  <nav class="beat-nav" aria-label="Browse by beat">
     <h3>Browse by Beat</h3>
     <ul>
       {% for beat in site.beats %}

@@ -326,6 +326,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.ignores.add("knt-herald/**");
   eleventyConfig.ignores.add("lurker/**");
   eleventyConfig.ignores.add("README.md");
+  eleventyConfig.ignores.add("AGENTS.md");
+  eleventyConfig.ignores.add("CLAUDE.md");
+  eleventyConfig.ignores.add("content/AGENTS.md");
   eleventyConfig.ignores.add("research.md");
   eleventyConfig.ignores.add("voice.md");
   eleventyConfig.ignores.add("rules.md");

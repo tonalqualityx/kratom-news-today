@@ -14,7 +14,7 @@ Follows the Bedrock conventions: `~/.claude/skills/wright/references/bedrock-con
 
 ## Layout
 
-- `content/briefings/`: the daily briefings. Written by the Herald daily publish. See `content/AGENTS.md` before editing here.
+- `content/briefings/`: the daily briefings. Herald researches and triages; each story is written and reviewed through Troubador (client folder `/home/mike/Documents/Troubador/clients/kratom-news-today/`, one post folder per briefing). See `content/AGENTS.md` before editing here.
 - `content/reports/` and `content/industry-perspective/`: hand-published reports and interviews. `content/opinions/` holds only `content/opinions/opinions.json`.
 - `src/`: pages, beat pages, feeds, sitemaps and `src/assets` (copied to /assets).
 - `_includes/organisms/`: header and footer. `_includes/layouts/`: one layout per page type, reached through the aliases in `.eleventy.js`.
@@ -39,6 +39,7 @@ A push to `main` builds and deploys through `.github/workflows/deploy.yml`: vali
 ## Gotchas
 
 - The daily publish cron (8am ET) runs `scripts/daily-publish.sh` inside the main checkout at `/home/mike/Documents/kratom-news-today`, then commits and pushes to `main`. Do not leave that checkout on another branch or with half-finished edits; work in a worktree.
+- `KNT_NO_PUBLISH=1 bash scripts/daily-publish.sh` is a full test run (research, triage, Troubador writing and review) that writes nothing to the repo, commits nothing and sends nothing; it logs to its own `knt-herald-test-*.log`.
 - A push to `main` is a live deploy. Briefings must pass `npm run validate` first; a title over 80 characters fails for briefings dated 2026-11-08 or later.
 - Every briefing's `slug` must match its filename minus the date prefix.
 - Per `rules.md`: no em dashes and no links from editorial text to commercial pages, including the publisher's own. Check before hand-editing any content.

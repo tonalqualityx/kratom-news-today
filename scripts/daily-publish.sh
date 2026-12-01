@@ -7,6 +7,8 @@ set -euo pipefail
 REPO_DIR="/home/mike/Documents/kratom-news-today"
 LOG_DIR="/home/mike/.local/log"
 LOG_FILE="$LOG_DIR/knt-herald-$(date +%Y-%m-%d).log"
+# A test run (KNT_NO_PUBLISH=1) logs to its own file so the job watch never reads it as the day's run.
+[ -n "${KNT_NO_PUBLISH:-}" ] && LOG_FILE="$LOG_DIR/knt-herald-test-$(date +%Y-%m-%d-%H%M%S).log"
 SITE_URL="https://kratomnewstoday.com"
 # Research wall-clock. Raised 1200 -> 2400 on 2026-08-27. The old 1200 was set in
 # June when research ran 550-670s; by late August it ran 680-1170s (denoise cap had
@@ -34,6 +36,8 @@ SITEMAP_URL="$SITE_URL/sitemap.xml"    # liveness asserts each slug appears here
 # Testability guards (see agent-docs/deploy-liveness-gate-plan.md):
 #   KNT_DRY_RUN=1   -> hard-stub the Klaviyo send (the list is LIVE subscribers)
 #   KNT_LIB_ONLY=1  -> source this file for its functions/config without running main
+#   KNT_NO_PUBLISH=1 -> test run: research, triage, Troubador writing and review run for real;
+#                       nothing is written to the repo, committed, pushed or emailed
 KNT_DRY_RUN="${KNT_DRY_RUN:-}"
 
 mkdir -p "$LOG_DIR"
@@ -593,6 +597,27 @@ if [ "$RSTATUS" != "success" ]; then
   exit 1
 fi
 
+# --- The writing step goes through Troubador (handbook 14b and 14c; Citadel task 60164cc4) ---
+# Herald still does the research (above), the triage and the no_news exit. Each story that
+# passes triage is written through the Troubador skill on its sourced-synthesis path, client
+# kratom-news-today, in a post folder under TROUBADOR_POSTS; Troubador's review checks run on
+# it; then Herald's frontmatter schema, write phase, OG image, deploy watch, liveness check and
+# the Klaviyo send carry on as before.
+#
+# KNT_NO_PUBLISH=1 is the test switch: research, triage, writing and every review check run
+# for real, but nothing is written to the repo, committed, pushed or emailed. The script logs
+# the agent's status line and exits after the writing step.
+TROUBADOR_SKILL="/home/mike/.claude/skills/troubador"
+TROUBADOR_CLIENT="/home/mike/Documents/Troubador/clients/kratom-news-today"
+TROUBADOR_POSTS="$TROUBADOR_CLIENT/posts/$(date +%Y-%m)"
+KNT_NO_PUBLISH="${KNT_NO_PUBLISH:-}"
+
+if [ -n "$KNT_NO_PUBLISH" ]; then
+  PUBLISH_STEP="3. PUBLISHING IS OFF for this run (test mode). Do NOT run Herald's write phase, do NOT write anything into $REPO_DIR, do NOT generate an OG image, do NOT commit and do NOT push. Leave each finished draft in its post folder as content.md. Check each draft's frontmatter against the schema by reading it."
+else
+  PUBLISH_STEP="3. For each briefing that passed its review, write it with Herald's write phase: cd ~/.claude/skills/herald && .venv/bin/python run_phase.py write --config-dir $REPO_DIR --draft /tmp/herald-draft-<slug>.md (copy the post folder's content.md there first). Then follow agent-docs/publishing-workflow.md: validate, generate the OG image (node scripts/generate-og-image.js --slug=<slug> --title=\"<title>\" --beat=<beat> --date=\"<date>\"), move it into content/briefings/, commit with message 'publish: <title>', and push origin main. A briefing that failed its review is never published: copy it to $REPO_DIR/drafts/failed/<date>-<slug>.md and leave it uncommitted."
+fi
+
 PUBLISH_PROMPT="You are running the KNT daily publishing workflow. Herald's RESEARCH PHASE IS ALREADY DONE — do NOT run it again and do NOT run \`herald run\`. The research findings (with related-coverage context and the loaded config) are saved as JSON at:
 
   $RESEARCH_FILE
@@ -601,17 +626,19 @@ Steps:
 
 1. Read $RESEARCH_FILE. Its keys: findings, context, config, options.
 
-2. Follow the Herald synthesis pipeline in ~/.claude/skills/herald/SKILL.md, Phases 2-5, using those saved findings as the research input (skip Phase 1, Research — it is done):
-   - Triage the findings into distinct stories.
-   - Synthesize each briefing using the synthesis prompt (~/.claude/skills/herald/prompts/synthesis-agent.xml), voice.md and rules.md in $REPO_DIR, and the frontmatter schema (~/.claude/skills/herald/schemas/frontmatter.yaml). Carefully distinguish natural-trace vs concentrated vs synthetic 7-OH.
-   - Run the voice, rules, and compliance checks and revise as needed. If a compliance violation cannot be resolved, halt and report (do NOT publish).
-   - Write each finalized draft with: cd ~/.claude/skills/herald && .venv/bin/python run_phase.py write --config-dir $REPO_DIR --draft /tmp/herald-draft-<slug>.md
+2. TRIAGE with Herald, then WRITE each story through Troubador.
+   a. Triage exactly as ~/.claude/skills/herald/SKILL.md Phase 2 says: group the findings into distinct stories and apply its triage rules (one briefing per distinct story, thin items folded into a related story, never padded). If nothing is publishable, stop here and output the no_news status (step 4).
+   b. For each story, make a Troubador post folder: $TROUBADOR_POSTS/<slug>/ (the slug Herald's schema would give it). Save Herald's findings for that story as research/research.md in that folder, in Troubador's shape (~/.claude/skills/troubador/references/content-production-workflow.md, Step 1, Factual Research): Key Facts, then attributed Findings, each with its primary source title, publisher, date and URL, plus the related past coverage from the context key. Use only what the findings say; add nothing.
+   c. Write the briefing through the Troubador skill ($TROUBADOR_SKILL/SKILL.md), client kratom-news-today ($TROUBADOR_CLIENT: read profile/brand-voice.md, profile/compliance-rules.md and profile/content-strategy.md), on the SOURCED-SYNTHESIS path ($TROUBADOR_SKILL/references/content-production-workflow.md, Routing by archetype): no interview, no waiting, no keyword research. Act as Troubador's Writer agent ($TROUBADOR_SKILL/agents/writer.md). First write brief.md in the post folder with its Piece and reader line set to: \"A daily news briefing on kratomnewstoday.com/briefings/<slug>/, one story, for KNT's readers: kratom operators and manufacturers, retailers, advocates, lawyers and compliance staff, researchers, regulators, journalists and informed adult consumers, who already know the category and read for what happened and who said it.\" Content mode: news. Then draft content.md in KNT's voice ($REPO_DIR/voice.md in full, which brand-voice.md summarizes) under $REPO_DIR/rules.md and the writing standard (~/.claude/skills/writing-standard/SKILL.md). The file is a Herald briefing: YAML frontmatter exactly per ~/.claude/skills/herald/schemas/frontmatter.yaml (title, slug, date, generated_at, type, summary, tags, entities, sources, related_briefings, herald_version, herald_options_snapshot), with the body shape rules.md sets (TL;DR only in summary, sources only in frontmatter, no body Sources heading, internal links as reference-style [text][slug] to related briefings). Carefully distinguish natural-trace vs concentrated vs synthetic 7-OH. Cross-link same-day briefings via related_briefings.
+   d. Run Troubador's review checks ($TROUBADOR_SKILL/references/review-checks.md, Gate A) on content.md. Run the two executed gates yourself and require exit 0: ~/.claude/skills/writing-standard/prose-gate.sh <content.md> and python3 ~/.claude/skills/writing-standard/cadence-gate.py <content.md>. Then hand the judged checks to ONE reviewer that did not write the piece: the Agent tool with subagent_type general-purpose and model sonnet (the model parameter is required). Give it the paths to content.md, brief.md, research/research.md, $TROUBADOR_CLIENT/profile/ and $REPO_DIR/rules.md and voice.md, and have it run, per review-checks.md: 1 Readability, 4 Internal links, 6 Brand voice, 10 Compliance (per compliance-rules.md and the Compliance Hard Constraints in rules.md), 11 Fact and citation (every claim and number traced to research.md; no source that is not in it), 12 Writing style, plus a rules check against every Hard Constraint and Required Framing in rules.md. It writes one JSON per check to review/<check>.json and returns the verdicts; it never edits the draft. Checks 2, 3, 5, 7, 8 and 9 do not apply to a daily news briefing (no keyword target, Herald's own frontmatter and OG image, no interview): mark them n/a. Write review/review-summary.md in the post folder per the Aggregation section, saying it was written by sourced synthesis.
+   e. A failed check gets ONE rewrite of the flagged parts only, then the failed checks run again (same reviewer setup). If any still fails, that briefing is not published: note why in review-summary.md and leave it out of the slugs. A compliance failure is never published.
+   f. Log each verdict to Herald's ledger: cd ~/.claude/skills/herald && .venv/bin/python run_phase.py record-verdict --config-dir $REPO_DIR --phase <voice|rules|compliance> --draft <content.md> --verdict <pass|fail> --reviewer troubador-review --issues-json '<json list>' --notes '<one line>' (voice from check 6, rules from the rules check, compliance from check 10).
 
-3. For each written draft, follow agent-docs/publishing-workflow.md: validate, generate the OG image (node scripts/generate-og-image.js --slug=<slug> --title=\"<title>\" --beat=<beat> --date=\"<date>\"), move it into content/briefings/, commit with message 'publish: <title>', and push origin main.
+$PUBLISH_STEP
 
-4. Output ONLY a JSON object on the last line: {\"status\":\"success\",\"slugs\":[\"the-slug\"]}. If triage finds no publishable new development (a real no-news day, NOT a technical failure), skip synthesis and output {\"status\":\"no_news\",\"message\":\"why nothing was publishable\"}. On a technical failure output {\"status\":\"error\",\"message\":\"what went wrong\"}.
+4. Output ONLY a JSON object on the last line: {\"status\":\"success\",\"slugs\":[\"the-slug\"],\"post_folders\":[\"<abs path>\"]}. If triage finds no publishable new development (a real no-news day, NOT a technical failure), skip writing and output {\"status\":\"no_news\",\"message\":\"why nothing was publishable\"}. If every story was written but none passed its review, output {\"status\":\"error\",\"message\":\"review failed: <which check, which slug>\"}. On a technical failure output {\"status\":\"error\",\"message\":\"what went wrong\"}.
 
-CRITICAL EXECUTION RULES: run every command in the FOREGROUND and wait for it. Do NOT run anything in the background, do NOT schedule a wakeup, do NOT wait for a notification, do NOT ask questions. The research file already exists, so there is nothing long-running to wait on. Complete the synthesis and publish in this single turn, then exit."
+CRITICAL EXECUTION RULES: run every command in the FOREGROUND and wait for it. Do NOT run anything in the background, do NOT schedule a wakeup, do NOT wait for a notification, do NOT ask questions. The research file already exists, so there is nothing long-running to wait on. The one sub-agent in step 2d runs in the foreground (run_in_background false) and you wait for its result. Complete the triage, writing, review and publish in this single turn, then exit."
 
 # Run the publish step under a hard wall-clock timeout. timeout sends SIGTERM at
 # the limit, then SIGKILL 30s later if it's still alive — so a hung Claude can no
@@ -693,6 +720,15 @@ while [ "$attempt" -le "$MAX_ATTEMPTS" ]; do
     log "WARN: publish step exited non-zero (rc=$rc)."
   else
     log "Publish step exited cleanly."
+  fi
+
+  # Test switch: publishing is off, so nothing can land in content/briefings/.
+  # Report the agent's status line and stop before any commit, push or email.
+  if [ -n "$KNT_NO_PUBLISH" ]; then
+    STATUS_LINE=$(grep -oE '\{"status"[^}]*\}' "$ATTEMPT_OUT" | tail -1 || true)
+    log "TEST RUN (KNT_NO_PUBLISH set): publishing off, rc=$rc. Agent status: ${STATUS_LINE:-<none>}"
+    log "=== KNT Daily Publish finished (test run, nothing published) ==="
+    exit "$rc"
   fi
 
   # Did a briefing actually land, regardless of how Claude exited?

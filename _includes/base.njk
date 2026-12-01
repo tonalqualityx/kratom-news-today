@@ -26,46 +26,7 @@
     })();
   </script>
 
-  <title>{% if title %}{{ title }} — {{ site.title }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}</title>
-  <meta name="description" content="{{ description or summary or site.tagline }}">
-  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="{% if type == 'briefing' %}article{% else %}website{% endif %}">
-  <meta property="og:title" content="{{ title or site.title }}">
-  <meta property="og:description" content="{{ summary or description or site.tagline }}">
-  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
-  <meta property="og:image" content="{% if slug %}{{ site.url }}/assets/og-images/{{ slug }}.png{% else %}{{ site.url }}/assets/default-og.png{% endif %}">
-  <meta property="og:site_name" content="{{ site.title }}">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="{{ title or site.title }}">
-  <meta name="twitter:description" content="{{ summary or description or site.tagline }}">
-  <meta name="twitter:image" content="{% if slug %}{{ site.url }}/assets/og-images/{{ slug }}.png{% else %}{{ site.url }}/assets/default-og.png{% endif %}">
-
-  {% if type == 'briefing' %}
-  <meta property="article:published_time" content="{{ date | dateISO }}">
-  <meta property="article:modified_time" content="{{ date_modified | dateISO if date_modified else date | dateISO }}">
-  <meta property="article:section" content="{{ tags | getBeat | capitalize }}">
-  {% for tag in tags %}
-  <meta property="article:tag" content="{{ tag }}">
-  {% endfor %}
-  {% endif %}
-
-  <!-- RSS -->
-  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ site.url }}/feed.xml">
-
-  <!-- Favicon -->
-  <link rel="icon" href="/assets/favicon.ico">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-
-  <!-- Fonts -->
-  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="{{ asset.styles }}">
+  {% include "seo-head.njk" %}
 
   {% include "partials/schema-organization.njk" %}
   {% block head %}{% endblock %}

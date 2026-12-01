@@ -1,4 +1,5 @@
 {
+  "name": "Kratom News Today",
   "title": "Kratom News Today",
   "tagline": "The daily briefing on kratom — regulation, science, business, and what you need to know.",
   "url": "https://kratomnewstoday.com",
@@ -15,13 +16,51 @@
     }
   },
   "beats": [
-    {"slug": "regulation", "name": "Regulation", "description": "Federal action, state legislation, court decisions, enforcement."},
-    {"slug": "business", "name": "Business", "description": "Companies, markets, retail and wholesale trends, financial news."},
-    {"slug": "science", "name": "Science", "description": "Peer-reviewed research, NIH-funded studies, university programs, harm reduction research."}
+    {
+      "slug": "regulation",
+      "name": "Regulation",
+      "description": "Federal action, state legislation, court decisions, enforcement."
+    },
+    {
+      "slug": "business",
+      "name": "Business",
+      "description": "Companies, markets, retail and wholesale trends, financial news."
+    },
+    {
+      "slug": "science",
+      "name": "Science",
+      "description": "Peer-reviewed research, NIH-funded studies, university programs, harm reduction research."
+    }
   ],
   "email": {
     "editor": "editor@kratomnewstoday.com",
     "advertising": "advertising@kratomnewstoday.com",
     "newsletter": "briefing@kratomnewstoday.com"
-  }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "Regulation",
+      "url": "/regulation/"
+    },
+    {
+      "label": "Business",
+      "url": "/business/"
+    },
+    {
+      "label": "Science",
+      "url": "/science/"
+    },
+    {
+      "label": "Reports",
+      "url": "/reports/"
+    },
+    {
+      "label": "About",
+      "url": "/about/"
+    }
+  ]
 }

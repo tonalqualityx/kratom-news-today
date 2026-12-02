@@ -43,7 +43,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-Staten Island District Attorney Michael McMahon has called for New York to ban kratom in all forms, [SILive reported](https://www.silive.com/crime-safety/2026/12/ny-bans-synthetic-kratom-sales-but-staten-island-da-wants-to-go-further.html) on December 2, 2026. His call goes past the law Gov. Kathy Hochul signed on November 23, which targets concentrated and synthetic 7-hydroxymitragynine (7-OH) products rather than kratom generally. Local officials argued that the law does not go far enough, according to SILive.
+Staten Island District Attorney Michael McMahon has called for a ban on kratom in all forms, [SILive reported](https://www.silive.com/crime-safety/2026/12/ny-bans-synthetic-kratom-sales-but-staten-island-da-wants-to-go-further.html) on December 2, 2026. His call goes past the law Gov. Kathy Hochul signed on November 23, which targets concentrated and synthetic 7-hydroxymitragynine (7-OH) products rather than kratom generally. Local officials argued that the law does not go far enough, according to SILive.
 
 ## What the new law covers
 
@@ -55,6 +55,6 @@ SILive drew the line the law draws: mitragynine, the main alkaloid that occurs n
 
 Gothamist reported criticism that the law leaves products containing natural mitragynine on sale.
 
-Assemblyman Steve Hawley said he supported the restrictions as passed, [The LCN reported](https://www.thelcn.com/news/hawley-votes-in-favor-of-7-oh-restrictions/article_c4d8b255-2a4b-5a20-8ccb-5b08fb269622.html) on December 1. None of the three outlets recorded a position on the law from a kratom trade or advocacy organization.
+Assemblyman Steve Hawley said he supported the restrictions as passed, [The LCN reported](https://www.thelcn.com/news/hawley-votes-in-favor-of-7-oh-restrictions/article_c4d8b255-2a4b-5a20-8ccb-5b08fb269622.html) on December 1.
 
 KNT also reported today that [Maine medical groups plan a 2027 bill against synthetic kratom products][maine-public-health-medical-associations-2027-bill-prohibit-synthetic-kratom-products-concentrated-7oh-age-limits-concentration-caps-press-herald], that [Eureka, California police seized 99 kratom containers from a tobacco retailer][eureka-california-police-seize-99-kratom-containers-tobacco-retailer-inspection-november-30-cdph-warning-referred-prosecutors], and that [Sequim, Washington advanced a ban on kratom sales and advertising][sequim-washington-city-council-advances-kratom-sales-advertising-ban-250-civil-infraction-business-license-nelson-gross-sequim-gazette].

@@ -39,6 +39,7 @@ A push to `main` builds and deploys through `.github/workflows/deploy.yml`: vali
 ## Gotchas
 
 - The daily publish cron (8am ET) runs `scripts/daily-publish.sh` inside the main checkout at `/home/mike/Documents/kratom-news-today`, then commits and pushes to `main`. Do not leave that checkout on another branch or with half-finished edits; work in a worktree.
+- The daily publish reports each run and briefing (stage and faults) to Citadel's `/content` screen through `~/.claude/tools/content-feed/report.py`; a report never stops the run, and reports are off under `KNT_NO_PUBLISH`.
 - `KNT_NO_PUBLISH=1 bash scripts/daily-publish.sh` is a full test run (research, triage, Troubador writing and review) that writes nothing to the repo, commits nothing and sends nothing; it logs to its own `knt-herald-test-*.log`.
 - A push to `main` is a live deploy. Briefings must pass `npm run validate` first; a title over 80 characters fails for briefings dated 2026-11-08 or later.
 - Every briefing's `slug` must match its filename minus the date prefix.

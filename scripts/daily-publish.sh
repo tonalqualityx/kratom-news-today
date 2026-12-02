@@ -529,6 +529,7 @@ fi
 
 # --- Main ---
 log "=== KNT Daily Publish starting ==="
+report --piece "$REPORT_RUN_KEY" --run "$REPORT_RUN_DATE" --title "Briefings for $REPORT_RUN_DATE" --stage research
 cd "$REPO_DIR"
 
 # Pull latest to avoid conflicts
@@ -575,7 +576,6 @@ RESEARCH_FILE=$(mktemp "/tmp/knt-research-$(date +%Y%m%d)-XXXXXX.json")
 # slow-API morning killed the whole day's briefing with no second chance --
 # that is what lost 2026-08-19 and 2026-08-27, both rc=124 at the wall.
 research_rc=1
-report --piece "$REPORT_RUN_KEY" --run "$REPORT_RUN_DATE" --title "Briefings for $REPORT_RUN_DATE" --stage research
 for attempt in $(seq 1 "$RESEARCH_ATTEMPTS"); do
   log "Running Herald research (Python/Perplexity, attempt ${attempt}/${RESEARCH_ATTEMPTS}, up to ${RESEARCH_TIMEOUT}s)..."
   set +e

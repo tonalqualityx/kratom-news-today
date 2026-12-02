@@ -15,8 +15,8 @@ permalink: false
 eleventyExcludeFromCollections: true
 # Re-check on publish day: search the Federal Register for "hydroxymitragynine".
 # If a 7-OH order has published, rewrite "Where the federal 7-OH rule stands" first.
-status_checked: "2026-12-01"
-summary: "Drink Yum, a Miami maker of a flavored kratom extract shot, built its product around taste so that people trying kratom for the first time, the kind of newcomer a friend brings to a kava bar, would like the taste. Ivan Estrada, who handles the company's online distribution, says it lab tests every batch to keep 7-OH below what its lab can measure. The proposed federal 7-OH ban targets concentrated and synthetic products, and it sorts them by how much 7-OH they hold; as of December 1 no order had been published."
+status_checked: "2026-12-02"
+summary: "Drink Yum, a Miami maker of a flavored kratom extract shot, built its product around taste so that people trying kratom for the first time, the kind of newcomer a friend brings to a kava bar, would like the taste. Ivan Estrada, who handles the company's online distribution, says it lab tests every batch to keep 7-OH below what its lab can measure. The proposed federal 7-OH ban targets concentrated and synthetic products, and it sorts them by how much 7-OH they hold; as of December 2 no order had been published."
 keywords:
   primary: "synthetic 7-oh"
   secondary:
@@ -75,7 +75,7 @@ sources:
   - title: "Federal Register search for \"hydroxymitragynine\" since October 15, 2026"
     url: "https://www.federalregister.gov/api/v1/documents.json?conditions[term]=hydroxymitragynine&conditions[publication_date][gte]=2026-10-15&order=newest"
     publisher: "Federal Register"
-    published: "2026-12-01"
+    published: "2026-12-02"
 related_briefings:
   - "hhs-dea-new-7oh-mgpi-threshold-1-mg-per-gram-100-to-1-mitragynine-ratio-withdraw-july-notice-kennedy-christine-blanche-aka-litigation-resolved-federal-register-october-14"
   - "hochul-signs-new-york-law-s8925a-a9156b-banning-sales-concentrated-synthetic-7oh-products-2-percent-total-alkaloids-1-mg-serving-90-days"
@@ -95,7 +95,7 @@ The product belongs to Ivan's partner, Gunther. He started out as one of Ivan's 
 
 What bothered Gunther was the taste. Kratom leaf is earthy ("it tastes like leaf," Ivan said), and for a first-time drinker that's a lot to get past. "With leaf, it's just too difficult to get the taste right," Ivan told me. "The only way to get the taste right was with extract."
 
-So Gunther went to the person Ivan called the top flavorist in the country, paid him a lot of money, and asked him to make it taste good. A few flavors came back, and when they were tested, bubble gum and tropical were the two that stood out. Bubble gum has a catch, Ivan said. In smoke shops it gets lumped in with vapes, which can't be marketed to minors, and from the outside a bubble gum flavor can look like it's aimed at kids. So the company is working on more. Ivan wouldn't name them. His one clue was that the next flavor is "very traditional American." Then: "Tastes like freedom."
+So Gunther went to the person Ivan called the top flavorist in the country, paid him a lot of money, and asked him to make it taste good. A few flavors came back, and when they were tested, bubble gum and tropical were the two that stood out. The company is working on more flavors. Ivan wouldn't name them. His one clue was that the next flavor is "very traditional American." Then: "Tastes like freedom."
 
 The idea behind all of it came from those kava bars. Ivan pictured taking a friend who has never heard of the concept and offering them a drink: "It just tastes terrible and they're like, 'Look, I'd rather just get, you know, Coke and whiskey.'" Drink Yum wanted to "ease that sort of entry into trying it," he said. Two years from now he'd like to see it in kava bars as an entry drink, "the top shelf Jack and Coke of extract."
 
@@ -123,12 +123,8 @@ The company's lab results page lists a recent lot, BC01-0045, tested by Cora Sci
 
 Those figures work out to six servings of about 5 ml in a bottle. Even if the 7-OH sat right at 0.33 mg, that's about 0.07 mg per milliliter against the federal line of 1 mg, and about 129 parts mitragynine to one part 7-OH against the line of 100 to 1. It's under New York's 1 mg per serving as well. The 0.33 mg is the smallest amount the lab's method can measure, so the real amount is lower and the real ratio is higher than 129.
 
-There's one test the page can't answer. The DEA notice also applies the ratio to 7-OH and pseudoindoxyl combined, and to stay at 100 to 1 the two together would need to be no more than 0.425 mg a serving. The page gives pseudoindoxyl only as below the limit, with no number. Which lab methods the DEA will accept, and how it'll treat results too close to call, are among the questions the 7-HOPE Alliance said on November 20 it had put to the agency in [two petitions](/briefings/7-hope-alliance-files-two-dea-petitions-clarification-proposed-7oh-mgpi-temporary-schedule-i-thresholds-testing-methods-rush-subeck/). These are the company's numbers from one lot, and Kratom News Today hasn't tested the product.
-
-## Why every lot's lab report should be public
-
-A lab ID on the bottle and a certificate on request are a start. I'd like the full certificate for every lot posted where anyone can read it, from Drink Yum and from everyone else selling kratom, with a number for pseudoindoxyl next to the one for 7-OH. A buyer holding a shot can't tell where its 7-OH came from, but anyone can read an amount off a posted report. Ivan put it plainly: "I think lab reports should be something that's a little bit more common."
+On its own, then, 7-OH is reported below the lab's limit of quantitation, and even at that ceiling it passes both the concentration line and the 100 to 1 ratio. The DEA notice also applies those two tests to 7-OH and pseudoindoxyl combined. The report gives pseudoindoxyl only as below its own limit, with no number, so the combined figure can't be worked out from it. To hold 100 to 1, the two together would need to total no more than 0.425 mg a serving. How the DEA will treat results below a lab's limit, and which lab methods it will accept, is still open. Both are among the questions the 7-HOPE Alliance said on November 20 it had put to the agency in [two petitions](/briefings/7-hope-alliance-files-two-dea-petitions-clarification-proposed-7oh-mgpi-temporary-schedule-i-thresholds-testing-methods-rush-subeck/). These are the company's numbers from one lot, and Kratom News Today hasn't tested the product. As Ivan put it, "I think lab reports should be something that's a little bit more common."
 
 ## Where the federal 7-OH rule stands
 
-The October 14 document is a notice of intent, and it said a temporary order would be published on or after November 13. As of December 1 the Federal Register shows no such order, so 7-OH above the threshold isn't federally scheduled yet. In a November 13 status report in the American Kratom Association's lawsuit, Justice Department attorneys wrote that the DEA still intends to publish the order and that the process "has necessitated ongoing consultations with the Department of Health and Human Services," [as Kratom News Today reported](/briefings/dea-7oh-mgpi-temporary-scheduling-order-not-issued-november-25-doj-joint-status-report-hhs-consultations-stay-december-14-aka-haddow-pain-news-network/). The notice says an order would take effect the day it's published and last two years, with a possible one-year extension.
+The October 14 document is a notice of intent, and it said a temporary order would be published on or after November 13. As of December 2 the Federal Register shows no such order, so 7-OH above the threshold isn't federally scheduled yet. In a November 13 status report in the American Kratom Association's lawsuit, Justice Department attorneys wrote that the DEA still intends to publish the order and that the process "has necessitated ongoing consultations with the Department of Health and Human Services," [as Kratom News Today reported](/briefings/dea-7oh-mgpi-temporary-scheduling-order-not-issued-november-25-doj-joint-status-report-hhs-consultations-stay-december-14-aka-haddow-pain-news-network/). The notice says an order would take effect the day it's published and last two years, with a possible one-year extension.

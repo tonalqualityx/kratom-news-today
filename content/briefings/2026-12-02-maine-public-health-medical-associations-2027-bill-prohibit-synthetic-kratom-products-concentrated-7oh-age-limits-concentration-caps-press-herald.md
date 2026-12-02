@@ -39,7 +39,7 @@ Two Maine medical organizations are preparing a bill for the 2027 legislative se
 
 ## Where Maine stands
 
-Maine has no general restrictions on kratom or its derivatives, the Press Herald reported. The newspaper cited a Rockefeller Institute analysis that placed Maine among 16 states with no 7-OH regulation. Concentrated 7-OH products are sold in the state as tablets, shots, gummies, and powders through convenience stores, smoke shops, and online sellers, according to the report.
+Maine has no general restrictions on kratom or its derivatives, the Press Herald reported. The newspaper cited a Rockefeller Institute analysis that placed Maine among 16 states with no 7-OH regulation. Concentrated 7-OH products are sold as tablets, shots, gummies, and powders through convenience stores, smoke shops, and online sellers, according to the report.
 
 The newspaper tied the push to concern about the products' opioid-like effects and to reported poison-control and medical encounters. No count of those cases was reported, and the coverage does not say how many involved concentrated 7-OH products rather than natural leaf kratom.
 
@@ -51,7 +51,7 @@ Supporters said a state law could still be needed even if the Drug Enforcement A
 
 ## Advocates draw a different line
 
-The American Kratom Association (AKA) and consumers quoted in the Maine coverage said traditional kratom at low doses helps some people manage pain and anxiety. Health authorities cautioned that kratom has not been approved as a medical treatment, the newspaper reported. The AKA supports banning some potent 7-OH products while opposing broader kratom prohibitions, according to the report.
+The American Kratom Association (AKA) and consumers quoted in the Maine coverage said traditional kratom at low doses helps some people manage pain and anxiety. The newspaper noted that kratom has not been approved as a medical treatment. The AKA supports banning some potent 7-OH products while opposing broader kratom prohibitions, according to the report.
 
 Some sellers point to extra purity and potency testing of their products, the Press Herald reported.
 

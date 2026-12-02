@@ -53,7 +53,7 @@ SILive drew the line the law draws: mitragynine, the main alkaloid that occurs n
 
 ## Where the positions split
 
-Critics quoted by Gothamist object that leaving mitragynine products on sale does not address every compound that may cause dependence.
+Gothamist reported criticism that the law leaves products containing natural mitragynine on sale.
 
 Assemblyman Steve Hawley said he supported the restrictions as passed, [The LCN reported](https://www.thelcn.com/news/hawley-votes-in-favor-of-7-oh-restrictions/article_c4d8b255-2a4b-5a20-8ccb-5b08fb269622.html) on December 1. None of the three outlets recorded a position on the law from a kratom trade or advocacy organization.
 

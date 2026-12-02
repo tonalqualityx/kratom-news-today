@@ -53,7 +53,27 @@ KNT_STATE_DIR="/home/mike/.config/knt"
 CAMPAIGN_STATE_FILE="$KNT_STATE_DIR/last_campaign_date.txt"
 
 # --- Helpers ---
-log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_FILE"; }
+log() {
+  echo "[$(date '+%Y-%m-%d %H:%M:%S')] $*" | tee -a "$LOG_FILE"
+  # Content feed: every ERROR: exit and LIVENESS FAIL marks this run's pieces as faulted.
+  case "$*" in "ERROR:"*|"LIVENESS FAIL"*) report_fault "$*";; esac
+}
+
+# Content feed (Citadel /content screen; spec implementation/plans/content-pipeline-screen.md 6.4).
+# Reports never stop the run: the helper spools on failure and exits 0, and `|| true` covers the rest.
+# Off while the functions are only being loaded for tests, or in a no-publish test run.
+REPORT_RUN_DATE=$(date +%F)
+REPORT_RUN_KEY="run-$REPORT_RUN_DATE"
+REPORT_KEYS=("$REPORT_RUN_KEY")   # the pieces of this run: the run piece, then the slugs once they exist
+report() {
+  [ -n "${KNT_LIB_ONLY:-}" ] && return 0
+  [ -n "${KNT_NO_PUBLISH:-}" ] && return 0
+  /usr/bin/python3 "$HOME/.claude/tools/content-feed/report.py" --pipeline knt "$@" >/dev/null 2>&1 || true
+}
+report_fault() {
+  local k
+  for k in "${REPORT_KEYS[@]}"; do report --piece "$k" --fault "$1"; done
+}
 
 # No Slack from this job (Mike, 2026-11-27: "Let's drop the slack notifiction altogether for knt").
 # Failure notices go to the log only; every fatal path also logs "ERROR:", which the job watch reads.
@@ -440,6 +460,7 @@ _rerun_deploy() {
 # is. Returns 0 only if ALL slugs are live. Args: the slugs.
 check_liveness() {
   local slug code ok=0 sitemap
+  for slug in "$@"; do [ -n "$slug" ] && report --piece "$slug" --stage live_check; done
   sitemap=$(curl -s --max-time 30 "$SITEMAP_URL?cb=$(date +%s)" 2>/dev/null || echo "")
   for slug in "$@"; do
     [ -z "$slug" ] && continue
@@ -554,6 +575,7 @@ RESEARCH_FILE=$(mktemp "/tmp/knt-research-$(date +%Y%m%d)-XXXXXX.json")
 # slow-API morning killed the whole day's briefing with no second chance --
 # that is what lost 2026-08-19 and 2026-08-27, both rc=124 at the wall.
 research_rc=1
+report --piece "$REPORT_RUN_KEY" --run "$REPORT_RUN_DATE" --title "Briefings for $REPORT_RUN_DATE" --stage research
 for attempt in $(seq 1 "$RESEARCH_ATTEMPTS"); do
   log "Running Herald research (Python/Perplexity, attempt ${attempt}/${RESEARCH_ATTEMPTS}, up to ${RESEARCH_TIMEOUT}s)..."
   set +e
@@ -709,6 +731,7 @@ new_briefings() {
 PUBLISHED_FILES=""
 NO_NEWS=0
 attempt=1
+report --piece "$REPORT_RUN_KEY" --stage writing
 while [ "$attempt" -le "$MAX_ATTEMPTS" ]; do
   log "Running Herald synthesis + publish agent (attempt $attempt/$MAX_ATTEMPTS, timeout ${PUBLISH_TIMEOUT}s)..."
   rc=0; run_publish || rc=$?
@@ -756,6 +779,7 @@ done
 if [ -z "$PUBLISHED_FILES" ]; then
   if [ "$NO_NEWS" -eq 1 ]; then
     log "NO NEWS: Herald found no verifiable new development in the window. Exiting cleanly."
+    report --piece "$REPORT_RUN_KEY" --end no_news
     notice "🟢 KNT: no briefing today. Herald triage found no verifiable new development in the 24h window, so it skipped publishing per the no-padding rule. No action needed."
     log "=== KNT Daily Publish finished (no-news day) ==="
     exit 0
@@ -838,12 +862,26 @@ while IFS= read -r f; do
   fi
 done <<< "$PUBLISHED_FILES"
 
+# Content feed: each slug enters the feed at deploy and replaces the run piece.
+# Faults from here on name the slugs, not the run.
+REPORT_KEYS=()
+for slug in "${SLUGS[@]}"; do
+  [ -z "$slug" ] && continue
+  REPORT_KEYS+=("$slug")
+  slug_title=$(grep -m1 -E '^title:' "$(echo "$PUBLISHED_FILES" | grep -F -- "$slug" | head -1)" 2>/dev/null | sed -E 's/^title:[[:space:]]*"?//; s/"?[[:space:]]*$//')
+  report --piece "$slug" --run "$REPORT_RUN_DATE" --title "${slug_title:-$slug}" --stage deploy --replaces "$REPORT_RUN_KEY"
+done
+[ "${#REPORT_KEYS[@]}" -eq 0 ] && REPORT_KEYS=("$REPORT_RUN_KEY")
+
 # THE LIVENESS GATE. Watch the deploy for the pushed commit, retry once on failure,
 # and require every briefing URL to be live before anything goes out.
 if wait_for_deploy_and_verify "$LOCAL_HEAD" "${SLUGS[@]}"; then
   # Live: send the one daily email.
   send_klaviyo_campaign "$ARTICLES_JSON"
   log "SUCCESS: published and verified live."
+  for slug in "${SLUGS[@]}"; do
+    [ -n "$slug" ] && report --piece "$slug" --stage published --published-url "https://kratomnewstoday.com/briefings/$slug/"
+  done
 else
   # Not live after the retry: DO NOT email subscribers. Alert loudly instead.
   log "ERROR: briefing(s) did not go live after deploy + retry — SUPPRESSING the newsletter."

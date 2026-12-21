@@ -5,6 +5,7 @@ const matter = require('gray-matter');
 const CONTENT_DIRS = [
   path.join(__dirname, '..', 'content', 'briefings'),
   path.join(__dirname, '..', 'content', 'reports'),
+  path.join(__dirname, '..', 'content', 'industry-perspective'),
 ];
 const OG_DIR = path.join(__dirname, '..', 'src', 'assets', 'og-images');
 const generateOgImage = path.join(__dirname, 'generate-og-image.js');

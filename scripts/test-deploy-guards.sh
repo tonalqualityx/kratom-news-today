@@ -14,7 +14,14 @@ set -uo pipefail
 REPO_DIR="/home/mike/Documents/kratom-news-today"
 cd "$REPO_DIR"   # gh resolves the repo from cwd
 
+# Any report to Citadel's content feed goes to a throwaway folder and a dead local
+# address, so a test can never move a real piece. The last check fails if one is tried.
+FEED_DIR=$(mktemp -d)
+export CITADEL_BASE_URL="http://127.0.0.1:9" CONTENT_FEED_STATE="$FEED_DIR" CONTENT_FEED_LOG="$FEED_DIR/log"
+
 KNT_LIB_ONLY=1 source "$REPO_DIR/scripts/daily-publish.sh"
+# The prefix above ends with the source command, and report() reads this later.
+KNT_LIB_ONLY=1
 set +e
 log() { echo "    [wrapper] $*"; }
 
@@ -70,6 +77,11 @@ fi
 echo "== Test 4: KNT_DRY_RUN suppresses the live Klaviyo send =="
 out=$(KNT_DRY_RUN=1 send_klaviyo_campaign '[{"title":"t","summary":"s","url":"u"}]' 2>&1)
 echo "$out" | grep -qi "DRY RUN" && ok "dry-run guard suppresses send" || bad "dry-run guard did not suppress: $out"
+
+echo "== Test 5: nothing was reported to the content feed =="
+[ ! -s "$FEED_DIR/spool.jsonl" ] && ok "no report was attempted" \
+  || bad "the test tried to report: $(cat "$FEED_DIR/spool.jsonl")"
+rm -f "$FEED_DIR/spool.jsonl" "$FEED_DIR/log"; rmdir "$FEED_DIR"
 
 echo
 echo "==== RESULT: $PASS passed, $FAIL failed ===="

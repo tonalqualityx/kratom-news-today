@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  {% if not preview %}
   <!-- Google Analytics, deferred to first interaction (or a 4s fallback) so it stays off the critical path -->
   <script>
     (function () {
@@ -25,6 +26,7 @@
       setTimeout(load, 4000);
     })();
   </script>
+  {% endif %}
 
   {% include "seo-head.njk" %}
 
@@ -45,7 +47,7 @@
   {% include "organisms/site-footer.njk" %}
 
   <script src="{{ asset.nav }}" defer></script>
-  <script src="{{ asset.newsletter }}" defer></script>
+  {% if not preview %}<script src="{{ asset.newsletter }}" defer></script>{% endif %}
   {% block scripts %}{% endblock %}
 </body>
 </html>

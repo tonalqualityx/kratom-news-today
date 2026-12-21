@@ -43,6 +43,7 @@ A push to `main` builds and deploys through `.github/workflows/deploy.yml`: vali
 - `KNT_NO_PUBLISH=1 bash scripts/daily-publish.sh` is a full test run (research, triage, Troubador writing and review) that writes nothing to the repo, commits nothing and sends nothing; it logs to its own `knt-herald-test-*.log`.
 - A push to `main` is a live deploy. Briefings must pass `npm run validate` first; a title over 80 characters fails for briefings dated 2026-11-08 or later.
 - Every briefing's `slug` must match its filename minus the date prefix.
+- `content/industry-perspective/` stays out of every news collection, news feed and news beat tag (`scripts/validate.js` checks the tags). `scripts/build-preview.sh <abs dir>` builds a private, noindex preview that also renders drafts there.
 - Per `rules.md`: no em dashes and no links from editorial text to commercial pages, including the publisher's own. Check before hand-editing any content.
 - A briefing edit that changes the story gets an update note: `{% update date="..." %}text{% endupdate %}`, plus `date_modified` in the frontmatter.
 - `src/assets/styles.css` and the files in `src/assets/js/` are bundled and hashed by `.eleventy.js` (`ASSET_ENTRIES`). A new top-level CSS or JS file must be added there or it is not emitted under a hashed name.

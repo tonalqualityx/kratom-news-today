@@ -1,18 +1,13 @@
 ---
 title: "Q&A: Drink Yum's Ivan Estrada on a Kratom Beverage Built for Taste"
 slug: "drink-yum-ivan-estrada-kratom-beverage-qa"
-date: "2026-11-25"
+date: "2026-12-21"
 type: "interview"
 section: "industry-perspective"
 section_title: "Industry Perspective"
 content_label: "Interview"
 author: "Mike Dion"
 layout: "opinion"
-# Unpublished draft. Nothing renders and no collection or feed sees it until the
-# publish task (Ivan Estrada's yes) removes these three lines.
-draft: true
-permalink: false
-eleventyExcludeFromCollections: true
 interview_date: "2026-11-13"
 interviewee: "Ivan Estrada"
 summary: "Ivan Estrada, who runs online distribution for the Miami kratom beverage maker Drink Yum, talked with Mike Dion on November 13. He explained why the company built its extract shot around flavor and mitragynine, how it lab tests every barrel for 7-OH, and why he wants Drink Yum poured in kava bars as an entry drink."

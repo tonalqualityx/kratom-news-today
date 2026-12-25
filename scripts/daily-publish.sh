@@ -526,6 +526,8 @@ wait_for_deploy_and_verify() {
 if [ -n "${KNT_LIB_ONLY:-}" ]; then
   return 0 2>/dev/null || exit 0
 fi
+# Bast only: this publishes to a live site and emails subscribers (task 23fe5f42). Anywhere else it stops, exit 5.
+/usr/bin/python3 "$HOME/.claude/tools/machine/machine_role.py" require-main "the KNT daily publish" || exit 5
 
 # --- Main ---
 log "=== KNT Daily Publish starting ==="

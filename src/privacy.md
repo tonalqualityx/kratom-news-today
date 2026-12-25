@@ -3,6 +3,7 @@ layout: layouts/page.njk
 title: Privacy Policy
 permalink: /privacy/index.html
 description: "Kratom News Today's privacy policy, covering data collection, cookies, email subscriptions, and your rights."
+shows_publisher_address: true
 ---
 
 **Effective date:** May 22, 2026

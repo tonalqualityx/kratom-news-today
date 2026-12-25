@@ -372,7 +372,7 @@ The pattern across all of it is consistent. Federal policy remains unsettled, an
 
 ## How to Cite This Report
 
-> Kratom News Today. *The State of Kratom Regulation: 2026 Midyear Report.* Report no. KNT-R-2026-01. Kratom News Today, June 12, 2026. https://kratomnewstoday.com/reports/state-of-kratom-regulation-2026/.
+> Kratom News Today. *The State of Kratom Regulation: 2026 Midyear Report.* Report no. KNT-R-2026-01. Kratom News Today, June 12, 2026. <a href="https://kratomnewstoday.com/reports/state-of-kratom-regulation-2026/"><span class="sr-only no-copy">Permanent address of this report: </span>https://kratomnewstoday.com/reports/state-of-kratom-regulation-2026/</a>.
 
 The report and dataset may be quoted and reused with attribution to Kratom News Today and a link to this page. Journalists on deadline can reach the editor through the [contact page](/contact/) for state-specific status checks or comment.
 

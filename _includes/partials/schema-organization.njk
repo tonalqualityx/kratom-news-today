@@ -12,7 +12,7 @@
   "parentOrganization": {
     "@type": "Organization",
     "name": "{{ site.publisher.name }}",
-    "url": "{{ site.publisher.url }}",
+    "url": "{{ site.publisher.url }}"{% if shows_publisher_address %},
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "{{ site.publisher.address.street }}",
@@ -20,7 +20,7 @@
       "addressRegion": "{{ site.publisher.address.state }}",
       "postalCode": "{{ site.publisher.address.zip }}",
       "addressCountry": "US"
-    }
+    }{% endif %}
   }
 }
 </script>

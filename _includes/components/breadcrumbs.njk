@@ -21,5 +21,5 @@
     {% endif %}
     <li aria-current="page">{{ title }}</li>
   </ol>
-  <a href="/{{ tags | getBeat if tags else '' }}/" class="breadcrumb-back">&larr; Back to {{ tags | getBeat | capitalize if tags else 'Home' }}</a>
+  {% if tags | getBeat %}<a href="/{{ tags | getBeat }}/" class="breadcrumb-back">&larr; Back to {{ tags | getBeat | capitalize }}</a>{% else %}<a href="/" class="breadcrumb-back">&larr; Back to Home</a>{% endif %}
 </nav>

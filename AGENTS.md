@@ -47,6 +47,8 @@ A push to `main` builds and deploys through `.github/workflows/deploy.yml`: vali
 - Per `rules.md`: no em dashes and no links from editorial text to commercial pages, including the publisher's own. Check before hand-editing any content.
 - A briefing edit that changes the story gets an update note: `{% update date="..." %}text{% endupdate %}`, plus `date_modified` in the frontmatter.
 - `src/assets/styles.css` and the files in `src/assets/js/` are bundled and hashed by `.eleventy.js` (`ASSET_ENTRIES`). A new top-level CSS or JS file must be added there or it is not emitted under a hashed name.
+- Pages carry their CSS inline: `lib/page-css.js` swaps the stylesheet link for the rules whose classes are on the page or named in a script that page loads. A class added any other way loses its styles. Test: `node scripts/test-page-css.js`.
+- The search data gives the publisher's street address only on a page with `shows_publisher_address: true` in its frontmatter; set it when the page shows the address.
 - Outbound herbapumps.com links get their `utm_*` parameters from `lib/utm-links.js` at build time; hand-written ones are replaced.
 - The `adImg` shortcode in `.eleventy.js` is synchronous on purpose. Nunjucks does not keep output order for an async shortcode inside a for loop or an include, so an async one moves the in-feed ad out of the briefing list. Keep shortcodes used in templates synchronous.
 - Cache rules (`_site/.htaccess`) are written by `.eleventy.js` at build, not kept as a file in the repo.

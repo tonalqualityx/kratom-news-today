@@ -3,6 +3,7 @@ layout: layouts/page.njk
 title: Contact
 permalink: /contact/index.html
 description: "Contact Kratom News Today for editorial inquiries, story tips, corrections, or advertising."
+shows_publisher_address: true
 ---
 
 **Editorial inquiries, story tips, corrections:** [editor@kratomnewstoday.com](mailto:editor@kratomnewstoday.com)

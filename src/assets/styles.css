@@ -121,6 +121,12 @@ ul, ol {
   border-width: 0;
 }
 
+/* Hidden words that stay out of copied text */
+.no-copy {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
 /* ------------------------------------------------------------
    3. Base Typography
    ------------------------------------------------------------ */
@@ -917,6 +923,7 @@ hr {
   overflow: hidden;
 }
 
+.newsletter-signup h2,
 .newsletter-signup h3 {
   font-size: var(--text-lg);
   margin-top: 0;

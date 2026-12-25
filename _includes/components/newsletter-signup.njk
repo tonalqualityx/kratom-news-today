@@ -1,5 +1,5 @@
 <div class="newsletter-signup">
-  <h3>Get the Daily Briefing</h3>
+  <{{ newsletterTag or "h3" }}>Get the Daily Briefing</{{ newsletterTag or "h3" }}>
   <p>The kratom industry briefing, in your inbox every morning.</p>
   <form class="newsletter-form" action="https://a.klaviyo.com/client/subscriptions/" method="post" data-company-id="{{ klaviyo.publicApiKey }}" data-list-id="{{ klaviyo.listId }}">
     <label for="newsletter-email" class="sr-only">Email address</label>

@@ -245,6 +245,7 @@ module.exports = function (eleventyConfig) {
     search: "src/assets/js/search.js",
   };
   const assetManifest = {};
+  const assetCode = {};
   eleventyConfig.addGlobalData("asset", () => assetManifest);
   eleventyConfig.addGlobalData("preview", PREVIEW);
 
@@ -263,6 +264,7 @@ module.exports = function (eleventyConfig) {
       fs.mkdirSync(path.dirname(dest), { recursive: true });
       fs.writeFileSync(dest, code);
       assetManifest[key] = "/assets/" + rel;
+      assetCode[key] = code;
     }
   });
 
@@ -367,6 +369,16 @@ module.exports = function (eleventyConfig) {
   // comes from data-utm-content on the <a>, campaign from the page URL.
   // ---------------------------------------------------------------------------
   eleventyConfig.addTransform("utmLinks", require("./lib/utm-links")({ source: "kratomnewstoday" }));
+
+  // Each page carries its own CSS inline (lib/page-css.js), so no stylesheet
+  // request blocks the first paint.
+  eleventyConfig.addTransform("pageCss", require("./lib/page-css")(() => {
+    const asset = (key) => ({ url: assetManifest[key], code: assetCode[key] });
+    return {
+      css: asset("styles"),
+      scripts: Object.keys(ASSET_ENTRIES).filter((k) => ASSET_ENTRIES[k].endsWith(".js")).map(asset),
+    };
+  }));
 
   // Preview only: noindex on every page, newsletter form disabled, small banner.
   if (PREVIEW) {

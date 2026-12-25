@@ -1,0 +1,480 @@
+{
+  "tool": "site_audit",
+  "at": "2026-12-25T16:50:02+00:00",
+  "source": "local",
+  "target": "work",
+  "thresholds": {
+    "performance": 90,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audited": [
+    "/",
+    "/regulation/",
+    "/business/",
+    "/science/",
+    "/regulation/page/2/",
+    "/archive/",
+    "/reports/",
+    "/industry-perspective/",
+    "/industry-perspective/drink-yum-ivan-estrada-kratom-beverage-qa/",
+    "/search/",
+    "/about/",
+    "/contact/",
+    "/corrections/",
+    "/editorial-policy/",
+    "/privacy/",
+    "/reports/state-of-kratom-regulation-2026-year-end/",
+    "/reports/state-of-kratom-regulation-2026/",
+    "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+    "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+    "/briefings/iowa-governor-reynolds-calls-total-statewide-kratom-ban/"
+  ],
+  "exit": 1,
+  "summary": "Lighthouse (local, mobile), lowest score across 20 page(s): performance 100, accessibility 98, best practices 100, SEO 100. Gate failed.",
+  "blocking": [
+    {
+      "id": "heading-order",
+      "title": "Heading elements are not in a sequentially-descending order",
+      "category": "accessibility",
+      "kind": "keep",
+      "weight": 3,
+      "page": "/briefings/iowa-governor-reynolds-calls-total-statewide-kratom-ban/"
+    }
+  ],
+  "for_mike": [],
+  "mike_task": null,
+  "waived": [],
+  "assets": "fe683211967274ac",
+  "pages": [
+    {
+      "page": "/",
+      "html": "64f37e38d5a5f6f3",
+      "body": "99ec5b7703727a86",
+      "head": {
+        "title": "Kratom News Today \u2014 The daily briefing on kratom \u2014 regulation, science, business, and what you need to know.",
+        "description": "The daily briefing on kratom \u2014 regulation, science, business, and what you need to know.",
+        "og:title": "Kratom News Today",
+        "og:description": "The daily briefing on kratom \u2014 regulation, science, business, and what you need to know.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/regulation/",
+      "html": "6b4ec95990e33d74",
+      "body": "1d4e09e52ddc2483",
+      "head": {
+        "title": "Regulation \u2014 Kratom News Today",
+        "description": "Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+        "og:title": "Regulation",
+        "og:description": "Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/business/",
+      "html": "4a90a9b9f22bf69f",
+      "body": "d233e6c99b915d26",
+      "head": {
+        "title": "Business \u2014 Kratom News Today",
+        "description": "Kratom business coverage: companies, markets, retail and wholesale trends, financial news.",
+        "og:title": "Business",
+        "og:description": "Kratom business coverage: companies, markets, retail and wholesale trends, financial news.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/science/",
+      "html": "5ac0544fa981efc5",
+      "body": "885172c7220602d4",
+      "head": {
+        "title": "Science \u2014 Kratom News Today",
+        "description": "Kratom science coverage: peer-reviewed research, NIH studies, university programs.",
+        "og:title": "Science",
+        "og:description": "Kratom science coverage: peer-reviewed research, NIH studies, university programs.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/regulation/page/2/",
+      "html": "1a4154b7cbd438f8",
+      "body": "400599ae3e61298e",
+      "head": {
+        "title": "Regulation \u2014 Kratom News Today",
+        "description": "Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+        "og:title": "Regulation",
+        "og:description": "Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/archive/",
+      "html": "d89eea39d898c773",
+      "body": "0c9080d56cf0bd77",
+      "head": {
+        "title": "Archive \u2014 Kratom News Today",
+        "description": "Full archive of all Kratom News Today briefings.",
+        "og:title": "Archive",
+        "og:description": "Full archive of all Kratom News Today briefings.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/reports/",
+      "html": "64901e1823ca860d",
+      "body": "2cbed5be7716b1b1",
+      "head": {
+        "title": "Reports \u2014 Kratom News Today",
+        "description": "In-depth reports from Kratom News Today: comprehensive, sourced analysis of the kratom industry's regulatory, business, and scientific landscape.",
+        "og:title": "Reports",
+        "og:description": "In-depth reports from Kratom News Today: comprehensive, sourced analysis of the kratom industry's regulatory, business, and scientific landscape.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/industry-perspective/",
+      "html": "a1849577c6f04870",
+      "body": "a0de538e2973a2f3",
+      "head": {
+        "title": "Industry Perspective \u2014 Kratom News Today",
+        "description": "Interviews and opinion from people in the kratom industry: founders, makers, retailers and researchers, in their own words.",
+        "og:title": "Industry Perspective",
+        "og:description": "Interviews and opinion from people in the kratom industry: founders, makers, retailers and researchers, in their own words.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/industry-perspective/drink-yum-ivan-estrada-kratom-beverage-qa/",
+      "html": "5d3d20cc3eba164d",
+      "body": "6e3bc2ee6513d5da",
+      "head": {
+        "title": "Q&A: Drink Yum's Ivan Estrada on a Kratom Beverage Built for Taste \u2014 Kratom News Today",
+        "description": "Ivan Estrada, who runs online distribution for the Miami kratom beverage maker Drink Yum, talked with Mike Dion on November 13. He explained why the company built its extract shot around flavor and mitragynine, how it lab tests every barrel for 7-OH, and why he wants Drink Yum poured in kava bars as an entry drink.",
+        "og:title": "Q&A: Drink Yum's Ivan Estrada on a Kratom Beverage Built for Taste",
+        "og:description": "Ivan Estrada, who runs online distribution for the Miami kratom beverage maker Drink Yum, talked with Mike Dion on November 13. He explained why the company built its extract shot around flavor and mitragynine, how it lab tests every barrel for 7-OH, and why he wants Drink Yum poured in kava bars as an entry drink.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/drink-yum-ivan-estrada-kratom-beverage-qa.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/search/",
+      "html": "ce5ca50c470ff258",
+      "body": "3193291446c2a490",
+      "head": {
+        "title": "Search \u2014 Kratom News Today",
+        "description": "Search Kratom News Today briefings.",
+        "og:title": "Search",
+        "og:description": "Search Kratom News Today briefings.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/about/",
+      "html": "1bc584b5e9b9da18",
+      "body": "4cc7f5b3c4fe8960",
+      "head": {
+        "title": "About \u2014 Kratom News Today",
+        "description": "About Kratom News Today, the daily briefing on the kratom industry published by Herba Releaf.",
+        "og:title": "About",
+        "og:description": "About Kratom News Today, the daily briefing on the kratom industry published by Herba Releaf.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "cb844ddf8dce79f3"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/contact/",
+      "html": "a66c74f1ea757fe1",
+      "body": "403d6ee9b3810c79",
+      "head": {
+        "title": "Contact \u2014 Kratom News Today",
+        "description": "Contact Kratom News Today for editorial inquiries, story tips, corrections, or advertising.",
+        "og:title": "Contact",
+        "og:description": "Contact Kratom News Today for editorial inquiries, story tips, corrections, or advertising.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "814da9eba37c84d7"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/corrections/",
+      "html": "ae8756291346dbbc",
+      "body": "ebffa282aa96efb8",
+      "head": {
+        "title": "Corrections \u2014 Kratom News Today",
+        "description": "Kratom News Today corrections policy and recent corrections.",
+        "og:title": "Corrections",
+        "og:description": "Kratom News Today corrections policy and recent corrections.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "8cf2152140cd56d4"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/editorial-policy/",
+      "html": "3d038e10def71282",
+      "body": "6a034ee6569b6cf4",
+      "head": {
+        "title": "Editorial Policy \u2014 Kratom News Today",
+        "description": "Kratom News Today's editorial mission, sourcing standards, and independence policy.",
+        "og:title": "Editorial Policy",
+        "og:description": "Kratom News Today's editorial mission, sourcing standards, and independence policy.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "5c435551010c4e5d"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/privacy/",
+      "html": "2ba76fbc662764c1",
+      "body": "755f90ed57342f1d",
+      "head": {
+        "title": "Privacy Policy \u2014 Kratom News Today",
+        "description": "Kratom News Today's privacy policy, covering data collection, cookies, email subscriptions, and your rights.",
+        "og:title": "Privacy Policy",
+        "og:description": "Kratom News Today's privacy policy, covering data collection, cookies, email subscriptions, and your rights.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "940bf1b607060834"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/reports/state-of-kratom-regulation-2026-year-end/",
+      "html": "20d61022dac6beb3",
+      "body": "bde2a47dd8c785c4",
+      "head": {
+        "title": "The State of Kratom Regulation: 2026 Year-End Report \u2014 Kratom News Today",
+        "description": "As of November 9, 2026, eight states ban kratom by statute or rule and three more stop sales by emergency order, pending rules or enforcement, while 18 states run regulated markets. DEA placed MGPI, MGM-15 and MGM-16 in temporary Schedule I in August and has proposed scheduling 7-OH and MGPI above 1 mg per gram or below a 100-to-1 mitragynine ratio, with an order possible no earlier than November 13. Natural leaf remains federally unscheduled. This report maps the federal threshold fight, all 50 states and DC, the courts, enforcement and a fast-growing layer of local bans.",
+        "og:title": "The State of Kratom Regulation: 2026 Year-End Report",
+        "og:description": "As of November 9, 2026, eight states ban kratom by statute or rule and three more stop sales by emergency order, pending rules or enforcement, while 18 states run regulated markets. DEA placed MGPI, MGM-15 and MGM-16 in temporary Schedule I in August and has proposed scheduling 7-OH and MGPI above 1 mg per gram or below a 100-to-1 mitragynine ratio, with an order possible no earlier than November 13. Natural leaf remains federally unscheduled. This report maps the federal threshold fight, all 50 states and DC, the courts, enforcement and a fast-growing layer of local bans.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/state-of-kratom-regulation-2026-year-end.png",
+        "schema": "ef192b7ce72cce92"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/reports/state-of-kratom-regulation-2026/",
+      "html": "6fa827254b487d64",
+      "body": "3c1871832f271be6",
+      "head": {
+        "title": "The State of Kratom Regulation: 2026 Midyear Report \u2014 Kratom News Today",
+        "description": "As of June 2026, seven states ban kratom outright and Tennessee becomes the eighth on July 1, while 30 states and the District of Columbia regulate the plant in some form, according to the Legislative Analysis and Public Policy Association. The FDA has recommended that the DEA schedule concentrated 7-hydroxymitragynine products while explicitly distinguishing them from natural leaf kratom, and the DEA's review remains pending. This report maps the federal posture, the state patchwork, the courts, and the enforcement wave reshaping the United States kratom market at midyear.",
+        "og:title": "The State of Kratom Regulation: 2026 Midyear Report",
+        "og:description": "As of June 2026, seven states ban kratom outright and Tennessee becomes the eighth on July 1, while 30 states and the District of Columbia regulate the plant in some form, according to the Legislative Analysis and Public Policy Association. The FDA has recommended that the DEA schedule concentrated 7-hydroxymitragynine products while explicitly distinguishing them from natural leaf kratom, and the DEA's review remains pending. This report maps the federal posture, the state patchwork, the courts, and the enforcement wave reshaping the United States kratom market at midyear.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/state-of-kratom-regulation-2026.png",
+        "schema": "b07e6ef65e0cb4eb"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "html": "db8b0195d3fdac63",
+      "body": "5eb9f679cff32973",
+      "head": {
+        "title": "Idaho Falls Bans Kratom Sales as Coroner Cites Six Deaths; Florida Family Sues Botanic Tonics Over Feel Free Extract \u2014 Kratom News Today",
+        "description": "Idaho Falls unanimously banned kratom sales effective July 1 after the Bonneville County coroner attributed six deaths over 18 months to kratom, though the coroner's reported statements do not specify whether the products were concentrated or synthetic 7-hydroxymitragynine (7-OH) preparations or natural leaf kratom. Separately, the parents of a 32-year-old Florida man filed a wrongful death lawsuit against Botanic Tonics over its Feel Free beverage, a concentrated kratom-and-kava extract product that a medical examiner tied to mitragynine toxicity. Both developments concern commercial kratom products rather than any established finding about raw leaf.",
+        "og:title": "Idaho Falls Bans Kratom Sales as Coroner Cites Six Deaths; Florida Family Sues Botanic Tonics Over Feel Free Extract",
+        "og:description": "Idaho Falls unanimously banned kratom sales effective July 1 after the Bonneville County coroner attributed six deaths over 18 months to kratom, though the coroner's reported statements do not specify whether the products were concentrated or synthetic 7-hydroxymitragynine (7-OH) preparations or natural leaf kratom. Separately, the parents of a 32-year-old Florida man filed a wrongful death lawsuit against Botanic Tonics over its Feel Free beverage, a concentrated kratom-and-kava extract product that a medical examiner tied to mitragynine toxicity. Both developments concern commercial kratom products rather than any established finding about raw leaf.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/idaho-falls-kratom-ban-botanic-tonics-wrongful-death.png",
+        "schema": "77c97740697a0f32"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "html": "314750c187a4abd7",
+      "body": "342300a11cba0d47",
+      "head": {
+        "title": "Judge Pauses Philadelphia Kratom Ban for Some Stores \u2014 Kratom News Today",
+        "description": "A Philadelphia judge has temporarily blocked the city from enforcing its kratom ban against three CBD Kratom stores and members of the Pennsylvania Healthy Alternatives Association, The Philadelphia Inquirer reported on December 24, 2026. The order covers natural leaf kratom only. The city does not have a list of the association's members, according to the Inquirer.",
+        "og:title": "Judge Pauses Philadelphia Kratom Ban for Some Stores",
+        "og:description": "A Philadelphia judge has temporarily blocked the city from enforcing its kratom ban against three CBD Kratom stores and members of the Pennsylvania Healthy Alternatives Association, The Philadelphia Inquirer reported on December 24, 2026. The order covers natural leaf kratom only. The city does not have a list of the association's members, according to the Inquirer.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer.png",
+        "schema": "097bbee5504ae329"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/briefings/iowa-governor-reynolds-calls-total-statewide-kratom-ban/",
+      "html": "0edcc4d211ceb0a0",
+      "body": "22505fd2efa87d12",
+      "head": {
+        "title": "Iowa Governor Kim Reynolds Calls for Total Statewide Kratom Ban as Officials Cite 45 Deaths Since 2024 \u2014 Kratom News Today",
+        "description": "Iowa Governor Kim Reynolds called for a total ban on kratom and synthetic variants on September 1, joining state health and public safety officials in a public warning that cited 45 kratom-associated deaths in Iowa since 2024, according to a state news release and Iowa Capital Dispatch reporting. The call goes beyond the DEA's August 26 federal action, which scheduled three synthetic kratom-related compounds while leaving botanical kratom and 7-OH itself unscheduled. Kratom remains legal in Iowa after a Senate regulation bill died without a floor vote earlier this year.",
+        "og:title": "Iowa Governor Kim Reynolds Calls for Total Statewide Kratom Ban as Officials Cite 45 Deaths Since 2024",
+        "og:description": "Iowa Governor Kim Reynolds called for a total ban on kratom and synthetic variants on September 1, joining state health and public safety officials in a public warning that cited 45 kratom-associated deaths in Iowa since 2024, according to a state news release and Iowa Capital Dispatch reporting. The call goes beyond the DEA's August 26 federal action, which scheduled three synthetic kratom-related compounds while leaving botanical kratom and 7-OH itself unscheduled. Kratom remains legal in Iowa after a Senate regulation bill died without a floor vote earlier this year.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/iowa-governor-reynolds-calls-total-statewide-kratom-ban.png",
+        "schema": "461b787fd0b1fb73"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 98,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "category": "accessibility",
+          "kind": "keep",
+          "weight": 3
+        }
+      ],
+      "notes": []
+    }
+  ]
+}

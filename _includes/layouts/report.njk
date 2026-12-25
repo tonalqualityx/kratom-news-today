@@ -34,7 +34,8 @@ layout: base.njk
   },
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "{{ site.url }}{{ page.url }}"
+    "@id": "{{ site.url }}{{ page.url }}",
+    "name": "{{ title }}"
   },
   "articleSection": "Reports",
   "keywords": "{{ tags | join(', ') }}"{% if sources %},

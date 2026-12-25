@@ -12,7 +12,7 @@ layout: base.njk
   {% for post in posts %}
   <article class="archive-item">
     <span class="beat-label beat-{{ post.data.tags | getBeat }}">{{ post.data.tags | getBeat | capitalize }}</span>
-    <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
+    <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
     <time datetime="{{ post.date | dateISO }}">{{ post.date | dateFormat }}</time>
   </article>
   {% endfor %}

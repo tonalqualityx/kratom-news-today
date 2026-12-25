@@ -461,17 +461,20 @@ hr {
   border-bottom: 1px solid var(--color-border);
 }
 
+.briefing-card h2,
 .briefing-card h3 {
   font-size: var(--text-xl);
   margin-top: var(--space-2);
   margin-bottom: var(--space-2);
 }
 
+.briefing-card h2 a,
 .briefing-card h3 a {
   color: var(--color-text);
   text-decoration: none;
 }
 
+.briefing-card h2 a:hover,
 .briefing-card h3 a:hover {
   color: var(--color-accent);
 }
@@ -668,6 +671,7 @@ hr {
   align-items: baseline;
 }
 
+.archive-item h2,
 .archive-item h3 {
   font-size: var(--text-base);
   margin: 0;
@@ -675,11 +679,13 @@ hr {
   min-width: 200px;
 }
 
+.archive-item h2 a,
 .archive-item h3 a {
   color: var(--color-text);
   text-decoration: none;
 }
 
+.archive-item h2 a:hover,
 .archive-item h3 a:hover {
   color: var(--color-accent);
 }

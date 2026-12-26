@@ -553,6 +553,9 @@ hr {
   overflow-wrap: break-word;
 }
 
+/* A table wider than a phone scrolls in its own box, not the whole page. */
+.table-scroll { overflow-x: auto; }
+
 .briefing-header {
   margin-bottom: var(--space-6);
 }

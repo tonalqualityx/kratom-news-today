@@ -374,6 +374,8 @@ Sixteen states have an age limit and little else, or no statewide kratom law. Se
 
 ## State-by-State Status as of November 9, 2026
 
+<div class="table-scroll" role="region" aria-label="Kratom law by state" tabindex="0">
+
 | State | Status | Minimum age | 2026 notes |
 |---|---|---|---|
 | Alabama | Full ban | Banned | Schedule I since 2016; statewide enforcement operation since May |
@@ -427,6 +429,8 @@ Sixteen states have an age limit and little else, or no statewide kratom law. Se
 | West Virginia | Regulated market | 21 online; in-store not confirmed | SB 985 in force Jun 12 |
 | Wisconsin | Full ban | Banned | No 2026 change found |
 | Wyoming | Regulated market | 21 | SF0056 in force Jul 1; 2 percent 7-OH cap |
+
+</div>
 
 Sources for every row are in the [downloadable dataset](/assets/data/state-of-kratom-regulation-2026-year-end.csv).
 

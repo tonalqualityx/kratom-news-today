@@ -655,7 +655,9 @@ prepare_site() {
   done
   (cd "$SITE_DIR" && in_turn npm run build) >> "$LOG_FILE" 2>&1 || { log "ERROR: the site build failed with today's stories."; return 1; }
   # The home page's headline is the newest story. A second agent reads it once per version; the check asks for that.
-  python3 "$WRIGHT/lib/headline_gate.py" review "$SITE_DIR" --build "$SITE_DIR/_site" >> "$LOG_FILE" 2>&1 \
+  # Without --pages it reads only headlines the live site does not show yet, such as a new listing page's.
+  { python3 "$WRIGHT/lib/headline_gate.py" review "$SITE_DIR" --build "$SITE_DIR/_site" --pages / &&
+    python3 "$WRIGHT/lib/headline_gate.py" review "$SITE_DIR" --build "$SITE_DIR/_site"; } >> "$LOG_FILE" 2>&1 \
     || log "WARN: the headline review did not pass (see above); the update check decides."
   git -C "$SITE_DIR" add content/briefings
   if git -C "$SITE_DIR" diff --cached --quiet; then log "ERROR: these stories are already in the site."; return 1; fi

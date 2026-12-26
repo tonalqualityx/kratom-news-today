@@ -374,7 +374,7 @@ Sixteen states have an age limit and little else, or no statewide kratom law. Se
 
 ## State-by-State Status as of November 9, 2026
 
-<div class="table-scroll" role="region" aria-label="Kratom law by state" tabindex="0">
+<div role="region" aria-label="Kratom law by state" tabindex="0">
 
 | State | Status | Minimum age | 2026 notes |
 |---|---|---|---|

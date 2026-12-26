@@ -7,8 +7,8 @@ layout: base.njk
 {
   "@context": "https://schema.org",
   "@type": "NewsArticle",
-  "headline": "{{ title }}",
-  "description": "{{ summary }}",
+  "headline": {{ title | json | safe }},
+  "description": {{ summary | json | safe }},
   "image": "{{ site.url }}/assets/og-images/{{ slug }}.png",
   "datePublished": "{{ date | dateISO }}",
   "dateModified": "{{ date_modified | dateISO if date_modified else date | dateISO }}",
@@ -35,18 +35,18 @@ layout: base.njk
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "{{ site.url }}{{ page.url }}",
-    "name": "{{ title }}"
+    "name": {{ title | json | safe }}
   },
-  "articleSection": "{{ tags | getBeat | capitalize }}",
-  "keywords": "{{ tags | join(', ') }}"{% if sources %},
+  "articleSection": {{ tags | getBeat | capitalize | json | safe }},
+  "keywords": {{ tags | join(', ') | json | safe }}{% if sources %},
   "citation": [
     {% for source in sources %}
     {
       "@type": "CreativeWork",
-      "name": "{{ source.title }}",
-      "url": "{{ source.url }}",
-      "publisher": "{{ source.publisher }}"{% if source.published %},
-      "datePublished": "{{ source.published }}"{% endif %}
+      "name": {{ source.title | json | safe }},
+      "url": {{ source.url | json | safe }},
+      "publisher": {{ source.publisher | json | safe }}{% if source.published %},
+      "datePublished": {{ source.published | json | safe }}{% endif %}
     }{% if not loop.last %},{% endif %}
     {% endfor %}
   ]{% endif %}

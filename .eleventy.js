@@ -133,6 +133,12 @@ module.exports = function (eleventyConfig) {
     return d.toISOString();
   });
 
+  // Browser tab title, 80 characters at most (lib/page-title.js)
+  eleventyConfig.addFilter("pageTitle", require("./lib/page-title"));
+
+  // A value as JSON, safe inside a <script>: search data must hold the real characters, not HTML entities
+  eleventyConfig.addFilter("json", (value) => JSON.stringify(value ?? "").replace(/</g, "\\u003c"));
+
   // Truncate to N characters with ellipsis
   eleventyConfig.addFilter("truncate", (str, len) => {
     if (!str) return "";
@@ -369,6 +375,9 @@ module.exports = function (eleventyConfig) {
   // comes from data-utm-content on the <a>, campaign from the page URL.
   // ---------------------------------------------------------------------------
   eleventyConfig.addTransform("utmLinks", require("./lib/utm-links")({ source: "kratomnewstoday" }));
+
+  // Links to a PDF open in a new tab and say so (lib/pdf-links.js).
+  eleventyConfig.addTransform("pdfLinks", require("./lib/pdf-links")());
 
   // Each page carries its own CSS inline (lib/page-css.js), so no stylesheet
   // request blocks the first paint.

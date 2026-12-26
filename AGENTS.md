@@ -32,13 +32,20 @@ npm run serve
 npm run validate
 ```
 
-`npm run validate` checks every briefing's frontmatter, slug and title length (CI runs it before the build). Tests for the publish script's deploy guards: `bash scripts/test-deploy-guards.sh`.
+`npm run build` makes the whole site: share images, pages, search index. `npm run validate` checks every briefing's frontmatter, slug and title length (CI runs it before the build). Tests for the daily job: `bash scripts/test-publish-gate.sh` (which stories go out) and `bash scripts/test-deploy-guards.sh` (deploy watch and email).
 
-A push to `main` builds and deploys through `.github/workflows/deploy.yml`: validate, OG images, build, search index, rsync, then Varnish and Cloudflare purges. It also rebuilds daily at 15:00 UTC because the news sitemap is date-windowed. Nothing deploys from any other branch.
+Go live one way. It refuses a version with no passed `care.py check` (Wright skill, `references/close-out-audit.md`), then pushes `main`:
+
+```
+~/.claude/skills/wright/.venv/bin/python ~/.claude/skills/wright/lib/care/go_live.py --root . --task <card id>
+```
+
+The push runs `.github/workflows/deploy.yml`: validate, `npm run build`, `scripts/care_gate.py verify` (stops the deploy when these exact files have no passed check) and `stamp` (writes which version is live to kratomnewstoday.com/build.json), rsync, then Varnish and Cloudflare purges. It also rebuilds daily at 15:00 UTC because the news sitemap is date-windowed; that is the same checked version. Nothing deploys from any other branch. `scripts/care_gate.py` is a copy of the Wright master; never edit it here.
 
 ## Gotchas
 
-- The daily publish cron (8am ET) runs `scripts/daily-publish.sh` inside the main checkout at `/home/mike/Documents/kratom-news-today`, then commits and pushes to `main`. Do not leave that checkout on another branch or with half-finished edits; work in a worktree.
+- The daily publish cron runs `scripts/daily-publish.sh` from the main checkout at `/home/mike/Documents/kratom-news-today` every morning (`crontab -l` has the time). The agent only writes and reviews. The script then makes a private copy of the site in `/tmp/knt-site-*`, plans and checks the stories there (job name `knt-daily-publish`), and goes live from it. A story the check names is held back in `drafts/failed/` and the others go out; a failure on no story of its own publishes nothing. Do not leave the main checkout on another branch or with half-finished edits; work in a worktree.
+- `KNT_REPO_DIR`, `KNT_POSTS_DIR` and `KNT_LIB_ONLY=1` let the publishing half run against a throwaway clone; `scripts/test-publish-gate.sh` shows how.
 - The daily publish reports each run and briefing (stage and faults) to Citadel's `/content` screen through `~/.claude/tools/content-feed/report.py`; a report never stops the run, and reports are off under `KNT_NO_PUBLISH`.
 - `KNT_NO_PUBLISH=1 bash scripts/daily-publish.sh` is a full test run (research, triage, Troubador writing and review) that writes nothing to the repo, commits nothing and sends nothing; it logs to its own `knt-herald-test-*.log`.
 - A push to `main` is a live deploy. Briefings must pass `npm run validate` first; a title over 80 characters fails for briefings dated 2026-11-08 or later.
@@ -47,6 +54,10 @@ A push to `main` builds and deploys through `.github/workflows/deploy.yml`: vali
 - Per `rules.md`: no em dashes and no links from editorial text to commercial pages, including the publisher's own. Check before hand-editing any content.
 - A briefing edit that changes the story gets an update note: `{% update date="..." %}text{% endupdate %}`, plus `date_modified` in the frontmatter.
 - `src/assets/styles.css` and the files in `src/assets/js/` are bundled and hashed by `.eleventy.js` (`ASSET_ENTRIES`). A new top-level CSS or JS file must be added there or it is not emitted under a hashed name.
+- The browser tab title is the story title plus the site name, 80 characters at most (`lib/page-title.js`). A story dated 2026-12-27 or later leaves the site name off when both do not fit.
+- `lib/pdf-links.js` makes every link to a PDF open in a new tab and say so. Do not add that by hand.
+- Values in search data go through the `json` filter (`{{ title | json | safe }}`), never inside typed quotes, or quotes and apostrophes reach search engines as HTML codes.
+- In listings, the topic label sits before each story's title, and the topic link on a story is a `<nav>`. Moving either makes the update check re-read hundreds of links every day.
 - Pages carry their CSS inline: `lib/page-css.js` swaps the stylesheet link for the rules whose classes are on the page or named in a script that page loads. A class added any other way loses its styles. Test: `node scripts/test-page-css.js`.
 - The search data gives the publisher's street address only on a page with `shows_publisher_address: true` in its frontmatter; set it when the page shows the address.
 - Outbound herbapumps.com links get their `utm_*` parameters from `lib/utm-links.js` at build time; hand-written ones are replaced.

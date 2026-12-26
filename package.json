@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Kratom News Today - Daily briefing on the kratom industry",
   "scripts": {
-    "build": "npx @11ty/eleventy",
+    "build": "node scripts/generate-all-og-images.js && eleventy && node scripts/build-search-index.js",
     "serve": "npx @11ty/eleventy --serve",
     "validate": "node scripts/validate.js",
     "build-search": "node scripts/build-search-index.js"

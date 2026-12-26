@@ -16,5 +16,12 @@
       "prod": "main"
     },
     "notes": "GitHub Actions (.github/workflows/deploy.yml) builds on push to main and on a daily 15:00 UTC cron, then rsyncs _site/ to Cloudways and purges the Varnish and Cloudflare caches. No Cloudflare Pages project and no staging branch. The Herald daily publish commits briefings to content/ at the repo root."
+  },
+  "care": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "live_url": "https://kratomnewstoday.com",
+    "live_branch": "main",
+    "deploy_branch": "main",
+    "route": "github"
   }
 }

@@ -1,5 +1,5 @@
 <div class="article-meta">
-  <a href="/{{ tags | getBeat }}/" class="beat-label beat-{{ tags | getBeat }}">{{ tags | getBeat | capitalize }}</a>
+  <nav aria-label="Topic"><a href="/{{ tags | getBeat }}/" class="beat-label beat-{{ tags | getBeat }}">{{ tags | getBeat | capitalize }}</a></nav>
   <time datetime="{{ date | dateISO }}">{{ date | dateFormat }}</time>
   <span class="byline">{{ site.author }}</span>
   <span class="reading-time">{{ content | readingTime }}</span>

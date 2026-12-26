@@ -547,6 +547,12 @@ hr {
 /* ------------------------------------------------------------
    8. Article Page
    ------------------------------------------------------------ */
+/* A long web address in a story wraps instead of pushing the page wider than a phone */
+.briefing {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
 .briefing-header {
   margin-bottom: var(--space-6);
 }
@@ -586,6 +592,11 @@ hr {
   display: flex;
   flex-direction: column;
   gap: var(--space-8);
+}
+
+/* The topic link sits in the row like the date beside it */
+.article-meta nav {
+  display: contents;
 }
 
 /* Article meta */
@@ -739,10 +750,11 @@ hr {
   border-top: 1px solid var(--color-border);
 }
 
-.sources h3 {
+.sources h2 {
   font-size: var(--text-lg);
   border-bottom: none;
   margin-top: 0;
+  margin-bottom: var(--space-3);
 }
 
 .sources-list {
@@ -784,10 +796,11 @@ hr {
   margin-top: var(--space-8);
 }
 
-.related-coverage h3 {
+.related-coverage h2 {
   font-size: var(--text-lg);
   border-bottom: none;
   margin-top: 0;
+  margin-bottom: var(--space-3);
 }
 
 .related-list {

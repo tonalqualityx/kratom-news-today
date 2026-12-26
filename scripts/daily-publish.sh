@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
-# KNT Daily Publish — runs Herald, publishes the briefing, sends the daily email
-# Called by system cron at 8am ET daily
+# KNT Daily Publish: runs Herald, has each story written and reviewed, runs the update check on them
+# (Wright care.py: search, accessibility, images, speed), puts them live and sends the daily email.
+# Called by system cron every morning (crontab -l). Nothing is pushed without a passed check.
 set -euo pipefail
 
 # --- Config ---
-REPO_DIR="/home/mike/Documents/kratom-news-today"
+REPO_DIR="${KNT_REPO_DIR:-/home/mike/Documents/kratom-news-today}"   # KNT_REPO_DIR: a rehearsal on another clone
 LOG_DIR="/home/mike/.local/log"
 LOG_FILE="$LOG_DIR/knt-herald-$(date +%Y-%m-%d).log"
 # A test run (KNT_NO_PUBLISH=1) logs to its own file so the job watch never reads it as the day's run.
@@ -20,6 +21,12 @@ RESEARCH_RETRY_DELAY=60
 PUBLISH_TIMEOUT=1800   # hard wall-clock cap for the claude SYNTHESIS+publish step (30 min).
 MAX_ATTEMPTS=2         # synthesis attempts if no briefing lands.
 HERALD_DIR="/home/mike/.claude/skills/herald"
+TROUBADOR_SKILL="/home/mike/.claude/skills/troubador"
+TROUBADOR_CLIENT="/home/mike/Documents/Troubador/clients/kratom-news-today"
+TROUBADOR_POSTS="${KNT_POSTS_DIR:-$TROUBADOR_CLIENT/posts/$(date +%Y-%m)}"
+WRIGHT="/home/mike/.claude/skills/wright"   # the update check: lib/care/care.py and go_live.py
+CARE_JOB="knt-daily-publish"
+CHECK_ROUNDS=4         # a held-back story, a push that lost a race or a check that could not run takes a new round
 
 # --- Deploy-watch / liveness config ---
 # The GitHub Action "Build and Deploy" is a SEPARATE system that can fail AFTER
@@ -298,7 +305,7 @@ PYEOF
 extract_article_data() {
   local slug="$1"
   local file
-  file=$(ls "$REPO_DIR/content/briefings/"*"$slug"*.md 2>/dev/null | head -1)
+  file=$(ls "${SITE_DIR:-$REPO_DIR}/content/briefings/"*"-$slug.md" 2>/dev/null | head -1)
   if [ -z "$file" ]; then
     log "WARN: could not find briefing file for slug '$slug', skipping email entry"
     echo "{}"
@@ -521,6 +528,186 @@ wait_for_deploy_and_verify() {
   return 1
 }
 
+# --- The update check: every story passes it before its push --------------------
+# The stories are planned, built, checked and pushed from a private copy of the site on main, so nothing
+# unfinished in the shared checkout ever ships with them. GitHub refuses a push with no passed check.
+SITE_DIR=""            # that copy
+GOOD=()                # the slugs still going out
+care() {   # care <care|go_live> <arguments>
+  local tool="$1"; shift
+  "$WRIGHT/.venv/bin/python" "$WRIGHT/lib/care/$tool.py" "$@" >> "$LOG_FILE" 2>&1
+}
+
+# Prints the folder of a fresh private copy.
+site_copy() {
+  local dir; dir="$(mktemp -d "/tmp/knt-site-XXXXXX")/kratom-news-today"
+  git clone -q --branch main "$REPO_DIR" "$dir" || return 1
+  git -C "$dir" remote set-url origin "$(git -C "$REPO_DIR" remote get-url origin)" || return 1
+  git -C "$dir" config user.name "Bast" && git -C "$dir" config user.email "bast@becomeindelible.com" || return 1
+  echo "$dir"
+}
+
+# Why a written story may not go out, or nothing. Compliance and Fact and citation must each end at a pass.
+story_problem() {   # story_problem <slug>
+  python3 - "$TROUBADOR_POSTS/$1" "$1" << 'PYEOF'
+import json, re, sys
+from pathlib import Path
+folder, slug = Path(sys.argv[1]), sys.argv[2]
+def problem():
+    draft = folder / "content.md"
+    if not draft.is_file():
+        return "no content.md in its post folder"
+    text = draft.read_text(encoding="utf-8")
+    named = re.search(r'^slug:\s*["\']?([^"\'\n]+)', text, re.M)
+    if not named or named.group(1).strip() != slug:
+        return "the slug in content.md is not %s" % slug
+    if not re.search(r'^date:\s*["\']?\d{4}-\d\d-\d\d', text, re.M):
+        return "content.md has no date"
+    for check in ("compliance", "fact-citation"):
+        try:
+            got = json.loads((folder / "review" / (check + ".json")).read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            return "no readable %s review" % check
+        if str(got.get("status") or got.get("verdict")).lower() != "pass":
+            return "its %s review is not a pass" % check
+print(problem() or "")
+PYEOF
+}
+
+# The slugs this run wrote: what the agent reported, else (it was cut off before it could) each post folder
+# written since $1 whose review is complete.
+written_stories() {   # written_stories <file made before the run> <the agent's output>
+  python3 - "$1" "$2" "$TROUBADOR_POSTS" << 'PYEOF'
+import json, re, sys
+from pathlib import Path
+marker, output, posts = Path(sys.argv[1]), Path(sys.argv[2]), Path(sys.argv[3])
+for line in reversed(re.findall(r'\{"status"[^}]*\}', output.read_text(encoding="utf-8", errors="replace"))):
+    try:
+        slugs = json.loads(line).get("slugs")
+    except ValueError:
+        continue
+    if slugs:
+        print("\n".join(dict.fromkeys(s for s in slugs if re.fullmatch(r"[a-z0-9-]+", str(s)))))
+        sys.exit()
+since = marker.stat().st_mtime
+for f in sorted(posts.glob("*/content.md")):
+    if f.stat().st_mtime >= since and (f.parent / "review" / "fact-citation.json").is_file():
+        print(f.parent.name)
+PYEOF
+}
+
+# Hold one story back: out of GOOD, kept in drafts/failed/ with the reason in the log.
+drop_story() {   # drop_story <slug> <why>
+  local s left=()
+  log "HELD BACK: $1 is not published: $2"
+  for s in "${GOOD[@]}"; do [ "$s" = "$1" ] || left+=("$s"); done
+  GOOD=("${left[@]}")
+  [ -f "$TROUBADOR_POSTS/$1/content.md" ] || return 0
+  mkdir -p "$REPO_DIR/drafts/failed" && cp "$TROUBADOR_POSTS/$1/content.md" "$REPO_DIR/drafts/failed/$(date +%F)-$1.md" || true
+}
+
+briefing_file() {   # the file name a story takes in content/briefings/
+  local d; d=$(sed -nE "s/^date:[[:space:]]*[\"']?([0-9]{4}-[0-9]{2}-[0-9]{2}).*/\1/p" "$TROUBADOR_POSTS/$1/content.md" | head -1)
+  echo "$d-$1.md"
+}
+
+plan_stories() {   # the plan comes before the stories are in the site; --late when main holds something not live yet
+  local s pages=()
+  for s in "${GOOD[@]}"; do pages+=(--new-page "/briefings/$s/"); done
+  care care plan --root "$SITE_DIR" --job "$CARE_JOB" --kind article "${pages[@]}" "$@" \
+    --ask "Daily briefings: $(echo "${GOOD[*]}" | cut -c1-280)"
+}
+
+# One round's commit: main as it is now, plus the stories in GOOD. Stories the validator names are held back.
+prepare_site() {
+  local s f files out bad
+  git -C "$SITE_DIR" fetch -q origin main >> "$LOG_FILE" 2>&1 && git -C "$SITE_DIR" reset -q --hard origin/main || {
+    log "ERROR: could not bring the site copy up to date."; return 1; }
+  rm -f "$SITE_DIR/.wright/care/plan-$CARE_JOB.json"
+  plan_stories || plan_stories --late || { log "ERROR: the update check could not plan these stories."; return 1; }
+  [ -d "$SITE_DIR/node_modules" ] || npm --prefix "$SITE_DIR" ci >> "$LOG_FILE" 2>&1 || { log "ERROR: npm ci failed."; return 1; }
+  while :; do
+    [ "${#GOOD[@]}" -gt 0 ] || return 2
+    git -C "$SITE_DIR" clean -fdq content/briefings
+    files=()
+    for s in "${GOOD[@]}"; do
+      f="$SITE_DIR/content/briefings/$(briefing_file "$s")"
+      cp "$TROUBADOR_POSTS/$s/content.md" "$f" || return 1
+      files+=("$f")
+    done
+    python3 "$SITE_DIR/scripts/settle-links.py" "$SITE_DIR" "${files[@]}" >> "$LOG_FILE" 2>&1 || return 1
+    out=$(cd "$SITE_DIR" && node scripts/validate.js 2>&1) && break
+    echo "$out" >> "$LOG_FILE"
+    bad=0
+    for s in "${GOOD[@]}"; do
+      if echo "$out" | grep -vi "not found in current collection" | grep -qF -- "-$s.md: "; then
+        drop_story "$s" "npm run validate names it (see above)"; bad=1
+      fi
+    done
+    [ "$bad" -eq 1 ] || { log "ERROR: npm run validate failed, and not on today's stories."; return 1; }
+  done
+  (cd "$SITE_DIR" && npm run build) >> "$LOG_FILE" 2>&1 || { log "ERROR: the site build failed with today's stories."; return 1; }
+  # The home page's headline is the newest story. A second agent reads it once per version; the check asks for that.
+  python3 "$WRIGHT/lib/headline_gate.py" review "$SITE_DIR" --build "$SITE_DIR/_site" >> "$LOG_FILE" 2>&1 \
+    || log "WARN: the headline review did not pass (see above); the update check decides."
+  git -C "$SITE_DIR" add content/briefings
+  if git -C "$SITE_DIR" diff --cached --quiet; then log "ERROR: these stories are already in the site."; return 1; fi
+  git -C "$SITE_DIR" commit -q -m "$(commit_message)" >> "$LOG_FILE" 2>&1
+}
+
+commit_message() {
+  local s titles=()
+  for s in "${GOOD[@]}"; do titles+=("$(story_title "$s")"); done
+  if [ "${#GOOD[@]}" -eq 1 ]; then echo "publish: ${titles[0]}"; return; fi
+  echo "publish: ${#GOOD[@]} briefings"; echo; printf -- '- %s\n' "${titles[@]}"
+}
+story_title() { sed -nE 's/^title:[[:space:]]*//p' "$TROUBADOR_POSTS/$1/content.md" | head -1 | sed -E "s/^[\"']//; s/[\"'][[:space:]]*\$//"; }
+
+# The stories the failed check names, one slug per line.
+stories_the_check_names() {
+  python3 - "${CARE_STATE_DIR:-$HOME/.local/state/wright/care}/$(basename "$SITE_DIR")/last.json" "${GOOD[@]}" << 'PYEOF'
+import json, sys
+try:
+    failed = json.load(open(sys.argv[1]))["failed"]
+except (OSError, ValueError, KeyError):
+    failed = []
+for slug in sys.argv[2:]:
+    if any(line.startswith("- /briefings/%s/ " % slug) for line in failed):
+        print(slug)
+PYEOF
+}
+
+# Check, then go live. Returns 0 once main holds the stories left in GOOD.
+publish_stories() {
+  local round rc s named
+  for round in $(seq 1 "$CHECK_ROUNDS"); do
+    rc=0; prepare_site || rc=$?
+    [ "$rc" -eq 2 ] && { log "ERROR: every story was held back; nothing published."; return 1; }
+    [ "$rc" -eq 0 ] || return 1
+    log "Running the update check on ${#GOOD[@]} story(ies), round $round of $CHECK_ROUNDS..."
+    rc=0; care care check --root "$SITE_DIR" --job "$CARE_JOB" --route job || rc=$?
+    if [ "$rc" -eq 1 ]; then
+      named=$(stories_the_check_names)
+      [ -n "$named" ] || { log "ERROR: the update check did not pass, and not on a story of its own; nothing published. What it named is above in $LOG_FILE."; return 1; }
+      for s in $named; do drop_story "$s" "the update check names it (see above)"; done
+      continue
+    elif [ "$rc" -ne 0 ]; then
+      log "WARN: the update check could not run (exit $rc)."
+      continue
+    fi
+    log "Update check passed. Going live..."
+    rc=0; CARE_LIVE_TIMEOUT="${CARE_LIVE_TIMEOUT:-600}" care go_live --root "$SITE_DIR" --job "$CARE_JOB" || rc=$?
+    [ "$rc" -eq 0 ] && return 0
+    if [ "$(git -C "$SITE_DIR" ls-remote origin refs/heads/main | cut -f1)" = "$(git -C "$SITE_DIR" rev-parse HEAD)" ]; then
+      log "Pushed, and the live site does not show this version yet; the deploy watch takes it from here."
+      return 0
+    fi
+    log "WARN: going live was refused or the push lost a race (exit $rc)."
+  done
+  log "ERROR: the stories did not go live after $CHECK_ROUNDS rounds."
+  return 1
+}
+
 # Allow `KNT_LIB_ONLY=1 source scripts/daily-publish.sh` to load the functions and
 # config above WITHOUT executing the pipeline below — used by the test harness.
 if [ -n "${KNT_LIB_ONLY:-}" ]; then
@@ -529,6 +716,8 @@ fi
 # Bast only: this publishes to a live site and emails subscribers (task 23fe5f42). Anywhere else it stops, exit 5.
 /usr/bin/python3 "$HOME/.claude/tools/machine/machine_role.py" require-main "the KNT daily publish" || exit 5
 
+# Fleet pause (item 8): one file stops the fleet. Remove with fleet-pause off.
+[ -f "${BAST_DISPATCH_PAUSE_FILE:-/home/mike/.bast-dispatch-paused}" ] && { echo "$(date -Is) fleet pause: skipped" >> "$LOG_FILE"; exit 0; }
 # --- Main ---
 log "=== KNT Daily Publish starting ==="
 report --piece "$REPORT_RUN_KEY" --run "$REPORT_RUN_DATE" --title "Briefings for $REPORT_RUN_DATE" --stage research
@@ -541,10 +730,6 @@ git pull --ff-only origin main >> "$LOG_FILE" 2>&1 || {
   notice "⚠ KNT daily publish failed: git pull error. Check $LOG_FILE"
   exit 1
 }
-
-# Record where we started so we can detect what (if anything) got published,
-# independent of whatever Claude prints to stdout.
-START_HEAD=$(git rev-parse HEAD)
 
 # --- Auth preflight (cheap, BEFORE the expensive research call) ---
 # The synthesis/publish step shells out to `claude -p`, which fails fast with
@@ -624,22 +809,19 @@ fi
 # --- The writing step goes through Troubador (handbook 14b and 14c; Citadel task 60164cc4) ---
 # Herald still does the research (above), the triage and the no_news exit. Each story that
 # passes triage is written through the Troubador skill on its sourced-synthesis path, client
-# kratom-news-today, in a post folder under TROUBADOR_POSTS; Troubador's review checks run on
-# it; then Herald's frontmatter schema, write phase, OG image, deploy watch, liveness check and
-# the Klaviyo send carry on as before.
+# kratom-news-today, in a post folder under TROUBADOR_POSTS, and Troubador's review checks run on
+# it. The agent stops there. This script takes the stories from the post folders, runs the update
+# check, puts them live, watches the deploy, checks the pages and sends the Klaviyo email.
 #
 # KNT_NO_PUBLISH=1 is the test switch: research, triage, writing and every review check run
 # for real, but nothing is written to the repo, committed, pushed or emailed. The script logs
 # the agent's status line and exits after the writing step.
-TROUBADOR_SKILL="/home/mike/.claude/skills/troubador"
-TROUBADOR_CLIENT="/home/mike/Documents/Troubador/clients/kratom-news-today"
-TROUBADOR_POSTS="$TROUBADOR_CLIENT/posts/$(date +%Y-%m)"
 KNT_NO_PUBLISH="${KNT_NO_PUBLISH:-}"
 
 if [ -n "$KNT_NO_PUBLISH" ]; then
   PUBLISH_STEP="3. PUBLISHING IS OFF for this run (test mode). Do NOT run Herald's write phase, do NOT write anything into $REPO_DIR, do NOT generate an OG image, do NOT commit and do NOT push. Leave each finished draft in its post folder as content.md. Check each draft's frontmatter against the schema by reading it."
 else
-  PUBLISH_STEP="3. For each briefing that passed its review, write it with Herald's write phase: cd ~/.claude/skills/herald && .venv/bin/python run_phase.py write --config-dir $REPO_DIR --draft /tmp/herald-draft-<slug>.md (copy the post folder's content.md there first). Then follow agent-docs/publishing-workflow.md: validate, generate the OG image (node scripts/generate-og-image.js --slug=<slug> --title=\"<title>\" --beat=<beat> --date=\"<date>\"), move it into content/briefings/, commit with message 'publish: <title>', and push origin main. A briefing that failed its review is never published: copy it to $REPO_DIR/drafts/failed/<date>-<slug>.md and leave it uncommitted."
+  PUBLISH_STEP="3. Leave each briefing that passed its review in its post folder as content.md. The shell takes it from there: it copies it into the site, runs the update check, publishes it and sends the email. Do NOT run Herald's write phase, do NOT write into $REPO_DIR (except drafts/failed/ below), do NOT generate an OG image, do NOT commit and do NOT push. A briefing that failed its review is never published: copy it to $REPO_DIR/drafts/failed/<date>-<slug>.md and leave it uncommitted."
 fi
 
 PUBLISH_PROMPT="You are running the KNT daily publishing workflow. Herald's RESEARCH PHASE IS ALREADY DONE — do NOT run it again and do NOT run \`herald run\`. The research findings (with related-coverage context and the loaded config) are saved as JSON at:
@@ -662,7 +844,7 @@ $PUBLISH_STEP
 
 4. Output ONLY a JSON object on the last line: {\"status\":\"success\",\"slugs\":[\"the-slug\"],\"post_folders\":[\"<abs path>\"]}. If triage finds no publishable new development (a real no-news day, NOT a technical failure), skip writing and output {\"status\":\"no_news\",\"message\":\"why nothing was publishable\"}. If every story was written but none passed its review, output {\"status\":\"error\",\"message\":\"review failed: <which check, which slug>\"}. On a technical failure output {\"status\":\"error\",\"message\":\"what went wrong\"}.
 
-CRITICAL EXECUTION RULES: run every command in the FOREGROUND and wait for it. Do NOT run anything in the background, do NOT schedule a wakeup, do NOT wait for a notification, do NOT ask questions. The research file already exists, so there is nothing long-running to wait on. The one sub-agent in step 2d runs in the foreground (run_in_background false) and you wait for its result. Complete the triage, writing, review and publish in this single turn, then exit."
+CRITICAL EXECUTION RULES: run every command in the FOREGROUND and wait for it. Do NOT run anything in the background, do NOT schedule a wakeup, do NOT wait for a notification, do NOT ask questions. The research file already exists, so there is nothing long-running to wait on. The one sub-agent in step 2d runs in the foreground (run_in_background false) and you wait for its result. Complete the triage, writing and review in this single turn, then exit."
 
 # Run the publish step under a hard wall-clock timeout. timeout sends SIGTERM at
 # the limit, then SIGKILL 30s later if it's still alive — so a hung Claude can no
@@ -716,31 +898,26 @@ run_publish() {
   if [ "$rc" -eq 124 ]; then
     LAST_ATTEMPT_REASON="timeout"
   elif grep -qiE 'Exceeded USD budget|max-budget' "$ATTEMPT_OUT"; then
-    # Budget-cap exit: NOT a real failure on its own — it usually means the run
+    # Budget-cap exit: NOT a real failure on its own. It usually means the run
     # finished its briefing(s) and only then ran over. Flag the reason so the log
     # and the failure notice read "budget", distinct from a genuine ERROR. The
-    # published-files check below remains the real arbiter of success.
+    # reviewed stories in the post folders remain the real arbiter of success.
     LAST_ATTEMPT_REASON="budget"
   fi
   return "$rc"
 }
 
-# Print newly-added/modified briefing files since START_HEAD (empty if none committed).
-new_briefings() {
-  git diff --name-only --diff-filter=AM "$START_HEAD" HEAD -- content/briefings/ 2>/dev/null | grep '\.md$' || true
-}
-
-PUBLISHED_FILES=""
+RUN_MARKER=$(mktemp); trap 'rm -f "$ATTEMPT_OUT" "$RUN_MARKER"' EXIT   # its time is when the writing began
 NO_NEWS=0
 attempt=1
 report --piece "$REPORT_RUN_KEY" --stage writing
 while [ "$attempt" -le "$MAX_ATTEMPTS" ]; do
-  log "Running Herald synthesis + publish agent (attempt $attempt/$MAX_ATTEMPTS, timeout ${PUBLISH_TIMEOUT}s)..."
+  log "Running the triage and writing agent (attempt $attempt/$MAX_ATTEMPTS, timeout ${PUBLISH_TIMEOUT}s)..."
   rc=0; run_publish || rc=$?
   if [ "$rc" -eq 124 ]; then
     log "WARN: synthesis step hit the ${PUBLISH_TIMEOUT}s hard timeout and was killed."
   elif [ "$rc" -ne 0 ] && [ "$LAST_ATTEMPT_REASON" = "budget" ]; then
-    log "NOTE: publish agent hit its USD budget cap (rc=$rc) — not a failure in itself; checking whether briefing(s) still landed."
+    log "NOTE: publish agent hit its USD budget cap (rc=$rc) — not a failure in itself; checking whether reviewed briefing(s) are there."
   elif [ "$rc" -ne 0 ]; then
     log "WARN: publish step exited non-zero (rc=$rc)."
   else
@@ -756,11 +933,14 @@ while [ "$attempt" -le "$MAX_ATTEMPTS" ]; do
     exit "$rc"
   fi
 
-  # Did a briefing actually land, regardless of how Claude exited?
-  PUBLISHED_FILES=$(new_briefings)
-  if [ -n "$PUBLISHED_FILES" ]; then
-    log "Detected published briefing(s):"
-    echo "$PUBLISHED_FILES" | tee -a "$LOG_FILE"
+  # Did it leave reviewed stories, regardless of how Claude exited?
+  GOOD=()
+  for slug in $(written_stories "$RUN_MARKER" "$ATTEMPT_OUT"); do
+    why=$(story_problem "$slug")
+    if [ -n "$why" ]; then drop_story "$slug" "$why"; else GOOD+=("$slug"); fi
+  done
+  if [ "${#GOOD[@]}" -gt 0 ]; then
+    log "Stories written and reviewed: ${GOOD[*]}"
     break
   fi
 
@@ -772,13 +952,13 @@ while [ "$attempt" -le "$MAX_ATTEMPTS" ]; do
     break
   fi
 
-  log "No new briefing detected after attempt $attempt."
+  log "No reviewed briefing after attempt $attempt."
   attempt=$((attempt + 1))
 done
 
 # Nothing published: a declared no-news day exits clean; anything else is a
 # loud failure, no silent exit.
-if [ -z "$PUBLISHED_FILES" ]; then
+if [ "${#GOOD[@]}" -eq 0 ]; then
   if [ "$NO_NEWS" -eq 1 ]; then
     log "NO NEWS: Herald found no verifiable new development in the window. Exiting cleanly."
     report --piece "$REPORT_RUN_KEY" --end no_news
@@ -786,7 +966,7 @@ if [ -z "$PUBLISHED_FILES" ]; then
     log "=== KNT Daily Publish finished (no-news day) ==="
     exit 0
   fi
-  log "ERROR: no briefing published after $MAX_ATTEMPTS attempt(s)."
+  log "ERROR: no briefing written after $MAX_ATTEMPTS attempt(s)."
   # Include the tail of the last attempt's transcript and how it ended so the
   # failure can be triaged from the notice line without reading the whole log.
   FAIL_TAIL=$(tail -n 15 "$ATTEMPT_OUT" 2>/dev/null | tr '\n' ' ' | tr -s ' ' | cut -c1-500)
@@ -794,45 +974,17 @@ if [ -z "$PUBLISHED_FILES" ]; then
   exit 1
 fi
 
-# Make sure the day's briefing(s) are on origin — but decide against REAL remote
-# state, and NEVER let a push hiccup cost the day's send.
-#
-# The publish agent usually pushes its own commit to origin DURING the run. So by
-# the time we reach here the remote typically already holds HEAD, and a second
-# wrapper push gets rejected by git's compare-and-swap purely BECAUSE the work
-# already succeeded. The old code compared HEAD against the STALE local origin/main
-# tracking ref, saw "commits not on origin yet", pushed, hit
-# "cannot lock ref 'refs/heads/main'... is at <new> but expected <stale>", and
-# exit 1'd — killing the Klaviyo send even though both briefings were already live.
-# Two rules now:
-#   1. Fetch first; compare HEAD to the AUTHORITATIVE remote sha, not a stale ref.
-#   2. An unnecessary push (remote already has HEAD) is SUCCESS. A genuine push
-#      failure is logged + alerted but is NON-FATAL — the notification always runs,
-#      because the briefings deploy independently of this wrapper's push.
-git fetch --quiet origin main >> "$LOG_FILE" 2>&1 || log "WARN: git fetch origin main failed; comparing via ls-remote only."
-REMOTE_MAIN=$(git ls-remote origin main 2>>"$LOG_FILE" | awk 'NR==1{print $1}') || REMOTE_MAIN=""
-LOCAL_HEAD=$(git rev-parse HEAD)
-if [ -z "$REMOTE_MAIN" ]; then
-  log "WARN: could not read origin/main — attempting a fallback push (non-fatal)."
-  if git push origin main >> "$LOG_FILE" 2>&1; then
-    log "Fallback push succeeded."
-  else
-    log "WARN: fallback push failed and remote state is unknown; sending the newsletter anyway."
-    notice "⚠ KNT publish: wrapper push failed and remote state was unverifiable — newsletter sent anyway. Confirm briefings are live: $LOG_FILE"
-  fi
-elif [ "$REMOTE_MAIN" = "$LOCAL_HEAD" ]; then
-  log "origin/main already at HEAD ($LOCAL_HEAD) — the publish agent pushed during the run. No wrapper push needed."
-elif git merge-base --is-ancestor "$REMOTE_MAIN" "$LOCAL_HEAD" 2>/dev/null; then
-  log "HEAD is ahead of origin/main — pushing..."
-  if git push origin main >> "$LOG_FILE" 2>&1; then
-    log "Push succeeded."
-  else
-    log "WARN: git push failed though HEAD is ahead of origin — NON-FATAL; the newsletter still sends. Push by hand later."
-    notice "⚠ KNT publish: briefing committed but wrapper PUSH FAILED (HEAD ahead of origin). Newsletter sent anyway; push by hand and check $LOG_FILE"
-  fi
-else
-  log "origin/main ($REMOTE_MAIN) is ahead of or diverged from HEAD ($LOCAL_HEAD) — not pushing (never force). Proceeding to notification."
+# Check them, then put them live. The email waits for the pages below.
+SITE_DIR=$(site_copy) || { log "ERROR: could not make a private copy of the site."; exit 1; }
+trap 'rm -f "$ATTEMPT_OUT" "$RUN_MARKER"; rm -rf "${SITE_DIR%/kratom-news-today}"' EXIT
+if ! publish_stories; then
+  notice "⚠ KNT daily publish FAILED: today's briefing(s) did not pass the update check or did not go live. Nothing was emailed. Check $LOG_FILE"
+  exit 1
 fi
+LOCAL_HEAD=$(git -C "$SITE_DIR" rev-parse HEAD)
+log "Pushed $LOCAL_HEAD: ${GOOD[*]}"
+git pull -q --ff-only origin main >> "$LOG_FILE" 2>&1 || log "WARN: $REPO_DIR was not brought up to date (the briefings are out)."
+PUBLISHED_FILES=$(for slug in "${GOOD[@]}"; do echo "$SITE_DIR/content/briefings/$(briefing_file "$slug")"; done)
 
 # Collect every briefing's slug + email data. NOTHING is announced as "live" and
 # NOTHING is emailed until the deploy is watched to success AND the pages are

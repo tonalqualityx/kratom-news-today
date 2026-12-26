@@ -1,4 +1,4 @@
-<title>{% if title %}{{ title }} — {{ site.title }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}</title>
+<title>{% if title %}{{ title | pageTitle(site.title, date) }}{% else %}{{ site.title }} — {{ site.tagline }}{% endif %}</title>
   <meta name="description" content="{{ description or summary or site.tagline }}">
   <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 

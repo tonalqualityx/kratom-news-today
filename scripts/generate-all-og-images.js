@@ -8,7 +8,7 @@ const CONTENT_DIRS = [
   path.join(__dirname, '..', 'content', 'industry-perspective'),
 ];
 const OG_DIR = path.join(__dirname, '..', 'src', 'assets', 'og-images');
-const generateOgImage = path.join(__dirname, 'generate-og-image.js');
+const generateOgImage = require('./generate-og-image');
 
 if (!fs.existsSync(OG_DIR)) {
   fs.mkdirSync(OG_DIR, { recursive: true });
@@ -24,7 +24,7 @@ const BEAT_PRIORITY = ['regulation', 'business', 'science'];
 let generated = 0;
 let skipped = 0;
 
-const { execFileSync } = require('child_process');
+const jobs = [];
 
 files.forEach(file => {
   const raw = fs.readFileSync(file, 'utf8');
@@ -53,18 +53,22 @@ files.forEach(file => {
     year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC'
   }) : '';
 
-  try {
-    execFileSync('node', [
-      generateOgImage,
-      `--slug=${slug}`,
-      `--title=${title}`,
-      `--beat=${beat}`,
-      `--date=${dateStr}`
-    ], { stdio: 'pipe' });
-    generated++;
-  } catch (err) {
-    console.error(`Failed to generate OG image for ${file}: ${err.message}`);
-  }
+  jobs.push({ file, slug, title, beat, date: dateStr });
 });
 
-console.log(`OG images: ${generated} generated, ${skipped} already existed.`);
+// A few at a time: one image needs about 50 ms, and the site has hundreds.
+async function worker() {
+  for (let job = jobs.shift(); job; job = jobs.shift()) {
+    try {
+      await generateOgImage(job);
+      generated++;
+    } catch (err) {
+      console.error(`Failed to generate OG image for ${job.file}: ${err.message}`);
+      process.exitCode = 1;
+    }
+  }
+}
+
+Promise.all(Array.from({ length: 6 }, worker)).then(() => {
+  console.log(`OG images: ${generated} generated, ${skipped} already existed.`);
+});

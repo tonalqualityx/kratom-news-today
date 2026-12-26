@@ -29,14 +29,12 @@ jobs:
       - name: Validate content
         run: node scripts/validate.js
 
-      - name: Generate OG images
-        run: node scripts/generate-all-og-images.js
+      - name: Build site (share images, pages, search index)
+        run: npm run build
 
-      - name: Build site
-        run: npx @11ty/eleventy
-
-      - name: Build search index
-        run: node scripts/build-search-index.js
+      - name: Search and accessibility check
+        # Refuses a version with no passed update check for exactly these files, then writes _site/build.json (which version is live).
+        run: python3 scripts/care_gate.py verify --root . && python3 scripts/care_gate.py stamp --root . --out _site
 
       - name: Setup SSH
         uses: webfactory/ssh-agent@v0.10.0

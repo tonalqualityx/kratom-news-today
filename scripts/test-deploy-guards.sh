@@ -11,7 +11,8 @@
 # invokes its helpers via $(...) subshells (the production helpers only echo,
 # so they are correct — the files are purely a test-harness concern).
 set -uo pipefail
-REPO_DIR="/home/mike/Documents/kratom-news-today"
+export KNT_REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+REPO_DIR="$KNT_REPO_DIR"
 cd "$REPO_DIR"   # gh resolves the repo from cwd
 
 # Any report to Citadel's content feed goes to a throwaway folder and a dead local

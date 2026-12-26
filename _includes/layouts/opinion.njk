@@ -2,6 +2,40 @@
 layout: base.njk
 ---
 
+{% block head %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ title | json | safe }},
+  "description": {{ summary | json | safe }},
+  "image": "{{ site.url }}/assets/og-images/{{ slug }}.png",
+  "datePublished": "{{ date | dateISO }}",
+  "dateModified": "{{ date_modified | dateISO if date_modified else date | dateISO }}",
+  "author": {
+    "@type": "Person",
+    "name": {{ (author or site.managingEditor) | json | safe }}{% if (author or site.managingEditor) == site.managingEditor %},
+    "jobTitle": "Managing Editor"{% endif %},
+    "url": "{{ site.url }}/about/"
+  },
+  "publisher": {
+    "@type": "NewsMediaOrganization",
+    "name": "{{ site.title }}",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "{{ site.url }}/assets/logo.svg"
+    }
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "{{ site.url }}{{ page.url }}",
+    "name": {{ title | json | safe }}
+  },
+  "articleSection": {{ (section_title or "Opinion") | json | safe }}
+}
+</script>
+{% endblock %}
+
 {% block content %}
 <article class="opinion">
   <header class="opinion-header">

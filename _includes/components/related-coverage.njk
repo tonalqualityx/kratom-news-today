@@ -1,6 +1,6 @@
 {% if related_briefings and related_briefings.length > 0 %}
 <section class="related-coverage">
-  <h3>Related Coverage</h3>
+  <h2>Related Coverage</h2>
   <ul class="related-list">
     {% for slug in related_briefings %}
     {% set relatedPost = collections.briefings | findBySlug(slug) %}

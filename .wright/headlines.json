@@ -1,0 +1,797 @@
+{
+ "pages": {
+  "/archive/": {
+   "version": "03029be46d783129990adaee522d699fcb4cdc1f80e3ad482badaa4a4b022054",
+   "sales_page": false,
+   "why_page": "It is a news archive that lists article briefings by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/10/": {
+   "version": "68606e8d71fc6de9483c18beb062e9b3bb9fb72421d959d003298dd444f917fd",
+   "sales_page": false,
+   "why_page": "This is page 10 of a news site's archive, a list of dated news briefings with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/11/": {
+   "version": "c789c27629cf570bf70f415ba631fe50f276304c5578670e39f97eb817aedc25",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive that lists past briefings by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/12/": {
+   "version": "a2c15fd344a2ce1977dc18416dfcf2d8a48f5efdd09cf13a968cf45074ed0096",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing article briefings, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/13/": {
+   "version": "f24ee4b4fe0d75be86444c292cfecc8e8b8cb75cd3f7064eefcc038ef35133ae",
+   "sales_page": false,
+   "why_page": "It is a paginated news archive listing past briefings to read, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/14/": {
+   "version": "b7db14a5aafdc62874fe58c2e72953477464f53b60fb76408be25379e56f9d2a",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing briefings by date, with links to articles and nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/15/": {
+   "version": "5c1641685fad35fe0aaaa2db4f99a542f0f21f7a834ea2294d70dd02d6376794",
+   "sales_page": false,
+   "why_page": "It is a paginated archive listing news briefings by date, with no offer, button or request to buy, book or ask.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/16/": {
+   "version": "f89e6a7034c5cad539e92737d2021a587c3344b9a3bb63de1e2e2663a38242de",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive that lists article links by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/17/": {
+   "version": "ee50968a0515f46090b3e0dff6489cc22449939a3d01246b94667575d7009101",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive that lists article links by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/18/": {
+   "version": "88638ddb5110535d6c29dc5d7f02a2d00b241b256e1264467279f294e081e1b8",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing article links by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/19/": {
+   "version": "7a18d7ef3b5cb04589eb7780d2adfb58b0fc2ac22648b875e94719a06d8ff164",
+   "sales_page": false,
+   "why_page": "This is a paginated archive listing news articles, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/2/": {
+   "version": "ccd19089e1a3c9e195026c2915595c1d2dd250baf81e70665a026edbcfb90d97",
+   "sales_page": false,
+   "why_page": "This is page two of a news site's archive, a dated list of briefings to read, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/20/": {
+   "version": "701d3f96b34505fd8659fa90264e23176334e6dfecea7048b064e23e2ce7faa8",
+   "sales_page": false,
+   "why_page": "It is a paginated news archive that lists past briefings by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/21/": {
+   "version": "cb116217d29b80a9351a74aaebf4c755ac6fad8b5d9ac2aa09246566d1f9945d",
+   "sales_page": false,
+   "why_page": "It is a paginated news archive that lists dated article links, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/22/": {
+   "version": "ab3f8f49e3a5ada5e0976e8e1b9edd37cd0d75c622de6032e279bdb442956879",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive that lists past briefings by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/3/": {
+   "version": "ec66ac31e208b1c68bb690054df3da4901882c938214eeae111b7005ec30ce79",
+   "sales_page": false,
+   "why_page": "This is a paginated archive listing news briefings by date, with links to articles and nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/4/": {
+   "version": "051490c8ea17a61100808157ae89956a52f0e5e8f1b09de29b07c2b225c03ae5",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive that lists briefings by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/5/": {
+   "version": "549f8a6d24838ca47b2ccb67828335df89103798d9afac53130565141b832445",
+   "sales_page": false,
+   "why_page": "This is page 5 of a news archive that lists dated article links, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/6/": {
+   "version": "b94bd942a4d348b9acf5366100690be12fe04e36665b3f21bf7619103cd88539",
+   "sales_page": false,
+   "why_page": "This is page 6 of a news site's archive, a dated list of links to news briefings with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/7/": {
+   "version": "da15e11723eab50e3400a2c2ab88c992c5336073ae7a7bb067344326d5d50efb",
+   "sales_page": false,
+   "why_page": "It is page 7 of a news archive that lists article links by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/8/": {
+   "version": "ebc839212ba7ff76b6a8b329ab64f9646830b7f33ff9ae1d742973d6624ff6e6",
+   "sales_page": false,
+   "why_page": "It is a paginated news archive that lists briefings on kratom regulation and business, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/archive/page/9/": {
+   "version": "2f450dc684a6e6b4cc5886a2f8554009ecd3bab6c4145de90b239388f5959f4d",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive that lists article briefings by date, with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/": {
+   "version": "a43c30c7acc5ca200c313128df0b9c58a4e382312c54db7d2fa31af6cc2d8be6",
+   "sales_page": false,
+   "why_page": "This is a news category archive listing recent business and regulation articles; its job is to send readers to stories, and the kratom shop links are sponsored ads, not the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/10/": {
+   "version": "f6903b6e18d2f4a36a457a778d0ae06d44647b7a3831969852fe132f27e52681",
+   "sales_page": false,
+   "why_page": "This is page 10 of a news site's Business category archive, which lists article teasers for readers; the kratom shop link is a sponsored ad, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/11/": {
+   "version": "90bdccbbfe747934b09e03a273ab2bf71ea3af40e7c70b95bee59d884ba518d0",
+   "sales_page": false,
+   "why_page": "This is page 11 of a news site's Business category archive, which lists article teasers to read; the kratom shop links are sponsored ad slots, not the page's own job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/12/": {
+   "version": "1a765cc2b7ca6852d62c5f473d5c4029b280c04542cc9df665a4a16ebde3cc85",
+   "sales_page": false,
+   "why_page": "This is page 12 of a news site's Business category archive, listing article links to read, with only a sponsored ad slot selling anything.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/13/": {
+   "version": "a4177adf5e5ade20adbe85d89cb4b47135e4b2734228615f275f2e5595d20405",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing business articles about kratom; its job is to help readers find and read news, and the shop links are sponsored placements rather than the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/14/": {
+   "version": "bdfa8b7ea60ced8e20286377fc7f2581cfb0961c6d4a084c1deb488d17cade05",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing article teasers, with sponsored ads beside them, so its job is to lead readers to articles and not to get them to buy, book or ask.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/15/": {
+   "version": "3396d94317071f0596ccf156000867cfaf5117d564fd8bed79056de7265ee355",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive that lists articles about the kratom business; the newsletter signup and sponsored shop ad sit beside that and are not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/2/": {
+   "version": "1ee1e621ec89213464c2cc6cdd16c2981ef082ed127b5bf97febabc48a85dc2f",
+   "sales_page": false,
+   "why_page": "This is page two of a news site's Business category archive, which lists article headlines for reading; the only selling on it is a sponsored ad slot.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/3/": {
+   "version": "d2018455d32e3f9cda8dfc6399f4ddf35686bd40e9e2359e5c1d383a5ac7655c",
+   "sales_page": false,
+   "why_page": "This is page 3 of a news site's Business category archive, which lists dated articles to read; the shop links are sponsored ads, not the page's own job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/4/": {
+   "version": "953d20f5559447246fd150d0149809c53b86b277a15790f3900f5d2cdc6d15bc",
+   "sales_page": false,
+   "why_page": "This is page 4 of a news site's Business category archive, listing article links for readers to browse; the only selling on it is a sponsored ad slot.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/5/": {
+   "version": "ba6f75291b910818406482abd3bf3125316b1af9130e95f37c5fc2e98067838a",
+   "sales_page": false,
+   "why_page": "This is page five of a news site's Business category archive, a list of articles to read, and the only selling on it is a sponsored ad for a kratom shop.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/6/": {
+   "version": "7986c4f10bbd582dc52d59aa6f77e3d4e47a02f622f8b15681f576abdb190825",
+   "sales_page": false,
+   "why_page": "This is page 6 of a news site's Business category archive, listing article links to read; the only shop link is a sponsored ad, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/7/": {
+   "version": "7608941aec61c8c36f178c7455c8ca5fc9060ce32ec8fde17c1fa591b8cee69f",
+   "sales_page": false,
+   "why_page": "This is page 7 of a news site's Business category archive, which lists article links for readers to browse; the kratom shop links are sponsored ad slots, not the page's own job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/8/": {
+   "version": "91470860f132d386350c9e2466641f7da3ec20c797b88f7611269d5d2e811b81",
+   "sales_page": false,
+   "why_page": "This is page 8 of a news site's Business category archive, listing article links for readers, with only a sponsored ad selling anything.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/business/page/9/": {
+   "version": "ef8d50623ff9c2a636c710dac11ec02be8831f026d4536f73c6aded8d7281362",
+   "sales_page": false,
+   "why_page": "This is page 9 of a news site's Business category archive, a list of article links whose job is to help readers find news; the kratom shop blocks are sponsored ads within it.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/industry-perspective/": {
+   "version": "590a2bb1e00cf66fc2c303a1ee040f9b240d0cdfbec08b5829faa746dee24cff",
+   "sales_page": false,
+   "why_page": "This is a category archive on a news site that lists interviews and opinion articles, and its newsletter signup and sponsored shop link are side elements rather than the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/": {
+   "version": "91e5e82719c1cbd56ad94d151434a685a9c2bbdf7bd4498093d7b11c6f01aec8",
+   "sales_page": false,
+   "why_page": "This is a news category archive that lists regulation articles for reading; the shop links are sponsored ads, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/10/": {
+   "version": "e290442beca8a46e8c49bda6ef458da6aa77607def482c814a11e7162d2874c7",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles, so its job is to help readers find and read stories; the kratom shop links are sponsored ads and not the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/11/": {
+   "version": "426b45114ed8d6863fbc855cf86a4fb860629135f3af8b07618585fa712aef58",
+   "sales_page": false,
+   "why_page": "It is a paginated news archive listing articles about kratom regulation, and its job is to help readers find and read news, with shop links appearing only as sponsored ads.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/12/": {
+   "version": "e2d7cf6aca705434abd6e5edec4a9b76f660388bced82bc02a7736732afc5c24",
+   "sales_page": false,
+   "why_page": "This is page 12 of a news site's Regulation category archive, a list of news articles to read, with only a sponsored ad selling anything.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/13/": {
+   "version": "7cd5c9038c5a477366df25fba12be6a8ee89715a0ac9621c994c0a3883052a48",
+   "sales_page": false,
+   "why_page": "This is page 13 of a news archive listing articles about kratom regulation, and its job is to help readers find and read stories; the shop links are sponsored ads beside the news.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/14/": {
+   "version": "6dc10ac44462eba060d4adf5120acbde2e07813fbd6592a5f1e747cc4fa6b9ab",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles, so its job is to help readers find and read stories, and the kratom shop links are sponsored ad slots rather than the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/15/": {
+   "version": "5fcd51c45f80e5fe834e938b7d16e5ceb74346e8076deb60340603f8565dcab0",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing articles about kratom regulation, and its job is to let readers find and read articles, with shop links appearing only as sponsored placements.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/16/": {
+   "version": "c5b6eec1dca6f0cf3dfcbc2133efcdcc1473635ab1fc58590f2096d19debcb81",
+   "sales_page": false,
+   "why_page": "This is page 16 of a news site's regulation category archive, listing articles to read, with a sponsored shop ad as a side element rather than the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/17/": {
+   "version": "94fbf5c226c35b586b41de107921b61f9f973b0bc089857132b3e30c94d10d94",
+   "sales_page": false,
+   "why_page": "It is a paginated news category archive listing articles about kratom regulation; the Shop Kratom links are side promotions, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/18/": {
+   "version": "c391d67963eb0a4c02706aff7212d838a2b2929429cca957a2081c76dca5fb5a",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles; its job is to help readers find and read news, and the shop links are only sponsored placements.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/19/": {
+   "version": "2cefc3df7eedcf929e7bf67ff1afb2f5c7b85fc6526078524cc9f82755710279",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing articles about kratom regulation, and its job is to let readers find and read articles; the Shop Kratom links are ads placed around that content.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/2/": {
+   "version": "8146f3ba75bc6e9ed23fd99d473832a5ca53ea63a048eeefb77b1ae3860b5019",
+   "sales_page": false,
+   "why_page": "This is page 2 of a news category archive listing articles about kratom regulation; its job is to get articles read, and the shop links are sponsored ads rather than the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/20/": {
+   "version": "8d695a9aed5b8f0766566d5523d1fcdade9e4548c4ae31bc7b74d277a702bd27",
+   "sales_page": false,
+   "why_page": "It is page 20 of a news site's Regulation category archive, listing articles to read; the kratom shop links are sponsored ad slots, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/21/": {
+   "version": "3a8d0808dafba6b033e2535285e866b6c6949de3279cda7802dfeaa223ca3468",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles, whose job is to let readers find and read coverage; the kratom shop links are sponsored ad units, not the purpose of the page.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/22/": {
+   "version": "8e7453d0948569896d96197881d2d02bf5314c7e6c6fd6fe165e99387ad36f15",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing articles on kratom regulation, and its job is to let readers find and read news, with the shop links being only sponsored ads.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/23/": {
+   "version": "43f5167e637c9adabba8529c315804e982f33f61a4a387ff3e546278a2fb6c32",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles, and its job is to help readers find and read stories; the shop links are sponsored ad placements, not the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/24/": {
+   "version": "e54a4c7ef4cf776837fe8aee46ad181f6c0db9e27cc72ab36b5e4034e02c7563",
+   "sales_page": false,
+   "why_page": "This is page 24 of a news site's Regulation archive, which lists article links; the kratom shop blocks are sponsored ads, not the page's own job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/25/": {
+   "version": "34d873ed1f0b83d84e49d3a35630d26f90da370caa676e0bbd466433958d8951",
+   "sales_page": false,
+   "why_page": "This is page 25 of a news archive listing regulation articles for reading; the kratom shop links are sponsored placements, not the page's own job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/26/": {
+   "version": "c2e55fa1316cb353d9d947c7a19fde395a6e7814060a0507f8aecb96eb758901",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing kratom regulation articles, and its job is to let readers find and read news; the shop links are sponsored ads, not the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/27/": {
+   "version": "3c341eb0cf42ced8dc66fdde8b907ea8f17b915b6d9c47c5ec44c640263c42d8",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive (page 27 of the Regulation category) listing articles to read; the kratom shop links are sponsored ad placements, not the page's own job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/28/": {
+   "version": "cacefc371e4417c04e9d973a523eef83b2d37f99da22189a1f1836745b2f6183",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing articles about kratom regulation, and its job is to get the reader to articles rather than to buy, book or ask, with the shop link being only a sponsored ad.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/29/": {
+   "version": "ac97e61df6333de047a630a49b501b4fc0e0016e86e98dc52c99daa82d688de4",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles, and its job is to help readers find and read news; the shop links are sponsored ads, not the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/3/": {
+   "version": "a892ab70be16e759054fb6fc97d74f1604169b39ab34c1ca2ce9c205d367f3b1",
+   "sales_page": false,
+   "why_page": "This is page 3 of a news archive listing regulation articles, and its job is to help readers find and read news; the kratom shop link is a sponsored ad beside the articles.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/30/": {
+   "version": "49c3bb0fb17ed60306f4740b436f3939d6b4b909048228ef821a1cbf9bf966f5",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles, and its job is to help readers find and read news; the shop links are sponsored ads beside the articles.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/31/": {
+   "version": "eb26f3d34cb6c49a093e74e0d3968825b0efd49ab9600bf7414bde0095cac72a",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles on a news site; its job is to help readers find and read stories, and the shop links are only sponsored placements.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/32/": {
+   "version": "277442e321adafc19d0d9691ab35bd9a803a0027884946386852c6805b6474b8",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing regulation and science articles, and its only selling element is a sponsored ad unit rather than the page's own purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/33/": {
+   "version": "3af4a6f03c51c70d541ff0de327454de481d509f027cbb68bdd1f816c46fa6c7",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing articles about kratom regulation, so its job is to help readers find and read articles; the shop links are sponsored ads.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/34/": {
+   "version": "3cab8c9da28ae46fa0c2ec3aea896b7adff010262698fafe16b769eb8ad3c70c",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing kratom regulation articles, and its job is to help readers find and read coverage, with shop links appearing only as sponsored ads.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/35/": {
+   "version": "4c5c651c7809760673ab00463e972fb0cd9577f3528da073a7fec36502c4a77f",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing articles about kratom regulation, so its job is to help readers find and read news, and the shop links are only sponsored placements.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/36/": {
+   "version": "a5a159ff58c00c1117bbf39642731ec24979edc8f73e2c1f90a0f8b528a3355f",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing regulation articles, and its job is to get readers to articles; the kratom shop links are sponsored ads beside the news.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/37/": {
+   "version": "21f09ef345923b85ed912d638732f67ce63c9be5eef53094601e90b199acec6a",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing articles about kratom regulation; the shop links are sponsored ads, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/38/": {
+   "version": "33344ea3804c4b1441209410ffe0aff0c457458a462d78fcbee932407dc98177",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing regulation articles, and its job is to send readers to stories, with the kratom shop links appearing only as sponsored ads.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/39/": {
+   "version": "eee758b00711cc604a04c71a4c60e6dbabf8c8178852217168eadf1e0b414a21",
+   "sales_page": false,
+   "why_page": "This is page 39 of a news category archive that lists articles on kratom regulation; the shop link is a sponsored ad, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/4/": {
+   "version": "c8f839c6d43480ce5b68257d0c6b8079b55d0280a4371f2f237fe5e61ad3906e",
+   "sales_page": false,
+   "why_page": "This is page 4 of a news site's Regulation archive, listing article links for readers to browse; the only selling is a sponsored ad placed among the articles.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/40/": {
+   "version": "80fc262d0ab101d0854c849abc7def4023c33ad5efe9b00fadfa5871a726f7e9",
+   "sales_page": false,
+   "why_page": "This is page 40 of a news site's Regulation category archive, which lists articles to read; the shop links on it are sponsored ads, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/41/": {
+   "version": "d5339fc7bd20e0ffb508a375ec4c9517baa6008a8b515d8a73c6e4d0f3bdd1e3",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing articles about kratom regulation; the shop links are sponsored ad units, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/5/": {
+   "version": "9ec12f535929eac56f3300e2d00274194ee1f1221c94ca3f2bff8b9753f91156",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing articles about kratom regulation, so its job is to help readers find and read news, not to get them to buy, book or ask.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/6/": {
+   "version": "efde8459fb4005eda43778c507262b4c3f013e0f5d299ab5f71ffb17497e5d7e",
+   "sales_page": false,
+   "why_page": "This is page 6 of a news archive listing regulation articles, so its job is to help readers find and read news; the kratom shop links are sponsored ads beside the listing.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/7/": {
+   "version": "cecbbcefa121e248b3d48863a76b9dc51dd1c5462fa1bf803d366b1851b87273",
+   "sales_page": false,
+   "why_page": "This is page 7 of a news site's Regulation category archive, listing articles to read; the shop links are sponsored ads, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/8/": {
+   "version": "733c1dcb29e63ada8a5301c60ed547b322ca17b3ab0fa23a8d2a9d9d97df7d88",
+   "sales_page": false,
+   "why_page": "It is page 8 of a news site's Regulation category archive, listing article links for readers to browse, with only a sponsored ad slot selling anything.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/regulation/page/9/": {
+   "version": "56f03c2dd5e7a61a2ef6126a439f1c5f27965640e485ec633f74497cb69817c1",
+   "sales_page": false,
+   "why_page": "This is page 9 of a news category archive listing articles about kratom regulation; the shop links are sponsored ad placements, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/": {
+   "version": "d12cc89b0de82c44c6ec136df79bdf166af9a8a60d903e35634861a19bc73461",
+   "sales_page": false,
+   "why_page": "This is a news category page that lists science articles about kratom; its job is to get articles read, and the shop links on it are a sponsored ad, not the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/2/": {
+   "version": "b109bde38300f1e581ba59f24996b07d3e3a4b9457bd0d681819f83aa068d230",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive listing science and regulation articles about kratom; the shop links are sponsored ad units, not the page's own job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/3/": {
+   "version": "d0e45202ceb6f34a564bcfae3cf08f959d63ba9f5c14acdaba9534bf7b7e2fb5",
+   "sales_page": false,
+   "why_page": "This is page 3 of a news site's Science category archive, a list of article links whose job is to get people reading; the kratom shop links are sponsored ads, not the page's purpose.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/4/": {
+   "version": "f89a6d9d912727ac9c319e3d0a6e0f26f580a7c1d279ba310da00316063087f0",
+   "sales_page": false,
+   "why_page": "It is page 4 of a news site's Science category archive, listing article links for readers, and the only selling on it is a sponsored ad.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/5/": {
+   "version": "17cbd3e5c8c345e7a2155161b6fa42d42e93097f5a859ecba1f4d2404ae79416",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive listing articles in the Science category; its job is to let readers find and read news, and the kratom shop links are ads placed around the listing.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/6/": {
+   "version": "3a3e3ddc01658463ac1ed8935e219c167f0ac4517b85d13fce31ccc10f303c2f",
+   "sales_page": false,
+   "why_page": "This is page 6 of a news site's Science category archive, which lists articles to read; the kratom shop links are sponsored placements, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/7/": {
+   "version": "86f0ee3d0d8332c4eccf80be66475585c630ff2b5beb5badb060aa67dc659ecf",
+   "sales_page": false,
+   "why_page": "This is page 7 of a news site's Science category archive, which lists article links for reading; the kratom shop blocks are sponsored ads, not the page's job.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/8/": {
+   "version": "fc5fbbaec1d2a366a5626182f1849f19009df8293a116e45270d849852d76843",
+   "sales_page": false,
+   "why_page": "This is page 8 of a news site's Science category archive, a list of articles to read, and the only selling on it is a sponsored ad.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  },
+  "/science/page/9/": {
+   "version": "d18eac472a0bcb75394f5d75889215efb4248b84be54af3e90f3fe0c6945485d",
+   "sales_page": false,
+   "why_page": "This is a paginated news category archive that lists science and regulation articles; the shop links are sponsored ads and the newsletter signup is secondary, so its job is to help people find articles to read.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-26",
+   "model": "opus medium"
+  }
+ },
+ "overrides": []
+}

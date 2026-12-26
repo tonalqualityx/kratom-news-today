@@ -2,6 +2,8 @@
 
 This document describes the step-by-step process for publishing a Herald-produced draft. Claude Code on the Openclaw machine reads this file when invoked to publish a draft.
 
+**The daily job no longer follows this file by hand.** `scripts/daily-publish.sh` does steps 2 to 7: the agent writes and reviews each story, and the script checks it and puts it live (`AGENTS.md`, Gotchas). A hand publish goes live with `care.py plan`, a commit, `care.py check` and `go_live.py`, never a plain push: GitHub refuses a version with no passed check.
+
 ## When this workflow runs
 
 Triggered by the daily cron job on Openclaw at 8am Eastern. The cron command invokes Claude Code with an instruction to "run Herald in this repo, then follow the publishing workflow documented in agent-docs/publishing-workflow.md."

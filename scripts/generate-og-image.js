@@ -1,28 +1,9 @@
 const fs = require('fs');
 const path = require('path');
 
-// Parse command line arguments
-const args = {};
-process.argv.slice(2).forEach(arg => {
-  const [key, ...valueParts] = arg.replace(/^--/, '').split('=');
-  args[key] = valueParts.join('=');
-});
-
-const { slug, title, beat, date } = args;
-
-if (!slug || !title) {
-  console.error('Usage: node generate-og-image.js --slug=<slug> --title="<title>" --beat=<beat> --date=<date>');
-  process.exit(1);
-}
-
-async function generate() {
-  let sharp;
-  try {
-    sharp = require('sharp');
-  } catch (e) {
-    console.error('Sharp not installed. Run npm install first.');
-    process.exit(1);
-  }
+/** Draw one share image (1200 x 630 PNG) into src/assets/og-images/. Resolves to its path. */
+async function generate({ slug, title, beat, date }) {
+  const sharp = require('sharp');
 
   const outputDir = path.join(__dirname, '..', 'src', 'assets', 'og-images');
   if (!fs.existsSync(outputDir)) {
@@ -85,13 +66,26 @@ async function generate() {
     <text x="60" y="580" font-family="Arial, sans-serif" font-size="18" fill="#FFFFFF" opacity="0.6">${dateLabel}</text>
   </svg>`;
 
-  try {
-    await sharp(Buffer.from(svg)).png().toFile(outputPath);
-    console.log('OG image generated: ' + outputPath);
-  } catch (err) {
-    console.error('Failed to generate OG image:', err.message);
-    process.exit(1);
-  }
+  await sharp(Buffer.from(svg)).png().toFile(outputPath);
+  return outputPath;
 }
 
-generate();
+module.exports = generate;
+
+if (require.main === module) {
+  const args = {};
+  process.argv.slice(2).forEach(arg => {
+    const [key, ...valueParts] = arg.replace(/^--/, '').split('=');
+    args[key] = valueParts.join('=');
+  });
+  if (!args.slug || !args.title) {
+    console.error('Usage: node generate-og-image.js --slug=<slug> --title="<title>" --beat=<beat> --date=<date>');
+    process.exit(1);
+  }
+  generate(args)
+    .then(out => console.log('OG image generated: ' + out))
+    .catch(err => {
+      console.error('Failed to generate OG image:', err.message);
+      process.exit(1);
+    });
+}

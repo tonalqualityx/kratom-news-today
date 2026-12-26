@@ -11,12 +11,14 @@ layout: base.njk
 
 <div class="beat-content">
   <div class="briefing-list">
+    <h2 class="sr-only">Latest from {{ beatName }}</h2>
     {% for post in posts %}
     {% if loop.index0 == 4 %}
     {% include "components/ad-in-feed.njk" %}
     {% endif %}
     <article class="briefing-card">
-      <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+      {% if post.data.tags | getBeat %}<span class="sr-only">{{ post.data.tags | getBeat | capitalize }}</span>{% endif %}
+      <h3><a href="{{ post.url }}">{{ post.data.title }}</a></h3>
       <time datetime="{{ post.date | dateISO }}">{{ post.date | dateFormat }}</time>
       <p>{{ post.data.summary | truncate(160) }}</p>
     </article>

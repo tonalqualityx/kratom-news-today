@@ -13,7 +13,7 @@
   "job": null,
   "asked": "Put the update check on the site; fix heading levels, PDF links, search data and one phone overflow",
   "planned": "late",
-  "planned_at": "2026-12-26T16:16:26Z",
+  "planned_at": "2026-12-26T17:02:03Z",
   "checked_at": null,
   "base": {
     "commit": "aae1fa862a5ad9e88d55b8b9269530aacb7a74bc",

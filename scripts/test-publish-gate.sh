@@ -44,6 +44,13 @@ KNT_LIB_ONLY=1 source "$HERE/scripts/daily-publish.sh"
 KNT_LIB_ONLY=1; set +e
 LOG_FILE="$T/log"; log() { echo "$*" >> "$LOG_FILE"; }
 WRIGHT="$T/wright"; mkdir -p "$WRIGHT/lib"; echo "" > "$WRIGHT/lib/headline_gate.py"
+# The real care() first: plan and check run inside one turn of the machine's line for heavy steps; go_live does not.
+mkdir -p "$WRIGHT/.venv/bin"; printf '#!/bin/sh\nexit 0\n' > "$WRIGHT/.venv/bin/python"; chmod +x "$WRIGHT/.venv/bin/python"
+echo 'import sys; open(sys.argv[0] + ".calls", "a").write(sys.argv[-1] + "\n"); sys.exit(75)' > "$T/turns.py"
+TURNS="$T/turns.py"
+care care check; CHECK_RC=$?; care go_live push; LIVE_RC=$?
+is "the check waits for a turn, and a turn that never came is not a pass" "$CHECK_RC|$LIVE_RC|$(cat "$T/turns.py.calls")" "75|0|check"
+in_turn() { "$@"; }
 npm() { :; }                      # no install and no build in these tests
 ANSWERS="$T/answers"              # one line per check: its exit code, then the page it names
 care() {

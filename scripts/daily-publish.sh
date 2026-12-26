@@ -25,6 +25,7 @@ TROUBADOR_SKILL="/home/mike/.claude/skills/troubador"
 TROUBADOR_CLIENT="/home/mike/Documents/Troubador/clients/kratom-news-today"
 TROUBADOR_POSTS="${KNT_POSTS_DIR:-$TROUBADOR_CLIENT/posts/$(date +%Y-%m)}"
 WRIGHT="/home/mike/.claude/skills/wright"   # the update check: lib/care/care.py and go_live.py
+TURNS="${KNT_TURNS:-/home/mike/.claude/tools/test-guard/guard_run.py}"
 CARE_JOB="knt-daily-publish"
 CHECK_ROUNDS=4         # a held-back story, a push that lost a race or a check that could not run takes a new round
 
@@ -535,8 +536,14 @@ SITE_DIR=""            # that copy
 GOOD=()                # the slugs still going out
 care() {   # care <care|go_live> <arguments>
   local tool="$1"; shift
-  "$WRIGHT/.venv/bin/python" "$WRIGHT/lib/care/$tool.py" "$@" >> "$LOG_FILE" 2>&1
+  local run=("$WRIGHT/.venv/bin/python" "$WRIGHT/lib/care/$tool.py" "$@")
+  [ "$tool" = care ] && run=(in_turn "${run[@]}")
+  "${run[@]}" >> "$LOG_FILE" 2>&1
 }
+
+# One turn in the machine's line for heavy steps, held for the whole step. Without it each browser and each build inside
+# waits on its own, and care.py gives a build 15 minutes, waiting included.
+in_turn() { python3 "$TURNS" --limit-mb 8192 -- "$@"; }
 
 # Prints the folder of a fresh private copy.
 site_copy() {
@@ -646,7 +653,7 @@ prepare_site() {
     done
     [ "$bad" -eq 1 ] || { log "ERROR: npm run validate failed, and not on today's stories."; return 1; }
   done
-  (cd "$SITE_DIR" && npm run build) >> "$LOG_FILE" 2>&1 || { log "ERROR: the site build failed with today's stories."; return 1; }
+  (cd "$SITE_DIR" && in_turn npm run build) >> "$LOG_FILE" 2>&1 || { log "ERROR: the site build failed with today's stories."; return 1; }
   # The home page's headline is the newest story. A second agent reads it once per version; the check asks for that.
   python3 "$WRIGHT/lib/headline_gate.py" review "$SITE_DIR" --build "$SITE_DIR/_site" >> "$LOG_FILE" 2>&1 \
     || log "WARN: the headline review did not pass (see above); the update check decides."

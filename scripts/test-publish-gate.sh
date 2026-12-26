@@ -56,7 +56,7 @@ ANSWERS="$T/answers"              # one line per check: its exit code, then the 
 care() {
   local line; echo "$*" >> "$T/calls"
   case "$2" in
-    plan) return 0;;
+    plan|keep) return 0;;
     check)
       line=$(head -1 "$ANSWERS"); sed -i 1d "$ANSWERS"
       mkdir -p "$T/state/$(basename "$SITE_DIR")"
@@ -92,6 +92,12 @@ run "0 -" one two
 is "a passed check publishes both" "$RESULT" "0|one two|2"
 is "links between the day's stories stay" "$(grep -c '\[a new link\]\[two\]' "$LAST/content/briefings/2026-12-26-one.md")" "1"
 is "the plan names each new page" "$(head -1 "$T/calls" | grep -o 'new-page /[a-z/]*' | xargs)" "new-page /briefings/one/ new-page /briefings/two/"
+
+is "the ad photo is recorded as decorative on each story" "$(grep -c '^care keep .*image-alt:/briefings/' "$T/calls")" "2"
+cp "$T/posts/two/content.md" "$T/two.md"; echo '![](/assets/x.png)' >> "$T/posts/two/content.md"
+run "0 -" one two
+is "a story with an undescribed picture of its own gets no such pass" "$(grep '^care keep' "$T/calls" | grep -o '/briefings/[a-z]*/')" "/briefings/one/"
+cp "$T/two.md" "$T/posts/two/content.md"
 
 run "1 /briefings/two/\n0 -" one two
 is "the story the check names is held back, the other goes out" "$RESULT" "0|one|1"

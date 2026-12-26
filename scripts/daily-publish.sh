@@ -621,8 +621,15 @@ briefing_file() {   # the file name a story takes in content/briefings/
 plan_stories() {   # the plan comes before the stories are in the site; --late when main holds something not live yet
   local s pages=()
   for s in "${GOOD[@]}"; do pages+=(--new-page "/briefings/$s/"); done
-  care care plan --root "$SITE_DIR" --job "$CARE_JOB" --kind article "${pages[@]}" "$@" \
-    --ask "Daily briefings: $(echo "${GOOD[*]}" | cut -c1-280)"
+  care care plan --root "$SITE_DIR" --job "$CARE_JOB" --kind article --kind photo "${pages[@]}" "$@" \
+    --ask "Daily briefings: $(echo "${GOOD[*]}" | cut -c1-280)" || return 1
+  # The shop ad's photo has an empty description on purpose: the words and the logo in the same link name it. The check
+  # wants that said for each new page. A story with a picture of its own and no description gets no such pass.
+  for s in "${GOOD[@]}"; do
+    grep -qE '!\[\]|<img' "$TROUBADOR_POSTS/$s/content.md" && continue
+    care care keep --root "$SITE_DIR" --job "$CARE_JOB" --need "image-alt:/briefings/$s/" \
+      --why "The shop ad's photo is decorative: the ad's own words and logo name it." || return 1
+  done
 }
 
 # One round's commit: main as it is now, plus the stories in GOOD. Stories the validator names are held back.

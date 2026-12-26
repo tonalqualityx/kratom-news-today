@@ -78,7 +78,7 @@ The prime sponsor is Rep. Bridget Kosierowski, a Democrat from the 114th Distric
 
 The bill's title, per the record, is "An Act providing for the regulation and sale of kratom products; imposing a tobacco products tax on natural kratom products; imposing duties on the Department of Health; and imposing penalties." House Democrats [began drafting the measure in June][pennsylvania-kratom-ems-hotspot-legislation] under the name Kratom Standards, Labeling, and Consumer Protection Act, as reported at the time.
 
-According to the bill record, HB 2657 has received first consideration only and has not passed either chamber. The Capital-Star's [September 8 report](https://penncapital-star.com/health-care/health-experts-lawmakers-push-for-pa-kratom-regulation-proponents-warn-theyll-fight-a-ban/), covered [here][pennsylvania-health-department-reviewing-7oh-request-lawmakers-push-regulation], identified Rep. James Prokopiak and Sen. Tracy Pennycuick as sponsors of separate bills that would ban synthetic kratom products and high-potency extracts while allowing leaf sales to adults;
+According to the bill record, HB 2657 has received first consideration only and has not passed either chamber. The Capital-Star's [September 8 report](https://penncapital-star.com/health-care/health-experts-lawmakers-push-for-pa-kratom-regulation-proponents-warn-theyll-fight-a-ban/), covered [here<span class="sr-only"> in our story on the state health department's review</span>][pennsylvania-health-department-reviewing-7oh-request-lawmakers-push-regulation], identified Rep. James Prokopiak and Sen. Tracy Pennycuick as sponsors of separate bills that would ban synthetic kratom products and high-potency extracts while allowing leaf sales to adults;
 
 ## What the bill would require
 

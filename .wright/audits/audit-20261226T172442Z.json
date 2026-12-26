@@ -1,0 +1,67 @@
+{
+  "tool": "site_audit",
+  "at": "2026-12-26T17:24:42+00:00",
+  "source": "local",
+  "target": ".",
+  "thresholds": {
+    "performance": 90,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audited": [
+    "/industry-perspective/drink-yum-ivan-estrada-kratom-beverage-qa/",
+    "/industry-perspective/proposed-7oh-ban-naturally-occurring-7oh/"
+  ],
+  "exit": 0,
+  "summary": "Lighthouse (local, mobile), lowest score across 2 page(s): performance 100, accessibility 100, best practices 100, SEO 100. Gate passed.",
+  "blocking": [],
+  "for_mike": [],
+  "mike_task": "0c6eed3a-1f0c-4d86-9844-4f14e07bd870",
+  "waived": [],
+  "assets": "ce93c17a7cd58fa9",
+  "pages": [
+    {
+      "page": "/industry-perspective/drink-yum-ivan-estrada-kratom-beverage-qa/",
+      "html": "cfca1d0227361757",
+      "body": "6e3bc2ee6513d5da",
+      "head": {
+        "title": "Q&A: Drink Yum's Ivan Estrada on a Kratom Beverage Built for Taste \u2014 Kratom News Today",
+        "description": "Ivan Estrada, who runs online distribution for the Miami kratom beverage maker Drink Yum, talked with Mike Dion on November 13. He explained why the company built its extract shot around flavor and mitragynine, how it lab tests every barrel for 7-OH, and why he wants Drink Yum poured in kava bars as an entry drink.",
+        "og:title": "Q&A: Drink Yum's Ivan Estrada on a Kratom Beverage Built for Taste",
+        "og:description": "Ivan Estrada, who runs online distribution for the Miami kratom beverage maker Drink Yum, talked with Mike Dion on November 13. He explained why the company built its extract shot around flavor and mitragynine, how it lab tests every barrel for 7-OH, and why he wants Drink Yum poured in kava bars as an entry drink.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/drink-yum-ivan-estrada-kratom-beverage-qa.png",
+        "schema": "aa82487b93462246"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    },
+    {
+      "page": "/industry-perspective/proposed-7oh-ban-naturally-occurring-7oh/",
+      "html": "c90b78f2d9169b0b",
+      "body": "c8262e7adbc78f01",
+      "head": {
+        "title": "Drink Yum Says It Lab Tests Every Batch of Its Kratom Shot for 7-OH \u2014 Kratom News Today",
+        "description": "Drink Yum, a Miami maker of a flavored kratom extract shot, built its product around taste so that people trying kratom for the first time, the kind of newcomer a friend brings to a kava bar, would like the taste. Ivan Estrada, who handles the company's online distribution, says it lab tests every batch to keep 7-OH below what its lab can measure. The federal 7-OH ban, in effect since December 9, targets concentrated and synthetic products, and it sorts them by how much 7-OH they hold.",
+        "og:title": "Drink Yum Says It Lab Tests Every Batch of Its Kratom Shot for 7-OH",
+        "og:description": "Drink Yum, a Miami maker of a flavored kratom extract shot, built its product around taste so that people trying kratom for the first time, the kind of newcomer a friend brings to a kava bar, would like the taste. Ivan Estrada, who handles the company's online distribution, says it lab tests every batch to keep 7-OH below what its lab can measure. The federal 7-OH ban, in effect since December 9, targets concentrated and synthetic products, and it sorts them by how much 7-OH they hold.",
+        "og:image": "https://kratomnewstoday.com/assets/og-images/proposed-7oh-ban-naturally-occurring-7oh.png",
+        "schema": "5a8fbc684f70f76e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    }
+  ]
+}

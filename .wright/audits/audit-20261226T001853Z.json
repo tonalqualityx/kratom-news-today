@@ -1,0 +1,45 @@
+{
+  "tool": "site_audit",
+  "at": "2026-12-26T00:18:53+00:00",
+  "source": "local",
+  "target": "/home/mike/.cache/bast-worker/side-3/w1/new",
+  "thresholds": {
+    "performance": 90,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100
+  },
+  "audited": [
+    "/"
+  ],
+  "exit": 0,
+  "summary": "Lighthouse (local, mobile), lowest score across 1 page(s): performance 100, accessibility 100, best practices 100, SEO 100. Gate passed.",
+  "blocking": [],
+  "for_mike": [],
+  "mike_task": null,
+  "waived": [],
+  "assets": "b469383cbaa021a9",
+  "pages": [
+    {
+      "page": "/",
+      "html": "be71eb221978b3d6",
+      "body": "4f7f2f62057a021a",
+      "head": {
+        "title": "Kratom News Today \u2014 The daily briefing on kratom \u2014 regulation, science, business, and what you need to know.",
+        "description": "The daily briefing on kratom \u2014 regulation, science, business, and what you need to know.",
+        "og:title": "Kratom News Today",
+        "og:description": "The daily briefing on kratom \u2014 regulation, science, business, and what you need to know.",
+        "og:image": "https://kratomnewstoday.com/assets/default-og.png",
+        "schema": "af62520629cdde7e"
+      },
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "items": [],
+      "notes": []
+    }
+  ]
+}

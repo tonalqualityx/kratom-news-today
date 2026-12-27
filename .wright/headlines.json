@@ -791,6 +791,24 @@
    "results": [],
    "reviewed": "2026-12-26",
    "model": "opus medium"
+  },
+  "/": {
+   "version": "dc77402e7fb92d81a24d98760c18193f4cdeb0b5a7f0b732087942969b4a4064",
+   "sales_page": false,
+   "why_page": "This is the front page of a news site whose job is to get visitors to read kratom news briefings, with a newsletter signup and labeled sponsor ads as secondary elements.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-27",
+   "model": "opus medium"
+  },
+  "/regulation/page/42/": {
+   "version": "ac8d0cd66e3215f15070a4c31310725f3555314accc523be7bdce68b1d44702d",
+   "sales_page": false,
+   "why_page": "It is a paginated news category archive (page 42 of Regulation) that lists articles, with a newsletter signup and a sponsor ad only as side elements.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-27",
+   "model": "opus medium"
   }
  },
  "overrides": []

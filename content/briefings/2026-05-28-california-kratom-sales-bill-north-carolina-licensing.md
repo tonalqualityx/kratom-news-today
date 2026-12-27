@@ -36,7 +36,7 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "U.S. Food and Drug Administration"
-    published: "2026-05-15"
+    published: "2025-07-29"
     excerpt: "FDA announced it is targeting 7-OH products, not natural kratom leaf products, and issued warning letters to companies distributing 7-OH items."
   - title: "FDA Pushes Ban on Potent Kratom Derivative 7-OH Amid Safety Concerns"
     url: "https://abc30.com/post/fda-pushes-ban-potent-kratom-derivative-7-amid-safety-concerns/17358223/"

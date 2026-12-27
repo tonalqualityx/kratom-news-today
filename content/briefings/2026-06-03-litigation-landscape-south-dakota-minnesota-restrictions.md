@@ -42,7 +42,7 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "U.S. Food and Drug Administration"
-    published: "2026-06-01"
+    published: "2025-07-29"
     excerpt: "FDA announced it is recommending DEA schedule concentrated 7-hydroxymitragynine products and issued warning letters to seven companies distributing 7-OH products."
   - title: "Alabama Attorney General Issues Statewide Cease-and-Desist Order Targeting Illegal Kratom Products"
     url: "https://www.alabamaag.gov/alabama-attorney-general-issues-statewide-cease-and-desist-order-targeting-illegal-kratom-products/"

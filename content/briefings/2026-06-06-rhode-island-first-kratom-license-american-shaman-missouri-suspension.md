@@ -43,7 +43,7 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "FDA"
-    published: "2026-06-01"
+    published: "2025-07-29"
     excerpt: "The FDA announced steps targeting concentrated 7-hydroxymitragynine products, explicitly distinguishing them from natural kratom leaf products."
 related_briefings:
   - "rhode-island-kratom-bill-missouri-ag-california-regulation"
@@ -94,4 +94,4 @@ The two July 1 effective dates will test enforcement capacity in both states. Te
 - [Attorney General Hanaway Expands Kratom Investigation to Target Supply Chain](https://ago.mo.gov/attorney-general-hanaway-expands-kratom-investigation-to-target-supply-chain/), Missouri Attorney General's Office, June 3, 2026
 - [Tennessee's Kratom Prohibition Law Takes Effect July 1](https://www.wksr.com/news/local-news/kratom-law-goes-into-effect-7-1/), WKSR, June 5, 2026
 - [New Kratom Bill Back in RI State House](https://www.newsfromthestates.com/article/new-kratom-bill-back-ri-state-house-it-improved-reviews-are-mixed), News From the States, June 4, 2026
-- [FDA Takes Steps to Restrict 7-OH Opioid Products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers), FDA, June 1, 2026
+- [FDA Takes Steps to Restrict 7-OH Opioid Products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers), FDA, July 29, 2025

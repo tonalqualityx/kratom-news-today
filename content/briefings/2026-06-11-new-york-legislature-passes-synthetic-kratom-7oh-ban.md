@@ -2,6 +2,7 @@
 title: "New York Legislature Unanimously Passes Synthetic Kratom Ban, Sending 7-OH Bill to Hochul"
 slug: "new-york-legislature-passes-synthetic-kratom-7oh-ban"
 date: 2026-06-11
+date_modified: 2026-12-27
 generated_at: "2026-06-11T12:06:06Z"
 type: briefing
 summary: "The New York State Legislature passed legislation prohibiting the sale of synthetic kratom products containing 7-hydroxymitragynine, with both chambers approving the measure unanimously in the final days of the session. The bill, sponsored by Assemblymember Phil Steck with bipartisan cosponsors, targets lab-produced 7-OH products while preserving access to natural leaf kratom. It now heads to Governor Kathy Hochul, who signed kratom age-restriction and labeling laws earlier this month."
@@ -46,7 +47,7 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "U.S. Food and Drug Administration"
-    published: "2026-06-01"
+    published: "2025-07-29"
     excerpt: "FDA announced it is recommending DEA schedule concentrated 7-hydroxymitragynine products while distinguishing them from natural kratom leaf."
 related_briefings:
   - "new-york-synthetic-kratom-kills-act-documentary-premieres"
@@ -78,8 +79,10 @@ The Assembly announcement said the bill was motivated in part by the November 20
 
 The passage caps an active stretch for kratom policy in Albany. Hochul [signed two laws on June 3][botanic-tonics-case-dismissed-new-york-alabama-kratom] restricting kratom sales to adults 21 and older and requiring warning labels and ingredient disclosure on kratom products, framing the measures as a first step toward regulating the category. The 7-OH ban would go further for synthetic products, removing them from sale entirely while leaving the regulated natural leaf market in place.
 
-The structure mirrors the approach taken by federal regulators. The FDA [recommended on June 1 that the DEA schedule concentrated 7-OH products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers) under the Controlled Substances Act and issued warning letters to seven companies distributing 7-OH tablets, gummies, drink mixes, and shots. The agency said that action targets 7-OH products and [does not extend to natural kratom leaf][fda-recommends-scheduling-7oh-kansas-signs-ban]. Spectrum News reported that the FDA has designated 7-OH an emerging public health threat.
+The structure mirrors the approach taken by federal regulators. The FDA [recommended in July 2025 that the DEA schedule concentrated 7-OH products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers) under the Controlled Substances Act and issued warning letters to seven companies distributing 7-OH tablets, gummies, drink mixes, and shots. The agency said that action targets 7-OH products and [does not extend to natural kratom leaf][fda-recommends-scheduling-7oh-kansas-signs-ban]. Spectrum News reported that the FDA has designated 7-OH an emerging public health threat.
 
 ## What Comes Next
 
 The bill awaits Hochul's signature. The governor has not publicly indicated a timeline for acting on it, though her office described the June 3 age-restriction law as "a first logical step to regulate kratom in New York" [in its signing announcement](https://www.governor.ny.gov/news/governor-hochul-signs-two-pieces-landmark-legislation-protect-new-yorkers-against-harmful). If signed, New York would join the group of states that have separated synthetic 7-OH products from natural leaf kratom in statute, an approach advocacy organizations including the American Kratom Association and the Global Kratom Coalition have endorsed while opposing broader bans.
+
+{% update "December 27, 2026" %}An earlier version of this briefing said the FDA made its 7-OH scheduling recommendation in June 2026. The FDA announced it on July 29, 2025. The text and source date are corrected.{% endupdate %}

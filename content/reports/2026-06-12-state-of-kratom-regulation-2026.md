@@ -3,7 +3,7 @@ title: "The State of Kratom Regulation: 2026 Midyear Report"
 slug: "state-of-kratom-regulation-2026"
 date: 2026-06-12
 generated_at: "2026-06-12T13:30:00Z"
-date_modified: 2026-11-09
+date_modified: 2026-12-27
 type: report
 summary: "As of June 2026, seven states ban kratom outright and Tennessee becomes the eighth on July 1, while 30 states and the District of Columbia regulate the plant in some form, according to the Legislative Analysis and Public Policy Association. The FDA has recommended that the DEA schedule concentrated 7-hydroxymitragynine products while explicitly distinguishing them from natural leaf kratom, and the DEA's review remains pending. This report maps the federal posture, the state patchwork, the courts, and the enforcement wave reshaping the United States kratom market at midyear."
 report_number: "KNT-R-2026-01"
@@ -43,7 +43,7 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "U.S. Food and Drug Administration"
-    published: "2026-06-01"
+    published: "2025-07-29"
     excerpt: "FDA recommended that the DEA schedule concentrated 7-hydroxymitragynine products while distinguishing them from natural kratom leaf, and issued warning letters to seven companies."
   - title: "Kratom: Summary of State Laws"
     url: "https://legislativeanalysis.org/kratom-summary-of-state-laws/"
@@ -93,7 +93,7 @@ sources:
   - title: "Kratom-Related Exposures Reported to U.S. Poison Centers, 2015-2025"
     url: "https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm"
     publisher: "CDC Morbidity and Mortality Weekly Report"
-    published: "2026-05-30"
+    published: "2026-03-26"
     excerpt: "CDC surveillance documenting a roughly 1,200 percent increase in kratom-related poison center calls over the past decade."
   - title: "Kratom Use Is Surging in the U.S. with Life-Changing Consequences"
     url: "https://www.mcw.edu/newsroom/news-articles/kratom-use-is-surging-in-the-us-with-life-changing-consequences"
@@ -251,6 +251,8 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
+*Update, December 27, 2026: The FDA made its 7-OH scheduling recommendation on July 29, 2025, not June 1, 2026. That date and the entries for Georgia's 2024 law are now corrected in the text and the dataset.*
+
 *Update, November 9, 2026: [The State of Kratom Regulation: 2026 Year-End Report](/reports/state-of-kratom-regulation-2026-year-end/) is now available, with all 50 states and the District of Columbia. It corrects this edition's entries for Georgia (HB 181 is a 2024 law effective January 1, 2025), North Carolina (no statewide law was enacted), New York (the under-21 and labeling laws were signed December 22, 2025), South Dakota (already regulated under 2025's HB 1056), Michigan (the House vote was March 18) and Kansas (HB 2365 schedules 7-OH and does not name kratom leaf).*
 
 Halfway through 2026, kratom regulation in the United States has reached its most active period since the DEA's withdrawn 2016 scheduling attempt. Seven states ban the plant outright, and Tennessee becomes the eighth on July 1. Thirty states and the District of Columbia regulate kratom in some form, according to the [Legislative Analysis and Public Policy Association's summary of state laws](https://legislativeanalysis.org/kratom-summary-of-state-laws/). The FDA has [recommended that the DEA schedule concentrated 7-hydroxymitragynine products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers) while explicitly exempting natural leaf, and the DEA's review remains open. And Rhode Island became the first state to reverse a ban.
@@ -265,7 +267,7 @@ This report maps the regulatory landscape as it stands on June 12, 2026: the fed
 - **A roughly 1,200 percent increase** in kratom-related poison center calls from 2015 to 2025, per CDC surveillance.
 - **22 entities** are under civil investigative demand in Missouri's attorney general probe, the broadest state enforcement action to date.
 - **95 percent retail compliance** and more than **$5 million in products seized** under California's enforcement program, without a kratom statute on the books.
-- **Two federal deadlines inside three weeks:** Florida's emergency 7-OH order expires June 30, and Tennessee's ban, Georgia's restrictions, and Idaho Falls' local ban all take effect July 1.
+- **Two federal deadlines inside three weeks:** Florida's emergency 7-OH order expires June 30, and Tennessee's ban and Idaho Falls' local ban both take effect July 1.
 
 The state-by-state table behind this report is available as a downloadable dataset: [state-of-kratom-regulation-2026.csv](/assets/data/state-of-kratom-regulation-2026.csv). It covers the 32 states with a regulatory status or 2026 action documented in sourced reporting, with a primary source for every row. See the [methodology](#methodology) below.
 
@@ -273,7 +275,7 @@ The state-by-state table behind this report is available as a downloadable datas
 
 Kratom remains unscheduled under the federal Controlled Substances Act. The only direct federal scheduling attempt, the DEA's 2016 move to place mitragynine and 7-hydroxymitragynine in Schedule I, was [withdrawn after an unusually large volume of public comments](https://www.federalregister.gov/documents/2016/08/31/2016-20803/schedules-of-controlled-substances-temporary-placement-of-mitragynine-and-7-hydroxymitragynine-into). That status quo held for nearly a decade. It is now under more pressure than at any point since.
 
-The FDA [recommended on June 1 that the DEA schedule concentrated 7-OH products][fda-recommends-scheduling-7oh-kansas-signs-ban] under the Controlled Substances Act, pairing the recommendation with warning letters to seven companies distributing 7-OH tablets, gummies, drink mixes, and shots. The agency framed the action as "specifically targeting 7-OH" and stated it is "not focused on natural kratom leaf products," [according to the FDA's announcement](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers). The DEA has final scheduling authority, and placement under the Controlled Substances Act's scheduling procedures requires rulemaking with public comment. No final rule or temporary scheduling order had been published as of this report.
+The FDA [recommended in July 2025 that the DEA schedule concentrated 7-OH products][fda-recommends-scheduling-7oh-kansas-signs-ban] under the Controlled Substances Act, pairing the recommendation with warning letters to seven companies distributing 7-OH tablets, gummies, drink mixes, and shots. The agency framed the action as "specifically targeting 7-OH" and stated it is "not focused on natural kratom leaf products," [according to the FDA's announcement](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers). The DEA has final scheduling authority, and placement under the Controlled Substances Act's scheduling procedures requires rulemaking with public comment. No final rule or temporary scheduling order had been published as of this report.
 
 Congress has not introduced kratom-specific legislation in the 119th Congress, based on Congress.gov records. Congressional pressure has instead come through correspondence: a bipartisan letter led by Senator Pete Ricketts [called on the FDA to address what it described as a kratom scheduling loophole][senators-push-full-kratom-scheduling-states-crack-down], urging attention to the plant beyond 7-OH alone, [according to the senator's office](https://www.ricketts.senate.gov/news/press-releases/ricketts-letter-calls-on-fda-to-address-kratom-scheduling-loophole/). The White House's [2026 National Drug Control Strategy cited kratom-linked deaths][white-house-drug-strategy-kratom-massachusetts-local-bans] among emerging drug threats.
 
@@ -308,7 +310,7 @@ Between the ban states and the unregulated states sits the largest group: jurisd
 The 2026 trend within this group is toward stricter second-generation frameworks:
 
 - **Utah** replaced its original KCPA with the stricter Kratom Regulation Act, which [took effect May 6 as manufacturers reformulated products to comply][utah-kratom-act-takes-effect-manufacturers-reformulate]. The law bans high-concentration extracts and kratom products mixed with other substances and is now the subject of federal litigation (see below).
-- **Georgia's** new kratom restrictions [carry a July 1 effective date][georgia-kratom-law-connecticut-schedule-one].
+- **Georgia's** [kratom restrictions][georgia-kratom-law-connecticut-schedule-one], signed in 2024, took effect January 1, 2025.
 - **North Carolina** set a [July 2026 licensing deadline][california-kratom-sales-bill-north-carolina-licensing] for kratom businesses, according to the UNC School of Government's legislative reporting service.
 - **New York** enacted an under-21 sales restriction and warning-label requirements [signed by Governor Hochul on June 3](https://www.governor.ny.gov/news/governor-hochul-signs-two-pieces-landmark-legislation-protect-new-yorkers-against-harmful), with the broader synthetic-kratom ban awaiting her signature.
 
@@ -346,7 +348,7 @@ The research picture is mixed. The same month the AMA took up a resolution to re
 
 - **The DEA's response to the FDA's 7-OH scheduling recommendation.** Any proposed rule triggers public comment and would be the first federal scheduling action on a kratom alkaloid since 2016.
 - **June 30: Florida's emergency 7-OH order expires.** Absent new action, the scheduling lapses.
-- **July 1: Tennessee's full ban and Georgia's new restrictions take effect**, and Idaho Falls' local ban begins.
+- **July 1: Tennessee's full ban takes effect**, and Idaho Falls' local ban begins.
 - **Governor Hochul's decision on New York's Synthetic Kratom Kills Act**, passed unanimously by both chambers.
 - **Michigan's Senate**, which holds the House-passed ban that would make Michigan the ninth prohibition state.
 - **The Tenth Circuit's handling of the Utah preemption appeal**, the case most likely to define the outer limits of state authority.

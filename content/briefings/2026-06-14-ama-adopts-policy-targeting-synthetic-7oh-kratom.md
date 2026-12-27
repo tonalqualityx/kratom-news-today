@@ -2,6 +2,7 @@
 title: "American Medical Association Adopts Policy Targeting Synthetic 7-OH Kratom Products"
 slug: "ama-adopts-policy-targeting-synthetic-7oh-kratom"
 date: 2026-06-14
+date_modified: 2026-12-27
 generated_at: "2026-06-14T14:00:00Z"
 type: briefing
 summary: "The American Medical Association adopted a policy at its 2026 annual meeting calling for legislation to ban synthesized and derivative kratom products and urging the FDA and states to treat concentrated 7-hydroxymitragynine (7-OH) products as adulterated or misbranded when sold in forms that appeal to children. The policy, which amends the association's existing kratom position, also recommends that kratom's safety be established through clinical trials and that people who use it only for personal use not face criminal penalties. The American Kratom Association welcomed the focus on concentrated 7-OH but said the policy stops short of clearly distinguishing chemically altered 7-OH products from natural leaf kratom."
@@ -30,7 +31,7 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "U.S. Food and Drug Administration"
-    published: "2026-06-01"
+    published: "2025-07-29"
     excerpt: "The FDA recommended that the DEA schedule concentrated 7-OH products while distinguishing them from natural kratom leaf, and issued warning letters to seven companies distributing 7-OH products."
 related_briefings:
   - "fda-recommends-scheduling-7oh-kansas-signs-ban"
@@ -62,6 +63,8 @@ The American Kratom Association, the industry's largest advocacy group, [respond
 
 ## The Broader 7-OH Picture
 
-The AMA policy lands alongside parallel federal and state action on the same compound. The FDA [recommended on June 1 that the DEA schedule concentrated 7-OH products][fda-recommends-scheduling-7oh-kansas-signs-ban] while distinguishing them from natural leaf, and the American Kratom Association has separately [urged state attorneys general to enforce existing law against 7-OH products][aka-urges-ag-enforcement-7oh-florida-ban-expiry]. New York's legislature [passed its own synthetic-kratom ban][new-york-legislature-passes-synthetic-kratom-7oh-ban] in June. Percentage caps on 7-OH are already law in some states: Colorado's 2025 Kratom Regulation statute caps 7-OH at 2 percent of total alkaloids and bans synthetic and semi-synthetic kratom, and Mississippi's 2025 Kratom Consumer Protection Act sets a 1 percent ceiling, as detailed in KNT's [State of Kratom Regulation report](/reports/state-of-kratom-regulation-2026/).
+The AMA policy lands alongside parallel federal and state action on the same compound. The FDA [recommended in July 2025 that the DEA schedule concentrated 7-OH products][fda-recommends-scheduling-7oh-kansas-signs-ban] while distinguishing them from natural leaf, and the American Kratom Association has separately [urged state attorneys general to enforce existing law against 7-OH products][aka-urges-ag-enforcement-7oh-florida-ban-expiry]. New York's legislature [passed its own synthetic-kratom ban][new-york-legislature-passes-synthetic-kratom-7oh-ban] in June. Percentage caps on 7-OH are already law in some states: Colorado's 2025 Kratom Regulation statute caps 7-OH at 2 percent of total alkaloids and bans synthetic and semi-synthetic kratom, and Mississippi's 2025 Kratom Consumer Protection Act sets a 1 percent ceiling, as detailed in KNT's [State of Kratom Regulation report](/reports/state-of-kratom-regulation-2026/).
 
 The AMA policy is a set of advocacy positions, not law. It commits the association to lobby the FDA and state legislatures and to mount physician education campaigns, rather than itself changing the legal status of any product.
+
+{% update "December 27, 2026" %}An earlier version of this briefing said the FDA made its 7-OH scheduling recommendation in June 2026. The FDA announced it on July 29, 2025. The text and source date are corrected.{% endupdate %}

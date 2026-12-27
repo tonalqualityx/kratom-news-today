@@ -56,7 +56,7 @@ A CDC report published March 26 found that U.S. poison centers received 3,434 kr
 
 ## CDC Poison Center Data Shows Decade of Growth
 
-The CDC's Morbidity and Mortality Weekly Report (MMWR) [published data on March 26](https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm) showing that kratom-related calls to U.S. poison centers reached 3,434 in 2025, compared with roughly 263 in 2015. The report described the increase as approximately 1,200 percent over the decade.
+The CDC's Morbidity and Mortality Weekly Report (MMWR) [published data on March 26](https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm) showing that kratom-related calls to U.S. poison centers reached 3,434 in 2025, compared with 258 in 2015. The report described the increase as approximately 1,200 percent over the decade.
 
 The MMWR found that exposures involving kratom combined with other substances produced more severe outcomes than kratom-alone exposures. The report did not break down the data by product type, meaning the figures include both natural kratom leaf products and concentrated preparations containing 7-OH, the kratom-derived alkaloid now under [federal scheduling review][fda-recommends-scheduling-7oh-kansas-signs-ban].
 
@@ -72,7 +72,7 @@ The CDC data does not reflect that distinction. Poison center reporting captures
 
 The MMWR publication lands amid active state-level legislative debates over kratom. Georgia restricts kratom sales to adults 21 and older under [a 2024 law](/reports/state-of-kratom-regulation-2026-year-end/), and multiple states face July 1 deadlines for kratom laws taking effect.
 
-{% update "December 27, 2026" %}An earlier version of this briefing gave the wrong dates for several sources. The CDC report and the UVA Health release are dated March 26, 2026, not June 5. The Medical College of Wisconsin summary is dated April 29, 2026, and the FDA announcement is dated July 29, 2025. It also said Georgia signed its kratom restrictions the week of publication; that law was signed in May 2024. The dates in the text and the source list are corrected.{% endupdate %}
+{% update "December 27, 2026" %}An earlier version of this briefing gave the wrong dates for several sources. The CDC report and the UVA Health release are dated March 26, 2026, not June 5. The Medical College of Wisconsin summary is dated April 29, 2026, and the FDA announcement is dated July 29, 2025. It also said Georgia signed its kratom restrictions the week of publication; that law was signed in May 2024. It gave roughly 263 calls for 2015, where the CDC report says 258. The figure and the dates in the text and the source list are corrected.{% endupdate %}
 
 ## Sources
 

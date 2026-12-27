@@ -55,7 +55,7 @@ sources:
   - title: "Increases in Kratom-Related Reports to Poison Centers, National Poison Data System, United States, 2015-2025"
     url: "https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm"
     publisher: "CDC Morbidity and Mortality Weekly Report"
-    published: "2026-06-05"
+    published: "2026-03-26"
     excerpt: "Cited in the senators' letter for the statements that poison control centers received 14,449 kratom exposure reports between 2015 and 2025 and that the 3,434 reports in 2025 represented an increase of approximately 1,200% over 2015."
   - title: "Iowa Drug Control Strategy and Drug Use Profile"
     url: "https://dps.iowa.gov/media/3134/download?inline"

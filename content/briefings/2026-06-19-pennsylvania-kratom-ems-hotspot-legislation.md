@@ -2,6 +2,7 @@
 title: "Pennsylvania Emerges as Kratom Emergency Hotspot as Lawmakers Draft Consumer Protection Act"
 slug: "pennsylvania-kratom-ems-hotspot-legislation"
 date: 2026-06-19
+date_modified: 2026-12-27
 generated_at: "2026-06-19T12:05:00Z"
 type: briefing
 summary: "Allegheny County ranks second in the Northeast for kratom-related emergency calls, according to a Pittsburgh Post-Gazette investigation citing poison center and hospital data. Pennsylvania House Democrats are drafting a Kratom Standards, Labeling and Consumer Protection Act that would ban synthetic 7-hydroxymitragynine products, restrict sales to adults 21 and older, and strengthen labeling requirements."
@@ -53,7 +54,7 @@ Joshua Shulman, medical director of the Pittsburgh Poison Center and a UPMC emer
 
 Brent Rau, director of emergency medicine at Allegheny General Hospital, described kratom's retail availability as a contributing factor. "It's available like a bag of chips is available," Rau told the paper.
 
-The figures align with a broader national trend identified in a [CDC Morbidity and Mortality Weekly Report][cdc-kratom-poison-center-calls-surge] published earlier this month, which found that U.S. poison centers received 3,434 kratom-related exposure reports in 2025, a roughly 1,200 percent increase over a decade.
+The figures align with a broader national trend identified in a [CDC Morbidity and Mortality Weekly Report][cdc-kratom-poison-center-calls-surge] published in March, which found that U.S. poison centers received 3,434 kratom-related exposure reports in 2025, a roughly 1,200 percent increase over a decade.
 
 ## State Legislation Takes Shape
 
@@ -74,3 +75,5 @@ The Post-Gazette investigation also noted that the FDA's July 2025 crackdown on 
 Chris Holstege, director of UVA's Blue Ridge Poison Center, told the Post-Gazette that public awareness has not kept pace with the product's availability. "I do worry significantly that the public doesn't fully understand the risk with these products," Holstege said.
 
 The Post-Gazette reported that an estimated five million Americans have used kratom in their lifetime, including roughly 100,000 children, citing federal survey data.
+
+{% update "December 27, 2026" %}An earlier version of this briefing said the CDC report was published in June. It is dated March 26, 2026.{% endupdate %}

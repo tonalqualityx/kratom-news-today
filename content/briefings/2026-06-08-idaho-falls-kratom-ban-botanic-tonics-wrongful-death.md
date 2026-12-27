@@ -2,7 +2,7 @@
 title: "Idaho Falls Bans Kratom Sales as Coroner Cites Six Deaths; Florida Family Sues Botanic Tonics Over Feel Free Extract"
 slug: "idaho-falls-kratom-ban-botanic-tonics-wrongful-death"
 date: 2026-06-08
-date_modified: 2026-07-14
+date_modified: 2026-12-27
 generated_at: "2026-06-08T12:02:33Z"
 type: briefing
 summary: "Idaho Falls unanimously banned kratom sales effective July 1 after the Bonneville County coroner attributed six deaths over 18 months to kratom, though the coroner's reported statements do not specify whether the products were concentrated or synthetic 7-hydroxymitragynine (7-OH) preparations or natural leaf kratom. Separately, the parents of a 32-year-old Florida man filed a wrongful death lawsuit against Botanic Tonics over its Feel Free beverage, a concentrated kratom-and-kava extract product that a medical examiner tied to mitragynine toxicity. Both developments concern commercial kratom products rather than any established finding about raw leaf."
@@ -77,7 +77,7 @@ The coroner's public statements, as reported by these outlets, refer to kratom w
 
 The council had been [weighing a ban since at least May][trump-floats-federal-approval-natural-7-oh], when the proposal first drew public attention alongside state-level discussions about kratom regulation. Prior attempts to restrict kratom at the Idaho state legislative level in 2026 did not advance, according to Idaho News, leaving local governments to act on their own.
 
-The July 1 effective date aligns with bans taking effect the same day in Georgia and Tennessee, adding to a growing patchwork of state and local restrictions across the country.
+The July 1 effective date aligns with a ban taking effect the same day in Tennessee, adding to a growing patchwork of state and local restrictions across the country.
 
 ## Florida family sues Botanic Tonics and retailers over Feel Free death
 
@@ -94,3 +94,5 @@ The lawsuit comes days after the [federal government dismissed its own enforceme
 A CBS Chicago investigation published June 1 found that Illinois poison control reports involving kratom [doubled in 2025](https://www.cbsnews.com/chicago/news/kratom-drink-feel-free-addiction-health-death/), with the state recording 145 reports, more than double the prior year's figure. The investigation reported that doctors treating kratom dependency are using buprenorphine, the same medication prescribed for heroin and fentanyl addiction. Dr. Elisabeth Poorman, quoted in the CBS investigation, said that some Feel Free users "need higher doses of buprenorphine, sometimes, even than my patients who are using fentanyl." The CBS Chicago figures describe reports involving kratom products generally and do not break out how many involved concentrated extracts or synthetic 7-OH preparations versus natural leaf.
 
 The regulatory activity of the past year has centered on concentrated and synthetic 7-OH products rather than raw leaf. Botanic Tonics has said it supports increased kratom regulation and has cited clinical trial data in distinguishing its products from synthetic 7-hydroxymitragynine (7-OH) preparations. The company did not respond to CBS Chicago's interview requests, according to the report.
+
+{% update "December 27, 2026" %}An earlier version of this briefing said a kratom ban would take effect in Georgia on July 1. Georgia has no ban. Its 2024 law, in effect since January 1, 2025, limits sales to adults 21 and older.{% endupdate %}

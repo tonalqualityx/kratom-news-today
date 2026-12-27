@@ -2,6 +2,7 @@
 title: "Tennessee Passes Full Kratom Ban as Missouri and Alabama Attorneys General Launch Enforcement Actions"
 slug: "tennessee-kratom-ban-missouri-alabama-ag-enforcement"
 date: 2026-06-09
+date_modified: 2026-12-27
 generated_at: "2026-06-09T12:02:35Z"
 type: briefing
 summary: "Tennessee's legislature passed a full kratom ban that would take effect July 1 if the governor signs it, making the state one of the most restrictive in the country. Missouri Attorney General Catherine Hanaway launched a statewide investigation into kratom manufacturers and distributors, issuing six civil investigative demands, while Alabama Attorney General Steve Marshall issued a statewide cease-and-desist order against businesses selling kratom products."
@@ -40,12 +41,12 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "U.S. Food and Drug Administration"
-    published: "2026-06-01"
+    published: "2025-07-29"
     excerpt: "FDA announced it is recommending DEA schedule concentrated 7-hydroxymitragynine products and issued warning letters to seven companies distributing 7-OH tablets, gummies, drink mixes, and shots."
   - title: "Kratom-Related Exposures Reported to U.S. Poison Centers, 2015-2025"
     url: "https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm"
     publisher: "CDC MMWR"
-    published: "2026-05-30"
+    published: "2026-03-26"
     excerpt: "CDC analysis found kratom-related poison center reports rose approximately 1,200 percent from 2015 to 2025, reaching 3,434 reports in 2025."
 related_briefings:
   - "fda-recommends-scheduling-7oh-kansas-signs-ban"
@@ -91,6 +92,8 @@ The AKA's position, consistent with its recent legislative advocacy, frames the 
 
 ## Broader Context
 
-The three state-level actions arrive amid an active federal regulatory push. The FDA [recommended scheduling concentrated 7-OH products][fda-recommends-scheduling-7oh-kansas-signs-ban] earlier this month, issued warning letters to seven companies, and sent advisories to physicians and consumers. A [CDC report][cdc-kratom-poison-center-calls-surge] published in late May found that kratom-related poison center calls rose approximately 1,200 percent from 2015 to 2025, reaching 3,434 reports.
+The three state-level actions arrive amid an active federal regulatory push. The FDA [recommended scheduling concentrated 7-OH products][fda-recommends-scheduling-7oh-kansas-signs-ban] in July 2025, issued warning letters to seven companies, and sent advisories to physicians and consumers. A [CDC report][cdc-kratom-poison-center-calls-surge] published in late May found that kratom-related poison center calls rose approximately 1,200 percent from 2015 to 2025, reaching 3,434 reports.
 
 The pattern of state action continues to split along two tracks: states pursuing targeted restrictions on 7-OH products (following the FDA's approach) and states pursuing broader kratom prohibitions or enforcement actions covering all kratom alkaloids. The Tennessee ban awaits the governor's signature, and both the Missouri and Alabama actions are in early stages.
+
+{% update "December 27, 2026" %}An earlier version of this briefing said the FDA made its 7-OH scheduling recommendation in June 2026. The FDA announced it on July 29, 2025. The text and source date are corrected.{% endupdate %}

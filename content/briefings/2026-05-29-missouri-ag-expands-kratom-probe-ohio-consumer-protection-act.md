@@ -42,7 +42,7 @@ sources:
   - title: "FDA Takes Steps to Restrict 7-OH Opioid Products Threatening American Consumers"
     url: "https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers"
     publisher: "U.S. Food and Drug Administration"
-    published: "2026-05-15"
+    published: "2025-07-29"
     excerpt: "FDA announced it is recommending DEA schedule certain 7-OH products under the Controlled Substances Act and issued warning letters to seven companies distributing 7-OH items."
   - title: "Illinois HB 1303 Sponsor Information"
     url: "https://legiscan.com/IL/sponsors/HB1303/2025"

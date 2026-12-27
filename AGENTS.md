@@ -52,7 +52,7 @@ The push runs `.github/workflows/deploy.yml`: validate, `npm run build`, `script
 - Every briefing's `slug` must match its filename minus the date prefix.
 - `content/industry-perspective/` stays out of every news collection, news feed and news beat tag (`scripts/validate.js` checks the tags). `scripts/build-preview.sh <abs dir>` builds a private, noindex preview that also renders drafts there.
 - Per `rules.md`: no em dashes and no links from editorial text to commercial pages, including the publisher's own. Check before hand-editing any content.
-- A briefing edit that changes the story gets an update note: `{% update date="..." %}text{% endupdate %}`, plus `date_modified` in the frontmatter.
+- A briefing edit that changes the story gets an update note: `{% update "Month D, YYYY" %}text{% endupdate %}`, plus `date_modified` in the frontmatter.
 - `src/assets/styles.css` and the files in `src/assets/js/` are bundled and hashed by `.eleventy.js` (`ASSET_ENTRIES`). A new top-level CSS or JS file must be added there or it is not emitted under a hashed name.
 - The browser tab title is the story title plus the site name, 80 characters at most (`lib/page-title.js`). A story dated 2026-12-27 or later leaves the site name off when both do not fit.
 - A source page that is gone, with no moved page, reprint or archive copy to link to: in `sources`, replace `url` with `url_removed: "<date>"` (the page then shows the title as plain text) and take the link off the words in the body.

@@ -1,0 +1,341 @@
+{
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "schema": 1,
+  "outcome": "passed",
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": "42829e43-21c6-40fd-841b-327647215cc8",
+  "route": "session",
+  "job": null,
+  "asked": "Show the date on the correction note of the CDC poison center briefing",
+  "planned": "late",
+  "planned_at": "2026-12-27T15:37:13Z",
+  "checked_at": "2026-12-27T15:39:06Z",
+  "base": {
+    "commit": "4061cad248455dfb824d10d07308caf82010051a",
+    "source": "cc26925765beaf9f5cb7ce7ed39e847f26d579e897075b161e0de80d66f8ed44",
+    "how": "live-file"
+  },
+  "source": "99f3aca7c07b83ee822c1e4bc55d43588976a09a3baa7b120b3b5d4e694ba0ae",
+  "commit": "1309e6d1815426d86cba155391af7d03d8b6b783",
+  "kinds": [
+    {
+      "kind": "text-fix",
+      "from": "plan"
+    }
+  ],
+  "pages": [
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "change": "changed",
+      "checked": "full"
+    }
+  ],
+  "needs": [],
+  "nothing_needed": "words_only",
+  "added": [],
+  "existing": [
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC Morbidity and Mortality Weekly Report\" on /briefings/pennsylvania-kratom-ems-hotspot-legislation/: The sentence says the CDC report was published earlier this month, but the page, itself dated June 7, says the report was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC analysis published in late May\" on /briefings/nih-clears-mitragynine-opioid-use-disorder-trial/: The sentence says the CDC analysis was published in late May, but the page says it was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC report\" on /briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/: The sentence says the CDC report was published in late May, but the page says it was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"as Kratom News Today (KNT) reported\" on /briefings/wiener-klinische-wochenschrift-innsbruck-case-report-22-year-old-cardiac-arrest-kratom-tea-mitragynine-500-micrograms-per-liter-pacemaker/: The sentence says KNT reported these same CDC figures, including 233 deaths, but the page gives no death count.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"covered that CDC report\" on /briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/: The sentence says KNT covered the CDC report when it was published, but the page is dated June 7, 2026, more than two months after the report's March 26 publication.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "scores": [
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": [],
+  "waived": [],
+  "audit_file": ".wright/audits/care-20261227T153906Z.json",
+  "checks": [
+    {
+      "name": "accessibility",
+      "tool": "axe-core",
+      "version": "4.11.1"
+    },
+    {
+      "name": "brand",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cached",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "headlines",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "image-fit",
+      "tool": "playwright",
+      "version": "1.60.0"
+    },
+    {
+      "name": "images",
+      "tool": "cwebp",
+      "version": "1.6.0"
+    },
+    {
+      "name": "lighthouse",
+      "tool": "lighthouse",
+      "version": "13.9.1"
+    },
+    {
+      "name": "promises",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "seo",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "text-over-image",
+      "tool": "playwright",
+      "version": "1.60.0"
+    }
+  ],
+  "machine": "bast",
+  "brand": {
+    "added": 0,
+    "existing": 14,
+    "fixed": 0,
+    "allowed": 0
+  },
+  "promises": [
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC Morbidity and Mortality Weekly Report",
+      "on": [
+        "/briefings/pennsylvania-kratom-ems-hotspot-legislation/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC Reports 1,200 Percent Increase in Kratom-Related Poison Center Calls Over Decade",
+      "on": [
+        "/briefings/huntington-new-york-kratom-adolescents-panel-theresa-mari-kolodny-opioid-americas-poison-centers-901-7oh-reports-first-half-2026/",
+        "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+        "/briefings/pennsylvania-kratom-ems-hotspot-legislation/",
+        "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/",
+        "/briefings/stateline-kratom-7oh-laws-diverge-36-states-rockefeller-14-ban-13-potency-limits-lowe-gkc-supports-feds-haddow-overblown-smith-hart/",
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/",
+        "/briefings/wiener-klinische-wochenschrift-innsbruck-case-report-22-year-old-cardiac-arrest-kratom-tea-mitragynine-500-micrograms-per-liter-pacemaker/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC Reports 1,200 Percent Increase in Kratom-Related Poison Center Calls Over Decade",
+      "on": [
+        "/archive/page/21/",
+        "/regulation/page/39/",
+        "/science/page/9/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC analysis published in late May",
+      "on": [
+        "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC report",
+      "on": [
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "KNT covered in June",
+      "on": [
+        "/briefings/huntington-new-york-kratom-adolescents-panel-theresa-mari-kolodny-opioid-americas-poison-centers-901-7oh-reports-first-half-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "as Kratom News Today (KNT) reported",
+      "on": [
+        "/briefings/wiener-klinische-wochenschrift-innsbruck-case-report-22-year-old-cardiac-arrest-kratom-tea-mitragynine-500-micrograms-per-liter-pacemaker/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "covered in June",
+      "on": [
+        "/briefings/stateline-kratom-7oh-laws-diverge-36-states-rockefeller-14-ban-13-potency-limits-lowe-gkc-supports-feds-haddow-overblown-smith-hart/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "covered that CDC report",
+      "on": [
+        "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "kratom-related exposures reported to U.S. poison centers from 2015 to 2025",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    }
+  ],
+  "digest": "sha256:cd67ceb27e520c4e0f6a3643215df209f0b72818b3d1fef3f67db3146c6c508f"
+}

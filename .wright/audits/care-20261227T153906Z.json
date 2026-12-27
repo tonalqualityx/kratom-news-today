@@ -1,0 +1,163 @@
+{
+  "framed_note": null,
+  "changed": [
+    [
+      "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "changed"
+    ]
+  ],
+  "full": [
+    "/briefings/cdc-kratom-poison-center-calls-surge/"
+  ],
+  "added": [],
+  "problems": [],
+  "needs": [],
+  "existing": [
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC Morbidity and Mortality Weekly Report\" on /briefings/pennsylvania-kratom-ems-hotspot-legislation/: The sentence says the CDC report was published earlier this month, but the page, itself dated June 7, says the report was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC analysis published in late May\" on /briefings/nih-clears-mitragynine-opioid-use-disorder-trial/: The sentence says the CDC analysis was published in late May, but the page says it was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC report\" on /briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/: The sentence says the CDC report was published in late May, but the page says it was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"as Kratom News Today (KNT) reported\" on /briefings/wiener-klinische-wochenschrift-innsbruck-case-report-22-year-old-cardiac-arrest-kratom-tea-mitragynine-500-micrograms-per-liter-pacemaker/: The sentence says KNT reported these same CDC figures, including 233 deaths, but the page gives no death count.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"covered that CDC report\" on /briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/: The sentence says KNT covered the CDC report when it was published, but the page is dated June 7, 2026, more than two months after the report's March 26 publication.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "waived": [],
+  "scores": [
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": []
+}

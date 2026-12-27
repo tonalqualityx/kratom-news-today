@@ -1,0 +1,2127 @@
+{
+  "framed_note": null,
+  "changed": [
+    [
+      "/",
+      "changed"
+    ],
+    [
+      "/archive/",
+      "changed"
+    ],
+    [
+      "/archive/page/10/",
+      "changed"
+    ],
+    [
+      "/archive/page/11/",
+      "changed"
+    ],
+    [
+      "/archive/page/12/",
+      "changed"
+    ],
+    [
+      "/archive/page/13/",
+      "changed"
+    ],
+    [
+      "/archive/page/14/",
+      "changed"
+    ],
+    [
+      "/archive/page/15/",
+      "changed"
+    ],
+    [
+      "/archive/page/16/",
+      "changed"
+    ],
+    [
+      "/archive/page/17/",
+      "changed"
+    ],
+    [
+      "/archive/page/18/",
+      "changed"
+    ],
+    [
+      "/archive/page/19/",
+      "changed"
+    ],
+    [
+      "/archive/page/2/",
+      "changed"
+    ],
+    [
+      "/archive/page/20/",
+      "changed"
+    ],
+    [
+      "/archive/page/21/",
+      "changed"
+    ],
+    [
+      "/archive/page/22/",
+      "changed"
+    ],
+    [
+      "/archive/page/3/",
+      "changed"
+    ],
+    [
+      "/archive/page/4/",
+      "changed"
+    ],
+    [
+      "/archive/page/5/",
+      "changed"
+    ],
+    [
+      "/archive/page/6/",
+      "changed"
+    ],
+    [
+      "/archive/page/7/",
+      "changed"
+    ],
+    [
+      "/archive/page/8/",
+      "changed"
+    ],
+    [
+      "/archive/page/9/",
+      "changed"
+    ],
+    [
+      "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "new"
+    ],
+    [
+      "/regulation/",
+      "changed"
+    ],
+    [
+      "/regulation/page/10/",
+      "changed"
+    ],
+    [
+      "/regulation/page/11/",
+      "changed"
+    ],
+    [
+      "/regulation/page/12/",
+      "changed"
+    ],
+    [
+      "/regulation/page/13/",
+      "changed"
+    ],
+    [
+      "/regulation/page/14/",
+      "changed"
+    ],
+    [
+      "/regulation/page/15/",
+      "changed"
+    ],
+    [
+      "/regulation/page/16/",
+      "changed"
+    ],
+    [
+      "/regulation/page/17/",
+      "changed"
+    ],
+    [
+      "/regulation/page/18/",
+      "changed"
+    ],
+    [
+      "/regulation/page/19/",
+      "changed"
+    ],
+    [
+      "/regulation/page/2/",
+      "changed"
+    ],
+    [
+      "/regulation/page/20/",
+      "changed"
+    ],
+    [
+      "/regulation/page/21/",
+      "changed"
+    ],
+    [
+      "/regulation/page/22/",
+      "changed"
+    ],
+    [
+      "/regulation/page/23/",
+      "changed"
+    ],
+    [
+      "/regulation/page/24/",
+      "changed"
+    ],
+    [
+      "/regulation/page/25/",
+      "changed"
+    ],
+    [
+      "/regulation/page/26/",
+      "changed"
+    ],
+    [
+      "/regulation/page/27/",
+      "changed"
+    ],
+    [
+      "/regulation/page/28/",
+      "changed"
+    ],
+    [
+      "/regulation/page/29/",
+      "changed"
+    ],
+    [
+      "/regulation/page/3/",
+      "changed"
+    ],
+    [
+      "/regulation/page/30/",
+      "changed"
+    ],
+    [
+      "/regulation/page/31/",
+      "changed"
+    ],
+    [
+      "/regulation/page/32/",
+      "changed"
+    ],
+    [
+      "/regulation/page/33/",
+      "changed"
+    ],
+    [
+      "/regulation/page/34/",
+      "changed"
+    ],
+    [
+      "/regulation/page/35/",
+      "changed"
+    ],
+    [
+      "/regulation/page/36/",
+      "changed"
+    ],
+    [
+      "/regulation/page/37/",
+      "changed"
+    ],
+    [
+      "/regulation/page/38/",
+      "changed"
+    ],
+    [
+      "/regulation/page/39/",
+      "changed"
+    ],
+    [
+      "/regulation/page/4/",
+      "changed"
+    ],
+    [
+      "/regulation/page/40/",
+      "changed"
+    ],
+    [
+      "/regulation/page/41/",
+      "changed"
+    ],
+    [
+      "/regulation/page/42/",
+      "new"
+    ],
+    [
+      "/regulation/page/5/",
+      "changed"
+    ],
+    [
+      "/regulation/page/6/",
+      "changed"
+    ],
+    [
+      "/regulation/page/7/",
+      "changed"
+    ],
+    [
+      "/regulation/page/8/",
+      "changed"
+    ],
+    [
+      "/regulation/page/9/",
+      "changed"
+    ]
+  ],
+  "full": [
+    "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+    "/regulation/page/42/",
+    "/"
+  ],
+  "added": [],
+  "problems": [],
+  "needs": [
+    {
+      "id": "title:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "title",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Cle Elum, Washington Urges Countywide Kratom Moratorium — Kratom News Today",
+      "why": null
+    },
+    {
+      "id": "title:/regulation/page/42/",
+      "need": "title",
+      "page": "/regulation/page/42/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Regulation — Kratom News Today",
+      "why": null
+    },
+    {
+      "id": "description:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "description",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "The Cle Elum, Washington, city council has urged Kittitas County health officials to impose a countywide moratorium on kratom sales and distribution, NonStop Local reported on December 24, 2026. The c",
+      "why": null
+    },
+    {
+      "id": "description:/regulation/page/42/",
+      "need": "description",
+      "page": "/regulation/page/42/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+      "why": null
+    },
+    {
+      "id": "share-text:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "share-text",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Cle Elum, Washington Urges Countywide Kratom Moratorium | The Cle Elum, Washington, city council has urged Kittitas County health officials to impose a countywide moratorium on kratom sales and distri",
+      "why": null
+    },
+    {
+      "id": "share-text:/regulation/page/42/",
+      "need": "share-text",
+      "page": "/regulation/page/42/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Regulation | Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+      "why": null
+    },
+    {
+      "id": "share-image:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "share-image",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "https://kratomnewstoday.com/assets/og-images/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local.png",
+      "why": null
+    },
+    {
+      "id": "share-image:/regulation/page/42/",
+      "need": "share-image",
+      "page": "/regulation/page/42/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "https://kratomnewstoday.com/assets/default-og.png",
+      "why": null
+    },
+    {
+      "id": "schema-type:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "schema-type",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "BreadcrumbList, CreativeWork, ImageObject, ListItem, NewsArticle, NewsMediaOrganization",
+      "why": null
+    },
+    {
+      "id": "schema-type:/regulation/page/42/",
+      "need": "schema-type",
+      "page": "/regulation/page/42/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "NewsMediaOrganization, Organization",
+      "why": null
+    },
+    {
+      "id": "sitemap:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "sitemap",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "listed",
+      "why": null
+    },
+    {
+      "id": "sitemap:/regulation/page/42/",
+      "need": "sitemap",
+      "page": "/regulation/page/42/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "listed",
+      "why": null
+    },
+    {
+      "id": "internal-link:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "internal-link",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "/, /archive/, /regulation/",
+      "why": null
+    },
+    {
+      "id": "internal-link:/regulation/page/42/",
+      "need": "internal-link",
+      "page": "/regulation/page/42/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "/regulation/page/41/",
+      "why": null
+    },
+    {
+      "id": "headings:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "headings",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Cle Elum, Washington Urges Countywide Kratom Moratorium; h2 Cle Elum's own ban; h2 Other Washington rules; h2 The federal orders",
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/42/",
+      "need": "headings",
+      "page": "/regulation/page/42/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Utah Kratom Regulation Act Takes Effect as Manufacturers Scramble to Reformulate; h3 Get the Daily Briefing",
+      "why": null
+    },
+    {
+      "id": "image-alt:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "image-alt",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "kept",
+      "before": null,
+      "after": "Kratom News Today; Herba Re-Leaf",
+      "why": "The shop ad's photo is decorative: the ad's own words and logo name it."
+    },
+    {
+      "id": "image-alt:/regulation/page/42/",
+      "need": "image-alt",
+      "page": "/regulation/page/42/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "kept",
+      "before": null,
+      "after": "Kratom News Today; Herba Re-Leaf",
+      "why": "The shop ad's photo is decorative: the ad's own words and logo name it."
+    },
+    {
+      "id": "image-size:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "image-size",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "images",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "logo.svg, lXvnFyW-71-200.webp, C7FWuc1w6J-120.webp",
+      "why": null
+    },
+    {
+      "id": "image-size:/regulation/page/42/",
+      "need": "image-size",
+      "page": "/regulation/page/42/",
+      "group": "images",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "logo.svg, lXvnFyW-71-200.webp, C7FWuc1w6J-120.webp",
+      "why": null
+    },
+    {
+      "id": "headings:/",
+      "need": "headings",
+      "page": "/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Cle Elum, Washington Urges Countywide Kratom Moratorium; h2 Recent Briefings; h3 Joplin Council Rejects Kratom Ban, Backs 21-and-Over Sales; h3 Alabama Coroner Links Three Deaths to Kratom in Lawre",
+      "why": null
+    },
+    {
+      "id": "link-names:/",
+      "need": "link-names",
+      "page": "/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/",
+      "need": "headings",
+      "page": "/archive/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Cle Elum, Washington Urges Countywide Kratom Moratorium; h3 Joplin Council Rejects Kratom Ban, Backs 21-and-Over Sales",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/",
+      "need": "link-names",
+      "page": "/archive/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/10/",
+      "need": "headings",
+      "page": "/archive/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 American Kratom Association's Mac Haddow Tells Gizmodo the Group Is 'Absolutely Supportive' of the DEA Scheduling Synthetic 7-OH Products, Calls for an Amnesty for Con",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/10/",
+      "need": "link-names",
+      "page": "/archive/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/11/",
+      "need": "headings",
+      "page": "/archive/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 New York Post Investigation Finds Tablets Containing Schedule I Compounds MGPI or MGM-15 for Sale in Eight of 52 New York City Smoke Shops Visited, Under the Kama, Opi",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/11/",
+      "need": "link-names",
+      "page": "/archive/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/12/",
+      "need": "headings",
+      "page": "/archive/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 American Medical Association Publishes an Updated Kratom Issue Brief Ahead of 2027 State Legislative Sessions, Backing Legislation 'Banning Synthesized, Purified or De",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/12/",
+      "need": "link-names",
+      "page": "/archive/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/13/",
+      "need": "headings",
+      "page": "/archive/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 American Kratom Association Schedules a 'Reporting Before the Results' Press Conference on Coverage of the Ole Miss Student Deaths as South Carolina Attorney General A",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/13/",
+      "need": "link-names",
+      "page": "/archive/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/14/",
+      "need": "headings",
+      "page": "/archive/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Nashville Medical Examiner Attributes Grammy-Nominated Producer Tay Keith's June 18 Death to 'Mitragynine, 7-Hydroxymitragynine, Mitragynine Pseudoindoxyl and Ketamine",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/14/",
+      "need": "link-names",
+      "page": "/archive/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/15/",
+      "need": "headings",
+      "page": "/archive/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Downey, California City Council Votes 4-0 to Draft an Ordinance Restricting Synthetic and High-Concentration 7-OH Kratom Products While Leaving Traditional Leaf Alone,",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/15/",
+      "need": "link-names",
+      "page": "/archive/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/16/",
+      "need": "headings",
+      "page": "/archive/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Naperville City Council Votes 8-0 to Ban Kratom Sales Starting October 1; h3 North Dakota Committee Advances Permanent Full Kratom Ban After Governor Armstrong Urges L",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/16/",
+      "need": "link-names",
+      "page": "/archive/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/17/",
+      "need": "headings",
+      "page": "/archive/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Wyoming Stores Clear Concentrated 7-OH Kratom Products Under New State Law as Federal Scheduling Remains Pending; h3 American Kratom Association Files Formal Complaint",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/17/",
+      "need": "link-names",
+      "page": "/archive/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/18/",
+      "need": "headings",
+      "page": "/archive/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Fargo Officials Report No Violations in Early Days of North Dakota Kratom Ban as Health Officials Point to Withdrawal Support and Naloxone; h3 Georgia Investigation Fi",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/18/",
+      "need": "link-names",
+      "page": "/archive/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/19/",
+      "need": "headings",
+      "page": "/archive/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Alabama Investigators Seize More Than 1,500 Kratom Products Across Eight Counties as Lawrence, Kansas Outlaws Kratom and 7-OH; h3 7-OH Retailers Discount Inventory Ahe",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/19/",
+      "need": "link-names",
+      "page": "/archive/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/2/",
+      "need": "headings",
+      "page": "/archive/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Interviewed 7-OH Consumers Favor Regulation Over Criminalization; h3 Pennsylvania Opens Survey on Kratom and 7-OH Use Through January 15",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/2/",
+      "need": "link-names",
+      "page": "/archive/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/20/",
+      "need": "headings",
+      "page": "/archive/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Georgia Kratom Study Committee Holds First Meeting as Chair Weighs Healthcare Oversight or Ban; h3 Drug Policy Group Challenges DEA 7-OH Scheduling as Law Firms Advise",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/20/",
+      "need": "link-names",
+      "page": "/archive/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/21/",
+      "need": "headings",
+      "page": "/archive/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Pennsylvania Emerges as Kratom Emergency Hotspot as Lawmakers Draft Consumer Protection Act; h3 Ohio Board of Pharmacy Proposes Schedule I Classification for Mitragyni",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/21/",
+      "need": "link-names",
+      "page": "/archive/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/22/",
+      "need": "headings",
+      "page": "/archive/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 California Kratom Sales Bill Advances With Alkaloid Caps; North Carolina Sets July 2026 Licensing Deadline; h3 Arizona Senate Passes Kratom Regulation Bill; Delaware W",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/22/",
+      "need": "link-names",
+      "page": "/archive/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/3/",
+      "need": "headings",
+      "page": "/archive/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 CHPA and CRN Say Kratom Is Not a Lawful Dietary Supplement; h3 Toxicology Editorial Warns of Synthetic, Concentrated 7-OH Products",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/3/",
+      "need": "link-names",
+      "page": "/archive/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/4/",
+      "need": "headings",
+      "page": "/archive/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Kratom Group, Idaho Senator Oppose Treasure Valley Ban Plans; h3 DEA Orders Enhanced 7-OH and MGPI Products Into Schedule I",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/4/",
+      "need": "link-names",
+      "page": "/archive/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/5/",
+      "need": "headings",
+      "page": "/archive/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 ASAM Editorial Says Kratom Surveys Miss 7-OH and Newer Products; h3 Fayette County Coroner Reports Three Mitragynine-Only Overdose Deaths",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/5/",
+      "need": "link-names",
+      "page": "/archive/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/6/",
+      "need": "headings",
+      "page": "/archive/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 New Mexico Health Study Counts 29 Kratom-Related Overdose Deaths; h3 Tennessee Bureau Says Kratom Products Are Sold Under Other Names",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/6/",
+      "need": "link-names",
+      "page": "/archive/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/7/",
+      "need": "headings",
+      "page": "/archive/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Peoria Council Defers Vote on Kratom and Hemp THC Sales Ban; h3 Philadelphia Kratom Rules Take Effect With 2% Cap on 7-OH",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/7/",
+      "need": "link-names",
+      "page": "/archive/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/8/",
+      "need": "headings",
+      "page": "/archive/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Mississippi House Drug Policy Committee Hears Calls to Ban All Kratom From Robert Strang's Mother, Oxford Police Chief Jeff McCutchen, and Narcotics Bureau Director Ph",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/8/",
+      "need": "link-names",
+      "page": "/archive/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/8/",
+      "need": "schema-facts",
+      "page": "/archive/page/8/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/9/",
+      "need": "headings",
+      "page": "/archive/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 The New York Times Reports the Trump Administration Backed Down From a Full Ban on Mitragynine Pseudoindoxyl After Kratom Industry Lobbying, Saying the Thresholds HHS ",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/9/",
+      "need": "link-names",
+      "page": "/archive/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/9/",
+      "need": "schema-facts",
+      "page": "/archive/page/9/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "form-labels:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "form-labels",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "need": "link-names",
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/",
+      "need": "headings",
+      "page": "/regulation/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Cle Elum, Washington Urges Countywide Kratom Moratorium; h3 Joplin Council Rejects Kratom Ban, Backs 21-and-Over Sales",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/",
+      "need": "link-names",
+      "page": "/regulation/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/10/",
+      "need": "headings",
+      "page": "/regulation/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 New Mexico Health Study Counts 29 Kratom-Related Overdose Deaths; h3 Tennessee Bureau Says Kratom Products Are Sold Under Other Names",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/10/",
+      "need": "link-names",
+      "page": "/regulation/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/11/",
+      "need": "headings",
+      "page": "/regulation/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 60 Minutes Reports on Kratom Deaths and Industry Lobbying; h3 Pinal County Attorney Wants 7-OH Classed as a Narcotic in Arizona",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/11/",
+      "need": "link-names",
+      "page": "/regulation/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/12/",
+      "need": "headings",
+      "page": "/regulation/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Peoria Council Defers Vote on Kratom and Hemp THC Sales Ban; h3 Philadelphia Kratom Rules Take Effect With 2% Cap on 7-OH",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/12/",
+      "need": "link-names",
+      "page": "/regulation/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/13/",
+      "need": "headings",
+      "page": "/regulation/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Merrimack Tables Synthetic Kratom Ban After AKA Lawyers Threaten Suit; h3 Baltimore Man Indicted Over Alleged Bribe to Release Kratom Shipment",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/13/",
+      "need": "link-names",
+      "page": "/regulation/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/14/",
+      "need": "headings",
+      "page": "/regulation/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Mississippi House Drug Policy Committee Hears Calls to Ban All Kratom From Robert Strang's Mother, Oxford Police Chief Jeff McCutchen, and Narcotics Bureau",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/14/",
+      "need": "link-names",
+      "page": "/regulation/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/15/",
+      "need": "headings",
+      "page": "/regulation/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Tennessee Alcoholic Beverage Commission Says a Fraudulent Email Sent to Licensees on October 31 Falsely Claimed the Agency Had 'Authorized the Retail Sale ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/15/",
+      "need": "link-names",
+      "page": "/regulation/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/15/",
+      "need": "schema-facts",
+      "page": "/regulation/page/15/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/16/",
+      "need": "headings",
+      "page": "/regulation/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 The New York Times Reports the Trump Administration Backed Down From a Full Ban on Mitragynine Pseudoindoxyl After Kratom Industry Lobbying, Saying the Thr",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/16/",
+      "need": "link-names",
+      "page": "/regulation/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/16/",
+      "need": "schema-facts",
+      "page": "/regulation/page/16/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/17/",
+      "need": "headings",
+      "page": "/regulation/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Ulster County, New York's Legislature Schedules a November 17 Public Hearing on Legislator William Murray's Proposed Local Law No. 16 of 2026, Which Would ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/17/",
+      "need": "link-names",
+      "page": "/regulation/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/18/",
+      "need": "headings",
+      "page": "/regulation/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Forensic Toxicologists at CFSRE and NMS Labs Publish a Mass Spectrometry Method for Measuring Mitragynine, 7-OH, Mitragynine Pseudoindoxyl, and MGM-15 in M",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/18/",
+      "need": "link-names",
+      "page": "/regulation/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/19/",
+      "need": "headings",
+      "page": "/regulation/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 American Kratom Association Schedules a U.S. Capitol Press Conference for October 13 and a Rayburn Congressional Briefing for October 14 on the October 9 D",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/19/",
+      "need": "link-names",
+      "page": "/regulation/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/2/",
+      "need": "headings",
+      "page": "/regulation/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Kratom Group Disputes How CDC Counts Kratom Deaths; h3 Keene, New Hampshire Bars 7-OH Sales to People Under 21",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/2/",
+      "need": "link-names",
+      "page": "/regulation/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/20/",
+      "need": "headings",
+      "page": "/regulation/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 HHS Recommends and the DEA Adopts a New Temporary Scheduling Threshold for 7-OH and Mitragynine Pseudoindoxyl of 1 Milligram per Gram, 1 Milligram per Mill",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/20/",
+      "need": "link-names",
+      "page": "/regulation/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/21/",
+      "need": "headings",
+      "page": "/regulation/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Stateline Reports That Kratom and 7-OH Laws Are Diverging Across the States, With Lawmakers in 36 States Introducing Bills in the 2025 and 2026 Sessions, 1",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/21/",
+      "need": "link-names",
+      "page": "/regulation/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/22/",
+      "need": "headings",
+      "page": "/regulation/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Mississippi Attorney General Lynn Fitch Says She Will Promote Legislation Next Session to Ban Kratom 'in All Forms,' as Lafayette County Metro Narcotics As",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/22/",
+      "need": "link-names",
+      "page": "/regulation/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/23/",
+      "need": "headings",
+      "page": "/regulation/page/23/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 New Jersey Attorney General Jennifer Davenport and the Division of Consumer Affairs Issue a Public Alert That Mitragynine Pseudoindoxyl, MGM-15, and MGM-16",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/23/",
+      "need": "link-names",
+      "page": "/regulation/page/23/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/24/",
+      "need": "headings",
+      "page": "/regulation/page/24/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Addiction Clinics Report Rising Kratom and 7-OH Withdrawal Cases, With Boulder Care Saying Kratom Users Rose From 3% to 14% of New Patients in a Year and R",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/24/",
+      "need": "link-names",
+      "page": "/regulation/page/24/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/25/",
+      "need": "headings",
+      "page": "/regulation/page/25/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Nashville Medical Examiner Attributes Grammy-Nominated Producer Tay Keith's June 18 Death to 'Mitragynine, 7-Hydroxymitragynine, Mitragynine Pseudoindoxyl ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/25/",
+      "need": "link-names",
+      "page": "/regulation/page/25/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/26/",
+      "need": "headings",
+      "page": "/regulation/page/26/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Pain News Network Reports Nearly 36,000 Comments on the HHS 7-OH Threshold Docket, With More Than 3,000 Filed During the 15-Day Extension and 'Almost All' ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/26/",
+      "need": "link-names",
+      "page": "/regulation/page/26/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/27/",
+      "need": "headings",
+      "page": "/regulation/page/27/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Downey, California City Council Votes 4-0 to Draft an Ordinance Restricting Synthetic and High-Concentration 7-OH Kratom Products While Leaving Traditional",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/27/",
+      "need": "link-names",
+      "page": "/regulation/page/27/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/28/",
+      "need": "headings",
+      "page": "/regulation/page/28/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Pennsylvania Health Department Says It Is 'Considering All Options' on Emergency 7-OH Scheduling as Lawmakers Push Regulation Bills and AKA Vows to 'Step I",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/28/",
+      "need": "link-names",
+      "page": "/regulation/page/28/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/29/",
+      "need": "headings",
+      "page": "/regulation/page/29/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 North Dakota Committee Advances Permanent Full Kratom Ban After Governor Armstrong Urges Legislature to Act; h3 Albany County Kratom Sales Ban Takes Effect",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/29/",
+      "need": "link-names",
+      "page": "/regulation/page/29/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/3/",
+      "need": "headings",
+      "page": "/regulation/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Kratom Coalition Launches Synthetic Alkaloid Enforcement Tracker; h3 Ridgefield, Washington Bans Kratom Sales, Effective January 22",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/3/",
+      "need": "link-names",
+      "page": "/regulation/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/30/",
+      "need": "headings",
+      "page": "/regulation/page/30/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Kennedy Press Event in Tampa Cut Short After Questions About Botanic Tonics Donation and Dropped Justice Department Case; h3 American Kratom Association Fi",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/30/",
+      "need": "link-names",
+      "page": "/regulation/page/30/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/31/",
+      "need": "headings",
+      "page": "/regulation/page/31/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Streator Nurses Urge City Council to Ban Kratom Sales, Citing Emergency Room Visits and 7-OH Poison Center Data; h3 Czech Nationwide Inspection Finds Viola",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/31/",
+      "need": "link-names",
+      "page": "/regulation/page/31/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/32/",
+      "need": "headings",
+      "page": "/regulation/page/32/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Oneida County Legislators Unanimously Ban Kratom Sales Countywide, Covering Natural Leaf as Well as 7-OH Products, With Fines and Confiscation; h3 Universi",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/32/",
+      "need": "link-names",
+      "page": "/regulation/page/32/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/33/",
+      "need": "headings",
+      "page": "/regulation/page/33/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 North Dakota Lawmakers Call for Kratom Regulation Over 'Flat-Out Ban' as Retailers Press the 7-OH Distinction; h3 Ohio Judge Declines to Block State Ban on",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/33/",
+      "need": "link-names",
+      "page": "/regulation/page/33/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/34/",
+      "need": "headings",
+      "page": "/regulation/page/34/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 North Dakota Epidemiology Data Ties 23 Deaths to Kratom-Related Compounds as Pharmacy Board Pursues Emergency Rules; h3 Baltimore Sues Kratom Manufacturers",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/34/",
+      "need": "link-names",
+      "page": "/regulation/page/34/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/35/",
+      "need": "headings",
+      "page": "/regulation/page/35/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Hopkinton Bans Kratom Sales as Natick Weighs Prohibition Covering Natural and Synthetic Products; h3 La Habra Weighs Ban on Kratom and Whippets, Citing Fed",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/35/",
+      "need": "link-names",
+      "page": "/regulation/page/35/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/36/",
+      "need": "headings",
+      "page": "/regulation/page/36/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Fountain Valley Votes to Restrict High-7-OH Kratom Products, Joining Orange County Trend; h3 California Says It Has Removed More Than 6,700 Kratom and 7-OH",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/36/",
+      "need": "link-names",
+      "page": "/regulation/page/36/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/37/",
+      "need": "headings",
+      "page": "/regulation/page/37/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Federal Register Publishes DEA Rule Temporarily Scheduling High-7-OH Kratom Products and Synthetic Analogs; h3 North Carolina Senate Advances Bill Banning ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/37/",
+      "need": "link-names",
+      "page": "/regulation/page/37/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/38/",
+      "need": "headings",
+      "page": "/regulation/page/38/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Florida AG Touts 7-OH Enforcement at Tampa Press Conference, Citing 587 Linked Deaths; h3 Tennessee and Kansas Kratom Bans Take Effect July 1 as Suffolk Co",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/38/",
+      "need": "link-names",
+      "page": "/regulation/page/38/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/39/",
+      "need": "headings",
+      "page": "/regulation/page/39/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 American Medical Association Adopts Policy Targeting Synthetic 7-OH Kratom Products; h3 New York Legislature Unanimously Passes Synthetic Kratom Ban, Sendi",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/39/",
+      "need": "link-names",
+      "page": "/regulation/page/39/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/4/",
+      "need": "headings",
+      "page": "/regulation/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Pennsylvania Warns of Mislabeled Kratom Products; h3 Senate Judiciary Holds First Kratom Hearing as Parents Urge a Ban",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/4/",
+      "need": "link-names",
+      "page": "/regulation/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/40/",
+      "need": "headings",
+      "page": "/regulation/page/40/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 FDA Recommends Scheduling 7-Hydroxymitragynine, Distinguishing Concentrated Products From Kratom Leaf; h3 AKA Urges Attorneys General to Enforce Against 7-",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/40/",
+      "need": "link-names",
+      "page": "/regulation/page/40/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/41/",
+      "need": "headings",
+      "page": "/regulation/page/41/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Bipartisan Senate Letter Urges FDA to Schedule All Kratom, Not Just 7-OH; h3 Philadelphia Council Clashes with Kratom Advocates over Smoke-Shop Bills",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/41/",
+      "need": "link-names",
+      "page": "/regulation/page/41/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "form-labels:/regulation/page/42/",
+      "need": "form-labels",
+      "page": "/regulation/page/42/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/42/",
+      "need": "link-names",
+      "page": "/regulation/page/42/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/5/",
+      "need": "headings",
+      "page": "/regulation/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Everett, Washington Weighs Ban on Kratom Sales and Advertising; h3 Lawyers Say Low-7-OH Kratom Products Can Still Fall Under Schedule I",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/5/",
+      "need": "link-names",
+      "page": "/regulation/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/6/",
+      "need": "headings",
+      "page": "/regulation/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Camdenton, Missouri Bans Kratom Sales; h3 Manchester, New Hampshire Bans Synthetic Kratom From January 6",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/6/",
+      "need": "link-names",
+      "page": "/regulation/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/7/",
+      "need": "headings",
+      "page": "/regulation/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Maine Medical Groups Plan 2027 Bill to Ban Synthetic Kratom Sales; h3 Sequim, Washington Advances Ban on Kratom Sales and Advertising",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/7/",
+      "need": "link-names",
+      "page": "/regulation/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/8/",
+      "need": "headings",
+      "page": "/regulation/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 DEA 7-OH Scheduling Order Still Unissued; DOJ Cites HHS Talks; h3 Fayette County Coroner Reports Three Mitragynine-Only Overdose Deaths",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/8/",
+      "need": "link-names",
+      "page": "/regulation/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/9/",
+      "need": "headings",
+      "page": "/regulation/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Chubbuck, Idaho City Council Votes to Prohibit Kratom Sales; h3 Grassley Meets Mothers Who Attribute Children's Deaths to Kratom",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/9/",
+      "need": "link-names",
+      "page": "/regulation/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    }
+  ],
+  "existing": [
+    {
+      "page": "/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "waived": [],
+  "scores": [
+    {
+      "page": "/briefings/cle-elum-washington-city-council-urges-kittitas-county-moratorium-kratom-sales-distribution-nonstop-local/",
+      "before": null,
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/regulation/page/42/",
+      "before": null,
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": []
+}

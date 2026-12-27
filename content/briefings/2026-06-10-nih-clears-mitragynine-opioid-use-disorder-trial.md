@@ -2,7 +2,6 @@
 title: "NIH to Test Mitragynine as Experimental Opioid Use Disorder Treatment in First Human Trial"
 slug: "nih-clears-mitragynine-opioid-use-disorder-trial"
 date: 2026-06-10
-date_modified: 2026-12-27
 generated_at: "2026-06-10T12:07:44Z"
 type: briefing
 summary: "The National Institutes of Health announced that its Investigational New Drug application for purified mitragynine, kratom's primary alkaloid, took effect with the FDA on June 1, clearing the way for a Phase 1 clinical trial testing the compound as an experimental treatment for opioid use disorder. NIH and University of Florida researchers will run the randomized, placebo-controlled study in 32 healthy volunteers with a recent history of opioid use. The trial marks the first human study of purified mitragynine and arrives as the FDA simultaneously pushes to schedule concentrated 7-OH products."
@@ -78,7 +77,7 @@ UF's College of Pharmacy hosted the Fifth Scientific Kratom Symposium in Orlando
 
 ## A Study That Cuts Against the Regulatory Current
 
-The trial clearance lands in a regulatory environment that has been moving in the opposite direction. The FDA [recommended in July 2025 that the DEA schedule concentrated 7-OH products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers), issued warning letters to seven companies, and has long maintained that kratom is not lawfully marketed as a drug, dietary supplement, or food additive. A bipartisan group of senators has [urged the FDA to pursue scheduling for the whole kratom leaf][senators-push-full-kratom-scheduling-states-crack-down], and a [CDC analysis published in late May][cdc-kratom-poison-center-calls-surge] reported that kratom-related poison center calls rose approximately 1,200 percent from 2015 to 2025.
+The trial clearance lands in a regulatory environment that has been moving in the opposite direction. The FDA [recommended earlier this month that the DEA schedule concentrated 7-OH products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers), issued warning letters to seven companies, and has long maintained that kratom is not lawfully marketed as a drug, dietary supplement, or food additive. A bipartisan group of senators has [urged the FDA to pursue scheduling for the whole kratom leaf][senators-push-full-kratom-scheduling-states-crack-down], and a [CDC analysis published in late May][cdc-kratom-poison-center-calls-surge] reported that kratom-related poison center calls rose approximately 1,200 percent from 2015 to 2025.
 
 The American Kratom Association cast the trial as a counterweight to that pressure. The AKA's Mac Haddow told Pain News Network that the decision "sends exactly the opposite message" from prior federal opposition to kratom, framing the trial as recognition that the plant's primary alkaloid merits clinical study.
 
@@ -87,5 +86,3 @@ The distinction at the center of the federal posture remains the one regulators 
 ## What Comes Next
 
 Phase 1 results will determine whether mitragynine advances to larger efficacy trials, a process that typically spans years. The trial does not change kratom's regulatory status: the FDA's position that kratom is not lawfully marketed as a drug, dietary supplement, or food additive remains in force while the study proceeds.
-
-{% update "December 27, 2026" %}An earlier version of this briefing said the FDA made its 7-OH scheduling recommendation in June 2026. The FDA announced it on July 29, 2025. The text and source date are corrected.{% endupdate %}

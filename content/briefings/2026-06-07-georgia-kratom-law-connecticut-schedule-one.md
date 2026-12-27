@@ -1,5 +1,5 @@
 ---
-title: "Georgia's 2024 Law Limits Kratom to 21 and Up; Connecticut Stores Pull Products"
+title: "Georgia's 2024 Law Set Kratom Age at 21; Connecticut Bans It"
 slug: "georgia-kratom-law-connecticut-schedule-one"
 date: 2026-06-07
 date_modified: 2026-12-27
@@ -61,7 +61,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-{% update "December 27, 2026" %}An earlier version of this briefing reported Georgia's HB 181 as newly signed, with a July 1, 2026 effective date. The law was signed May 2, 2024 and took effect January 1, 2025. The earlier version also gave June dates for the Connecticut report, which was published March 11, 2026, and for Kansas's 7-OH law, which the governor announced she had signed on April 10, 2026. The headline, text and source dates are corrected.{% endupdate %}
+{% update "December 27, 2026" %}An earlier version of this briefing reported Georgia's HB 181 as newly signed, with a July 1, 2026 effective date. The law was signed May 2, 2024 and took effect January 1, 2025. The earlier version also gave June dates for the Connecticut report, which was published March 11, 2026, and for Kansas's 7-OH law, which the governor announced she had signed on April 10, 2026. A Senate vote count that was not from the Georgia bill is removed. The headline, text and source dates are corrected.{% endupdate %}
 
 Georgia restricts kratom sales to adults 21 and older under HB 181, a law signed in May 2024 that also added 7-hydroxymitragynine (7-OH) to the state's kratom definition. It has been in effect since January 1, 2025. In Connecticut, retailers began removing kratom products from shelves in March after the state classified kratom as a Schedule I controlled substance.
 

@@ -2,6 +2,7 @@
 title: "Wallingford, Connecticut Police Arrest Two PuffCity Smoke Shop Employees After a Gummy Sold as Cannabis Allegedly Contained 7-OH and 7-OH Pseudoindoxyl, Schedule I Under State Law; Raid Seized Products and About $14,000"
 slug: "wallingford-connecticut-puffcity-raid-two-arrested-7oh-gummy-sold-as-cannabis"
 date: "2026-09-17"
+date_modified: 2026-12-27
 generated_at: "2026-09-17T12:23:26Z"
 type: "briefing"
 summary: "Wallingford police arrested two employees of PuffCity Smoke Shop on charges of illegal possession of a controlled substance and possession with intent to sell after raiding the shop last Friday, the Hartford Courant reported on September 16, 2026. The investigation began in July when a customer suffered what police called a severe adverse reaction to a product bought at the shop and believed to be a cannabis gummy; investigators said it contained 7-hydroxymitragynine (7-OH) and 7-hydroxymitragynine pseudoindoxyl, compounds that are Schedule I under Connecticut law and distinct from the trace 7-OH in natural kratom leaf. Police said the raid turned up additional prohibited products and about $14,000 in cash."
@@ -53,8 +54,10 @@ The Courant characterized 7-OH by citing Drugs.com, which the paper said describ
 
 ## Where Connecticut's law stands
 
-Connecticut added kratom and 7-OH to its controlled-substance schedule earlier this year, and [retailers began pulling products from shelves in June][georgia-kratom-law-connecticut-schedule-one], as KNT reported at the time.
+Connecticut added kratom and 7-OH to its controlled-substance schedule earlier this year, and [retailers began pulling products from shelves in March][georgia-kratom-law-connecticut-schedule-one].
 
 The compound the Courant identifies as 7-hydroxymitragynine pseudoindoxyl is described in the report only by that name. The Drug Enforcement Administration's August order [placed a compound it calls mitragynine pseudoindoxyl in federal Schedule I][dea-finalizes-schedule-one-three-synthetic-kratom-compounds], along with MGM-15 and MGM-16; the Courant's report does not address the federal order or say whether the substance found in Wallingford falls under it. 7-OH itself remains unscheduled at the federal level while a separate threshold proposal is pending.
 
 Elsewhere today, KNT reports on [Castle Rock, Colorado's vote to outlaw retail kratom sales][castle-rock-colorado-council-votes-6-1-outlaw-retail-kratom-sales-possession-legal], on [Knox County, Tennessee's 2026 kratom-involved death count][knox-county-tennessee-18-kratom-involved-deaths-2026-five-sole-cause-synthetics-treatment-surge], and on [an insurer's suit to avoid defending 7-OH maker Hydroxie][kinsale-insurance-sues-hydroxie-no-duty-to-defend-mills-wrongful-death-kratom-exclusion].
+
+{% update "December 27, 2026" %}An earlier version of this briefing said Connecticut retailers began pulling kratom products in June. The Lakeville Journal reported it on March 11, 2026.{% endupdate %}

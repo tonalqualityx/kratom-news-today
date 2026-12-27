@@ -44,8 +44,8 @@ layout: base.njk
     {
       "@type": "CreativeWork",
       "name": {{ source.title | json | safe }},
-      "url": {{ source.url | json | safe }},
-      "publisher": {{ source.publisher | json | safe }}{% if source.published %},
+      {% if source.url %}"url": {{ source.url | json | safe }},
+      {% endif %}      "publisher": {{ source.publisher | json | safe }}{% if source.published %},
       "datePublished": {{ source.published | json | safe }}{% endif %}
     }{% if not loop.last %},{% endif %}
     {% endfor %}

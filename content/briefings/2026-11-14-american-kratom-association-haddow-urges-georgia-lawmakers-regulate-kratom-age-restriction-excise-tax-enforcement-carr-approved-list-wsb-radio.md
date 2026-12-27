@@ -25,7 +25,7 @@ sources:
     published: "2026-11-12"
     excerpt: "WSB Radio reported that the American Kratom Association is urging Georgia lawmakers to regulate kratom products rather than make them all illegal, and that spokesperson Mac Haddow said kratom products should be subject to an excise tax in addition to sales taxes."
   - title: "Federal Government Clarifies the Line Between Botanical Kratom and Synthetics: Former Congressman and the American Kratom Association to Explain What the New Federal Policy Means for Georgians"
-    url: "https://lifestyle.middletownlifemagazine.com/story/824965/federal-government-clarifies-the-line-between-botanical-kratom-and-synthetics-former-congressman-and-the-american-kratom-association-to-explain-what-the-new-federal-policy-means-for-georgians/"
+    url: "https://fortune.com/press-releases/american-kratom-association-federal-policy-georgia-press-conference-2026-11-10/"
     publisher: "American Kratom Association (via EZ Newswire)"
     published: "2026-11-10"
     excerpt: "The American Kratom Association stated that former U.S. Congressman Jack Kingston and the association would hold a press conference at the Hyatt Regency Atlanta on Thursday, November 12, and that the association opposes blanket bans and supports age restrictions, accurate labeling, contaminant testing, and enforcement against synthetic and adulterated products."
@@ -44,7 +44,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-The American Kratom Association (AKA) is urging Georgia lawmakers to regulate kratom products instead of making them all illegal, [WSB Radio reported](https://www.wsbradio.com/news/local/georgia-lawmakers-encouraged-make-changes-kratom-regulations/X77QRT3OZRARHJHDLEWOBPYCEA/) on November 12, 2026. AKA spokesperson Mac Haddow told the station that concentrated and synthetic products marketed as pure kratom are harming people and that the natural kratom plant is not the cause. That is the AKA's position: the association supports enforcement against concentrated and synthetic 7-hydroxymitragynine (7-OH) products, which it describes as distinct from natural kratom leaf, and opposes a ban that would also cover leaf, according to a [November 10, 2026 AKA press release](https://lifestyle.middletownlifemagazine.com/story/824965/federal-government-clarifies-the-line-between-botanical-kratom-and-synthetics-former-congressman-and-the-american-kratom-association-to-explain-what-the-new-federal-policy-means-for-georgians/).
+The American Kratom Association (AKA) is urging Georgia lawmakers to regulate kratom products instead of making them all illegal, [WSB Radio reported](https://www.wsbradio.com/news/local/georgia-lawmakers-encouraged-make-changes-kratom-regulations/X77QRT3OZRARHJHDLEWOBPYCEA/) on November 12, 2026. AKA spokesperson Mac Haddow told the station that concentrated and synthetic products marketed as pure kratom are harming people and that the natural kratom plant is not the cause. That is the AKA's position: the association supports enforcement against concentrated and synthetic 7-hydroxymitragynine (7-OH) products, which it describes as distinct from natural kratom leaf, and opposes a ban that would also cover leaf, according to a [November 10, 2026 AKA press release](https://fortune.com/press-releases/american-kratom-association-federal-policy-georgia-press-conference-2026-11-10/).
 
 ## What the AKA asked for
 

@@ -43,7 +43,7 @@ sources:
     published: "2026-08-25"
     excerpt: "The Justice Department said the DEA's temporary scheduling of three 7-OH-related compounds was directed at manufactured and concentrated opioid products rather than traditional botanical kratom."
   - title: "American Kratom Association Applauds DEA and Department of Justice for Protecting Consumers Through Targeted Scheduling of 7-OH and Mitragynine Pseudoindoxyl"
-    url: "https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl"
+    url: "https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/"
     publisher: "American Kratom Association"
     published: "2026-10-09"
     excerpt: "The American Kratom Association stated that it applauds the DEA and the Justice Department for the targeted scheduling of 7-OH and mitragynine pseudoindoxyl."
@@ -96,4 +96,4 @@ The release does not say when the petitions were filed, under which regulation t
 
 KNT [reported on November 17, 2026][grassley-seven-republican-senators-letter-dea-fda-explain-reconsider-7oh-mgpi-threshold-collins-scott-crapo-cassidy-moran-capito-risch], citing a release from Sen. Chuck Grassley's office, that eight Republican senators asked the DEA and the Food and Drug Administration to explain and reconsider the thresholds, which the senators called "inappropriately high and unsound." KNT also [reported on November 22, 2026][grassley-meets-mothers-strang-rustici-eppard-end-kratom-addiction-francis-call-ban-all-kratom-senate-judiciary-release-november-18] that Grassley met with parents who support tighter federal restrictions on kratom.
 
-The American Kratom Association (AKA) [stated on October 9, 2026](https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and MGPI. The AKA's position on the 7-HOPE Alliance petitions is not stated in the release.
+The American Kratom Association (AKA) [stated on October 9, 2026](https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and MGPI. The AKA's position on the 7-HOPE Alliance petitions is not stated in the release.

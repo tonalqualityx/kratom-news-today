@@ -44,8 +44,8 @@ sources:
     published: "2026-08-13"
     excerpt: "Deerfield enacted a ban on all kratom products as the Department of Public Health issued an emergency order classifying all forms of kratom as Schedule I under Massachusetts law for up to a year. The House Ways and Means Committee is reviewing a bill targeting synthetic kratom and products with 7-OH above 2 percent of total alkaloids."
   - title: "Shatterproof Applauds Massachusetts Effort to Restrict Dangerous Kratom Products and Protect Public Health"
-    url: "https://www.morningstar.com/news/pr-newswire/20260813ny26299/shatterproof-applauds-massachusetts-effort-to-restrict-dangerous-kratom-products-and-protect-public-health"
-    publisher: "PR Newswire"
+    url: "https://shatterproof.org/press/shatterproof-applauds-massachusetts-effort-restrict-dangerous-kratom-products-and-protect"
+    publisher: "Shatterproof"
     published: "2026-08-13"
     excerpt: "Shatterproof said it supports Massachusetts' action to protect consumers, especially young people, from potentially dangerous kratom products, framing the action as addressing widespread availability of concentrated and synthetic products sold with limited oversight and no age restrictions."
 related_briefings:
@@ -83,6 +83,6 @@ The town of Deerfield enacted its own ban on all kratom products, the Greenfield
 
 ## Reaction and what comes next
 
-Shatterproof, the national addiction-focused nonprofit, said it supports the Massachusetts action to protect consumers, especially young people, and framed the order as a response to the widespread availability of concentrated and synthetic products sold with limited oversight and no age restrictions, according to the organization's [statement distributed by PR Newswire](https://www.morningstar.com/news/pr-newswire/20260813ny26299/shatterproof-applauds-massachusetts-effort-to-restrict-dangerous-kratom-products-and-protect-public-health).
+Shatterproof, the national addiction-focused nonprofit, said it supports the Massachusetts action to protect consumers, especially young people, and framed the order as a response to the widespread availability of concentrated and synthetic products sold with limited oversight and no age restrictions, according to the organization's [statement distributed by PR Newswire](https://shatterproof.org/press/shatterproof-applauds-massachusetts-effort-restrict-dangerous-kratom-products-and-protect).
 
 For operators, the immediate stakes are inventory and shelf space. The order is described as intended to remove kratom products from store shelves statewide, per WWLP, and the enforcement authority it hands to local boards of health means retailers face oversight from the officials closest to them once the 14-day notice period runs. If the order takes effect on that schedule, the restriction would reach every kratom product sold in Massachusetts by late August, while the legislature considers whether the durable rule should target all kratom or only the synthetic and high-7-OH products at the center of the federal action.

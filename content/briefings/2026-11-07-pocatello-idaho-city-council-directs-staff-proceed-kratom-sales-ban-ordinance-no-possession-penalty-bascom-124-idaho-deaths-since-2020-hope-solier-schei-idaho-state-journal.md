@@ -38,7 +38,7 @@ sources:
     published: "2026-10-14"
     excerpt: "The notice of intent states the DEA's intention to temporarily place 7-hydroxymitragynine and mitragynine pseudoindoxyl above a specified threshold in Schedule I."
   - title: "American Kratom Association Applauds DEA and Department of Justice for Protecting Consumers Through Targeted Scheduling of 7-OH and Mitragynine Pseudoindoxyl"
-    url: "https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl"
+    url: "https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/"
     publisher: "American Kratom Association"
     published: "2026-10-09"
     excerpt: "The association said it applauded the DEA and the Justice Department for what it called targeted scheduling of 7-OH and mitragynine pseudoindoxyl."

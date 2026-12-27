@@ -15,7 +15,7 @@ entities:
   - "Commonwealth of Massachusetts"
 sources:
   - title: "Board of Health passes regulations prohibiting sale of kratom, synthetic THC"
-    url: "https://hopkintonindependent.com/board-of-health-passes-regulations-prohibiting-sale-of-kratom-synthetic-thc/"
+    url: "https://hopkintonindependent.com/board-of-health-passes-regulations-banning-sale-of-kratom-synthetic-thc-products/"
     publisher: "Hopkinton Independent"
     published: "2026-07"
     excerpt: "The Hopkinton Board of Health voted unanimously to prohibit the sale of kratom and synthetic THC products, citing FDA warnings that extracted forms of kratom can cause liver toxicity, seizures, and substance use disorder."
@@ -37,7 +37,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-Two more Massachusetts towns are moving against kratom sales. The Hopkinton Board of Health voted unanimously to prohibit the sale of kratom and synthetic THC products, [according to the Hopkinton Independent](https://hopkintonindependent.com/board-of-health-passes-regulations-prohibiting-sale-of-kratom-synthetic-thc/). In Natick, the Board of Health is considering a prohibition on both natural and synthetic kratom, with draft regulations already written and a public hearing scheduled for September 14, [the Natick Report reported](https://www.natickreport.com/2026/07/natick-board-of-health-considering-prohibition-of-natural-and-synthetic-kratom/). The Natick draft singles out high-concentration 7-hydroxymitragynine (7-OH) products, which contain the alkaloid at levels far above the trace amounts that occur naturally in kratom leaf, while also covering unaltered plant material.
+Two more Massachusetts towns are moving against kratom sales. The Hopkinton Board of Health voted unanimously to prohibit the sale of kratom and synthetic THC products, [according to the Hopkinton Independent](https://hopkintonindependent.com/board-of-health-passes-regulations-banning-sale-of-kratom-synthetic-thc-products/). In Natick, the Board of Health is considering a prohibition on both natural and synthetic kratom, with draft regulations already written and a public hearing scheduled for September 14, [the Natick Report reported](https://www.natickreport.com/2026/07/natick-board-of-health-considering-prohibition-of-natural-and-synthetic-kratom/). The Natick draft singles out high-concentration 7-hydroxymitragynine (7-OH) products, which contain the alkaloid at levels far above the trace amounts that occur naturally in kratom leaf, while also covering unaltered plant material.
 
 ## Hopkinton's vote
 

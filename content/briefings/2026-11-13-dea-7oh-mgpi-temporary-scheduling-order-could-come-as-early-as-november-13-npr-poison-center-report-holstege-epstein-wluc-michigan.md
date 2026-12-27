@@ -45,7 +45,7 @@ sources:
     published: "2026-10-14"
     excerpt: "The DEA notice states that while the new threshold recommended by HHS would permit certain products to remain in the marketplace without being subject to schedule I controls, neither HHS nor DEA has made a finding that these substances are safe to use at below-threshold levels."
   - title: "American Kratom Association Applauds DEA and Department of Justice for Protecting Consumers Through Targeted Scheduling of 7-OH and Mitragynine Pseudoindoxyl"
-    url: "https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl"
+    url: "https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/"
     publisher: "American Kratom Association"
     published: "2026-10-09"
     excerpt: "The American Kratom Association stated that it welcomes the resolution of its litigation challenging the potential unintended consequences of the federal scheduling action involving mitragynine pseudoindoxyl."
@@ -70,7 +70,7 @@ NPR reported that the DEA in August 2026 restricted the making and sale of three
 
 HHS issued a new recommendation on 7-OH and MGPI on October 9, 2026, and the DEA now plans to restrict a narrower range of products, NPR reported. According to the [Justice Department's October 9, 2026 announcement](https://www.justice.gov/opa/pr/department-justice-announces-updates-emergency-scheduling-actions-7-oh-and-related-opioid), HHS recommended Schedule I control when 7-OH or MGPI exceeds 1 milligram per gram in solid products or 1 milligram per milliliter in liquids, or when the ratio of mitragynine to those compounds is less than 100 to 1. KNT reported the details of that recommendation and the DEA's notice of intent [on October 10, 2026][hhs-dea-new-7oh-mgpi-threshold-1-mg-per-gram-100-to-1-mitragynine-ratio-withdraw-july-notice-kennedy-christine-blanche-aka-litigation-resolved-federal-register-october-14].
 
-The AKA, a kratom trade and advocacy group, said in an [October 9, 2026 statement](https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl) that it applauded the targeted scheduling of 7-OH and MGPI and welcomed the resolution of its litigation, according to its release. NPR did not name an organization opposing the restriction. The opposition NPR described came from individual users of kratom and 7-OH products.
+The AKA, a kratom trade and advocacy group, said in an [October 9, 2026 statement](https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/) that it applauded the targeted scheduling of 7-OH and MGPI and welcomed the resolution of its litigation, according to its release. NPR did not name an organization opposing the restriction. The opposition NPR described came from individual users of kratom and 7-OH products.
 
 ## Poison center data cited by NPR
 

@@ -4,8 +4,9 @@
   <ul class="sources-list">
     {% for source in sources %}
     <li class="source-item">
-      <a href="{{ source.url }}" target="_blank" rel="noopener" class="source-title">{{ source.title }}</a>
-      <span class="source-publisher">{{ source.publisher }}</span>
+      {% if source.url %}<a href="{{ source.url }}" target="_blank" rel="noopener" class="source-title">{{ source.title }}</a>
+      {% else %}<span class="source-title">{{ source.title }} (page no longer online)</span>
+      {% endif %}      <span class="source-publisher">{{ source.publisher }}</span>
       {% if source.published %}
       <time class="source-date">{{ source.published }}</time>
       {% endif %}

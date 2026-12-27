@@ -24,7 +24,7 @@ sources:
     published: "2026-10-11"
     excerpt: "City Manager Yates McLaughlin: 'The ordinance primarily will prohibit the sale and distribution of synthetic kratom products and other synthetic alternative drugs, establish concentration limits for mitragynine and 7-hydroxymitragynine, which is what you see with kratom, and total kratom alkaloids.' The council is scheduled to vote October 21."
   - title: "Patch AM: How a proposed kratom ban could change Merrimack store shelves"
-    url: "https://patch.com/new-hampshire/merrimack/patch-am-how-proposed-kratom-ban-could-change-merrimack-store-nodx-20261012"
+    url: "https://web.archive.org/web/20261012070040/https://patch.com/new-hampshire/merrimack/patch-am-how-proposed-kratom-ban-could-change-merrimack-store-nodx-20261012"
     publisher: "Patch"
     published: "2026-10-12"
     excerpt: "Merrimack's Town Council is weighing an ordinance that would ban most kratom products locally while allowing only natural leaf forms for adults 21 and older, citing addiction and public health concerns, after a similar statewide bill recently failed."
@@ -64,4 +64,4 @@ Shaw Local did not report comment from Streator retailers or from kratom advocac
 
 ## Merrimack, New Hampshire weighs a similar split
 
-The Merrimack, New Hampshire Town Council is considering an ordinance that would ban most kratom products locally while allowing natural leaf forms for adults 21 and older, [Patch reported](https://patch.com/new-hampshire/merrimack/patch-am-how-proposed-kratom-ban-could-change-merrimack-store-nodx-20261012) on October 12, summarizing a Union Leader article. According to Patch, a councilor who also serves as a state representative and a Merrimack police officer outlined addiction and public health concerns, and the proposal follows the failure of a statewide kratom bill in the Legislature this year. Patch's summary did not include meeting dates, penalties, or the ordinance's definition of the products it would ban, and the Union Leader article was not accessible to KNT.
+The Merrimack, New Hampshire Town Council is considering an ordinance that would ban most kratom products locally while allowing natural leaf forms for adults 21 and older, [Patch reported](https://web.archive.org/web/20261012070040/https://patch.com/new-hampshire/merrimack/patch-am-how-proposed-kratom-ban-could-change-merrimack-store-nodx-20261012) on October 12, summarizing a Union Leader article. According to Patch, a councilor who also serves as a state representative and a Merrimack police officer outlined addiction and public health concerns, and the proposal follows the failure of a statewide kratom bill in the Legislature this year. Patch's summary did not include meeting dates, penalties, or the ordinance's definition of the products it would ban, and the Union Leader article was not accessible to KNT.

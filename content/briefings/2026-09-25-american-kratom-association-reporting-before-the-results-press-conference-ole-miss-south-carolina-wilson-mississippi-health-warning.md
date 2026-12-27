@@ -43,7 +43,7 @@ sources:
     published: "2026-09-25"
     excerpt: "Wilson said kratom is regulated in South Carolina but that unregulated supplies can be contaminated or laced with lethal substances like fentanyl, and urged the public to avoid all unknown substances; officials have not confirmed the cause of death or whether the two cases are connected."
   - title: "Beware of Counterfeit and Unregulated Drugs"
-    url: "https://msdh.ms.gov/page/23,31118,341.html"
+    url_removed: "2026-12-27"
     publisher: "Mississippi State Department of Health"
     published: "2026-09-23"
     excerpt: "The department relayed FDA warnings about concentrated 7-hydroxymitragynine (7-OH) products sold as tablets, gummies, drink mixes, and shots through gas stations, smoke shops, and corner stores, and noted the Department of Justice's emergency scheduling of mitragynine pseudoindoxyl, MGM-15, and MGM-16."
@@ -90,7 +90,7 @@ The advisory said kratom is widely legal, is available in convenience stores in 
 
 ## Mississippi's health department warns about concentrated 7-OH
 
-The Mississippi State Department of Health posted [a notice titled "Beware of Counterfeit and Unregulated Drugs"](https://msdh.ms.gov/page/23,31118,341.html) on September 23. The notice relays Food and Drug Administration warnings about concentrated 7-OH products sold as tablets, gummies, drink mixes, and shots through gas stations, smoke shops, and corner stores, and states that 7-OH is not approved for medical use and cannot lawfully be marketed as a dietary supplement or added to conventional foods, according to the department. The AKA's September 23 release described the DEA's temporary scheduling action as targeting concentrated and synthetic 7-OH products while excluding botanical kratom with naturally occurring 7-OH below specified thresholds, and the department's warning is directed at that concentrated category rather than at leaf products.
+The Mississippi State Department of Health posted a notice titled "Beware of Counterfeit and Unregulated Drugs" on September 23. The notice relays Food and Drug Administration warnings about concentrated 7-OH products sold as tablets, gummies, drink mixes, and shots through gas stations, smoke shops, and corner stores, and states that 7-OH is not approved for medical use and cannot lawfully be marketed as a dietary supplement or added to conventional foods, according to the department. The AKA's September 23 release described the DEA's temporary scheduling action as targeting concentrated and synthetic 7-OH products while excluding botanical kratom with naturally occurring 7-OH below specified thresholds, and the department's warning is directed at that concentrated category rather than at leaf products.
 
 The department also noted the Department of Justice's emergency scheduling of three manufactured compounds, mitragynine pseudoindoxyl, MGM-15, and MGM-16, which it said the department described as a response to a rapidly developing market for manufactured opioid compounds. [Tennessee's Bureau of Investigation warned last week that MGM-15 had turned up in tablets sold as cat's claw][tennessee-tbi-warns-cats-claw-tablets-contain-mgm-15-kratom-18-lab-submissions]. The Mississippi notice pairs the kratom-related warnings with a Centers for Disease Control and Prevention caution about counterfeit prescription pills that may contain fentanyl.
 

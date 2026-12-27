@@ -52,7 +52,7 @@ sources:
     published: "2026-09-28"
     excerpt: "Court records show investigators discovered a product called Smax Pseudo DHM in the bedrooms of both deceased students. The medical examiner has not yet determined the cause of death for either student."
   - title: "American Kratom Association Calls for Public Safety Clarity Following Reports That Products in Ole Miss Student Death Investigation Contained Synthetic Opioids"
-    url: "https://www.reflector.com/news/national/american-kratom-association-calls-for-public-safety-clarity-following-reports-that-products-in-ole-miss/article_069de09a-041b-594c-9a77-5185d833f146.html"
+    url: "https://fortune.com/press-releases/aka-calls-for-public-safety-clarity-ole-miss-investigation-2026-09-29/"
     publisher: "American Kratom Association (EZ Newswire)"
     published: "2026-09-29"
     excerpt: "'If law enforcement knew the specific product involved, Ole Miss students should have been warned what product they needed to be concerned about,' said Mac Haddow. 'Identification of these products is enormously important, but toxicology still has to determine causation.'"
@@ -106,7 +106,7 @@ None of the reports describe what "Pseudo-DHM" refers to, list the full ingredie
 
 ## The AKA: 'the product was not kratom at all'
 
-The American Kratom Association [said on September 29](https://www.reflector.com/news/national/american-kratom-association-calls-for-public-safety-clarity-following-reports-that-products-in-ole-miss/article_069de09a-041b-594c-9a77-5185d833f146.html) that law-enforcement records reported by WMC and WSMV identify the products purchased by both students as "Smax" Pseudo-DHM tablets, and that publicly available marketing for the product describes it as a high-potency MGM-15 product. The release, distributed through EZ Newswire, said the DEA has placed MGM-15 and MGM-16 in Schedule I and that the Department of Justice describes them as highly potent opioid compounds presenting an imminent hazard to public safety.
+The American Kratom Association [said on September 29](https://fortune.com/press-releases/aka-calls-for-public-safety-clarity-ole-miss-investigation-2026-09-29/) that law-enforcement records reported by WMC and WSMV identify the products purchased by both students as "Smax" Pseudo-DHM tablets, and that publicly available marketing for the product describes it as a high-potency MGM-15 product. The release, distributed through EZ Newswire, said the DEA has placed MGM-15 and MGM-16 in Schedule I and that the Department of Justice describes them as highly potent opioid compounds presenting an imminent hazard to public safety.
 
 "If law enforcement knew the specific product involved, Ole Miss students should have been warned what product they needed to be concerned about," said Mac Haddow, the association's senior fellow on public policy. "Instead, the public was broadly warned about 'kratom' when the product was not kratom at all." Haddow called the delay "a public-safety problem" and said a student with a package of the tablets at home would not necessarily have understood that a warning about "kratom" was directed at that product.
 

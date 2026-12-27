@@ -2,6 +2,7 @@
 title: "Lawyers Say Low-7-OH Kratom Products Can Still Fall Under Schedule I"
 slug: "lawyers-say-low-7oh-kratom-products-can-fall-under-dea-schedule-i-order-ratio-test-aka-lawsuit-georgia-case-dismissed-lab-testing"
 date: "2026-12-11"
+date_modified: "2026-12-27"
 generated_at: "2026-12-11T13:05:33Z"
 type: "briefing"
 summary: "Attorneys reading the Drug Enforcement Administration's temporary Schedule I order on 7-hydroxymitragynine (7-OH) and mitragynine pseudoindoxyl (MGPI) say its ratio test can cover a product with relatively low 7-OH when there is too little mitragynine beside it, a Fox Rothschild post reported, and that sellers may need more than one calculation to know whether inventory is covered. The same post reported that the DEA asked the parties in the American Kratom Association's federal lawsuit to discuss voluntary dismissal. In Georgia, Capitol Beat reported that a case over a product labeled above the state 7-OH limit was dismissed because laboratory testing did not confirm the violation."
@@ -34,10 +35,10 @@ sources:
     published: "2026-12-10"
     excerpt: "Schedule I status makes retail sales to the general public unlawful and imposes DEA registration and handling obligations on covered businesses."
   - title: "BBHW Welcomes Final DEA Scheduling of 7-OH, Urges States to Follow Federal Lead in Protecting Access to Natural Botanical Kratom"
-    url: "https://lasvegassun.com/news/2026/dec/09/bbhw-welcomes-final-dea-scheduling-of-7-oh-urges-s/"
-    publisher: "Las Vegas Sun"
+    url: "https://finance.yahoo.com/healthcare/articles/bbhw-welcomes-final-dea-scheduling-154900966.html"
+    publisher: "Botanicals for Better Health and Wellness (via Business Wire)"
     published: "2026-12-09"
-    excerpt: "Fox Rothschild attorney Akshay Krishnamani said the order may reach products containing compounds found naturally in the kratom plant, depending on concentration."
+    excerpt: "BBHW called on state and local policymakers to follow the federal approach, prohibiting dangerous synthetic substances while preserving access to compliant natural botanical kratom products."
   - title: "Is Kratom Legal? The December 9, 2026 Federal Threshold for Concentrated 7-OH, State Bans and Custody Cases"
     url: "https://kohenavocats.com/en/is-kratom-legal-federal-7-oh-threshold-state-bans-custody-cases/"
     publisher: "Kohen Avocats"
@@ -86,7 +87,7 @@ According to a [Fox Rothschild post](https://cannabislaw.foxrothschild.com/2026/
 
 ## Naturally occurring compounds
 
-The order applies to covered material whether the compounds are naturally occurring, concentrated, or synthetically produced, according to the Fox Rothschild post. The post said that does not necessarily reach plain leaf products below the thresholds. Fox Rothschild attorney Akshay Krishnamani said the order may reach products containing the same compounds found naturally in the plant, depending on concentration, according to a [Botanicals for Better Health and Wellness (BBHW) release](https://lasvegassun.com/news/2026/dec/09/bbhw-welcomes-final-dea-scheduling-of-7-oh-urges-s/) carried by the Las Vegas Sun.
+The order applies to covered material whether the compounds are naturally occurring, concentrated, or synthetically produced, according to the Fox Rothschild post. The post said that does not necessarily reach plain leaf products below the thresholds. Akshay Krishnamani, the attorney who wrote [the post](https://cannabislaw.foxrothschild.com/2026/12/temporary-dea-scheduling-order-bans-products-containing-kratom-amounts-exceeding-a-specific-threshold/), said the order may reach products containing the same compounds found naturally in the plant, depending on concentration.
 
 Attorney Hassan Kohen of [Kohen Avocats](https://kohenavocats.com/en/is-kratom-legal-federal-7-oh-threshold-state-bans-custody-cases/) described the order as a threshold-based restriction that can affect products marketed as kratom even when they contain substantial mitragynine. His analysis also pointed to possible consequences in possession, custody, and criminal cases involving concentrated products.
 
@@ -96,7 +97,7 @@ Schedule I status makes retail sales to the public unlawful and brings DEA regis
 
 ## The AKA lawsuit
 
-The American Kratom Association (AKA) sued the DEA in federal court in Washington, D.C., seeking clarity about the order's application to natural-plant products, according to the BBHW release. KNT [reported the filing in August][aka-federal-lawsuit-dea-emergency-scheduling-order], when it concerned the agency's earlier MGPI order, and the case was [under a stay in November][dea-7oh-mgpi-temporary-scheduling-order-not-issued-november-25-doj-joint-status-report-hhs-consultations-stay-december-14-aka-haddow-pain-news-network] while the Justice Department cited consultations with HHS. The Fox Rothschild post reported that the DEA has since notified the court and asked the parties to discuss whether the case should be voluntarily dismissed. KNT has not seen a court ruling on that request.
+The American Kratom Association (AKA) sued the DEA in federal court in Washington, D.C., seeking clarity about the order's application to natural-plant products, according to the Fox Rothschild post. KNT [reported the filing in August][aka-federal-lawsuit-dea-emergency-scheduling-order], when it concerned the agency's earlier MGPI order, and the case was [under a stay in November][dea-7oh-mgpi-temporary-scheduling-order-not-issued-november-25-doj-joint-status-report-hhs-consultations-stay-december-14-aka-haddow-pain-news-network] while the Justice Department cited consultations with HHS. The Fox Rothschild post reported that the DEA has since notified the court and asked the parties to discuss whether the case should be voluntarily dismissed. KNT has not seen a court ruling on that request.
 
 ## Georgia's own limits
 
@@ -106,4 +107,6 @@ The same report described a Georgia case in which a police department found a pr
 
 ## Where the groups stand
 
-Groups that back the federal orders disagree about what should come next. Sheldon Bradshaw, an attorney for BBHW, called the DEA action a precedent for targeting the substances of most concern while keeping natural botanical kratom available, the Libation Law Blog reported, and BBHW urged states to follow the federal approach instead of banning all kratom. The AKA, the Global Kratom Coalition, and the Kratom Consumer Advisory Council [urged states to align with the federal thresholds][american-kratom-association-global-kratom-coalition-kcac-back-dea-7oh-mgpi-schedule-i-orders-urge-states-align-haddow-meridian-protest] on December 7, KNT reported. [Shatterproof](https://www.shatterproof.org/press/shatterproof-statement-deas-temporary-scheduling-7-oh-and-related-substances) also welcomed the scheduling but urged lawmakers to hold manufacturers and retailers accountable through broader regulation of the whole kratom product market. [Inside Health Policy](https://insidehealthpolicy.com/daily-news/kratom-advocates-divided-dea-scheduling-orders) described kratom advocates as divided over the orders. Local governments are still writing their own rules; Everett, Washington is [weighing a ban][everett-washington-weighs-kratom-sales-distribution-advertising-ban-gross-misdemeanor-250-1000-fines-heraldnet] on all kratom products, FOX 13 Seattle reported.
+Groups that back the federal orders disagree about what should come next. Sheldon Bradshaw, an attorney for Botanicals for Better Health and Wellness (BBHW), called the DEA action a precedent for targeting the substances of most concern while keeping natural botanical kratom available, the Libation Law Blog reported, and BBHW [urged states](https://finance.yahoo.com/healthcare/articles/bbhw-welcomes-final-dea-scheduling-154900966.html) to follow the federal approach instead of banning all kratom. The AKA, the Global Kratom Coalition, and the Kratom Consumer Advisory Council [urged states to align with the federal thresholds][american-kratom-association-global-kratom-coalition-kcac-back-dea-7oh-mgpi-schedule-i-orders-urge-states-align-haddow-meridian-protest] on December 7, KNT reported. [Shatterproof](https://www.shatterproof.org/press/shatterproof-statement-deas-temporary-scheduling-7-oh-and-related-substances) also welcomed the scheduling but urged lawmakers to hold manufacturers and retailers accountable through broader regulation of the whole kratom product market. [Inside Health Policy](https://insidehealthpolicy.com/daily-news/kratom-advocates-divided-dea-scheduling-orders) described kratom advocates as divided over the orders. Local governments are still writing their own rules; Everett, Washington is [weighing a ban][everett-washington-weighs-kratom-sales-distribution-advertising-ban-gross-misdemeanor-250-1000-fines-heraldnet] on all kratom products, FOX 13 Seattle reported.
+
+{% update date="December 27, 2026" %}An earlier version of this briefing credited two statements to a Botanicals for Better Health and Wellness release: attorney Akshay Krishnamani's reading of the order, and the description of the AKA lawsuit. Both come from the Fox Rothschild post. The credits and links are corrected.{% endupdate %}

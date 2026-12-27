@@ -18,7 +18,7 @@ entities:
   - "Mid-Hudson News"
 sources:
   - title: "Fulton County backs kratom ban affecting Sandy Springs"
-    url: "https://sandyspringsrecord.com/articles/fulton-county-backs-kratom-ban-affecting-sandy-springs-mu77qgme"
+    url_removed: "2026-12-27"
     publisher: "Sandy Springs Record"
     published: "2026-09-18"
     excerpt: "Fulton County commissioners backed a resolution Thursday, Sept. 17, to ban synthetic kratom in Georgia. District 2 Commissioner Bob Ellis, who represents Sandy Springs, sponsored the measure. The resolution also calls for natural kratom products to be kept behind pharmacy counters, Ellis said in a post on X."
@@ -43,7 +43,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-Fulton County commissioners backed a resolution on Thursday, September 17, 2026, to ban synthetic kratom in Georgia, the [Sandy Springs Record reported](https://sandyspringsrecord.com/articles/fulton-county-backs-kratom-ban-affecting-sandy-springs-mu77qgme) the following day. District 2 Commissioner Bob Ellis, who represents Sandy Springs, sponsored the measure. The resolution is aimed at synthetic kratom-derived products, a category separate from natural leaf kratom, and it also calls for natural kratom products to be kept behind pharmacy counters, Ellis said in a post on X on September 18, according to the paper.
+Fulton County commissioners backed a resolution on Thursday, September 17, 2026, to ban synthetic kratom in Georgia, the Sandy Springs Record reported the following day. District 2 Commissioner Bob Ellis, who represents Sandy Springs, sponsored the measure. The resolution is aimed at synthetic kratom-derived products, a category separate from natural leaf kratom, and it also calls for natural kratom products to be kept behind pharmacy counters, Ellis said in a post on X on September 18, according to the paper.
 
 "When altered, this widely available herb can pose serious addiction risks for our youth," Ellis wrote, per the Record. "It's easy to find at gas stations, convenience stores & online." His district covers Sandy Springs, Milton, Mountain Park, and parts of Alpharetta and Roswell.
 

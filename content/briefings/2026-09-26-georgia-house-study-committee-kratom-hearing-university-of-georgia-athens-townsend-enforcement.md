@@ -38,7 +38,7 @@ sources:
     published: "2026-08-21"
     excerpt: "The American Kratom Association filed a formal complaint with House Speaker Jon Burns alleging bias in Chairman Rick Townsend's administration of the study committee."
   - title: "Fulton County backs kratom ban affecting Sandy Springs"
-    url: "https://sandyspringsrecord.com/articles/fulton-county-backs-kratom-ban-affecting-sandy-springs-mu77qgme"
+    url_removed: "2026-12-27"
     publisher: "Sandy Springs Record"
     published: "2026-09-18"
     excerpt: "Fulton County commissioners backed a resolution on September 17, 2026 calling for a state ban on synthetic kratom and for natural kratom products to be kept behind pharmacy counters."

@@ -47,7 +47,7 @@ sources:
     published: "2026-05-28"
     excerpt: "Idaho SB 1418 would create a Kratom Consumer Protection and Safety Act, prohibit adulterated products, set a 21-and-older age limit, and allow random inspections."
   - title: "AKA Response to FDA 7-OH Scheduling Recommendation"
-    url: "https://www.americankratom.org/news/aka-response-to-fda"
+    url: "https://web.archive.org/web/20260808004042/https://www.americankratom.org/news/aka-response-to-fda"
     publisher: "American Kratom Association"
     published: "2026-06-01"
     excerpt: "AKA applauded Secretary Kennedy and Commissioner Makary for recommending Schedule I classification of 7-OH, calling the move science-driven."
@@ -87,7 +87,7 @@ Commissioner Makary said the agency is pursuing a "concentration threshold" appr
 
 The scheduling recommendation now goes to the DEA, which holds final scheduling authority through its own rulemaking and public comment process. The DEA has not announced any new kratom-specific action. Its most recent publicly stated position is a fact sheet describing kratom's alkaloids and their effects, last updated after the agency's 2016 scheduling attempt was [withdrawn following public backlash](https://www.federalregister.gov/documents/2016/10/13/2016-24659/withdrawal-of-notice-of-intent-to-temporarily-place-mitragynine-and-7-hydroxymitragynine-into).
 
-The American Kratom Association (AKA) [applauded](https://www.americankratom.org/news/aka-response-to-fda) the recommendation, calling it a "science-driven" move. The AKA specifically praised HHS Secretary Robert F. Kennedy Jr. and Commissioner Makary for targeting concentrated 7-OH while preserving access to natural kratom leaf products. The position aligns with the AKA's recent [policy advisory to state attorneys general][aka-urges-ag-enforcement-7oh-florida-ban-expiry] urging enforcement against 7-OH products sold as kratom.
+The American Kratom Association (AKA) [applauded](https://web.archive.org/web/20260808004042/https://www.americankratom.org/news/aka-response-to-fda) the recommendation, calling it a "science-driven" move. The AKA specifically praised HHS Secretary Robert F. Kennedy Jr. and Commissioner Makary for targeting concentrated 7-OH while preserving access to natural kratom leaf products. The position aligns with the AKA's recent [policy advisory to state attorneys general][aka-urges-ag-enforcement-7oh-florida-ban-expiry] urging enforcement against 7-OH products sold as kratom.
 
 The Global Kratom Coalition (GKC) has separately endorsed a federal bill introduced by Rep. Gus Bilirakis that would classify synthetic 7-OH as a Schedule I substance. GKC has argued that synthetically derived 7-hydroxymitragynine should not be treated as a leaf kratom product.
 

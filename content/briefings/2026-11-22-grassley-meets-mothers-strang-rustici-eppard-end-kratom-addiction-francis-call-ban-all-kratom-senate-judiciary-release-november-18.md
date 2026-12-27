@@ -47,12 +47,12 @@ sources:
     published: "2026-10-09"
     excerpt: "HHS stated that it developed a recommended threshold for temporary scheduling that targets concentrated 7-OH and MGPI without sweeping natural botanical kratom into Schedule I."
   - title: "Senator Grassley Should Produce the Forensic Evidence"
-    url: "https://www.americankratom.org/news/senator-grassley-should-produce-the-forensic-evidence"
+    url: "https://fortune.com/press-releases/american-kratom-association-sen-grassley-forensic-evidence-kratom-deaths-2026-11-18/"
     publisher: "American Kratom Association"
     published: "2026-11-19"
     excerpt: "The American Kratom Association stated that it is asking Sen. Chuck Grassley to answer four questions about the forensic testing behind each death the senator has attributed to kratom."
   - title: "American Kratom Association Applauds DEA and Department of Justice for Protecting Consumers Through Targeted Scheduling of 7-OH and Mitragynine Pseudoindoxyl"
-    url: "https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl"
+    url: "https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/"
     publisher: "American Kratom Association"
     published: "2026-10-09"
     excerpt: "The American Kratom Association stated that it applauds the DEA and the Justice Department for the targeted scheduling of 7-OH and mitragynine pseudoindoxyl."
@@ -97,6 +97,6 @@ According to the Justice Department's [October 9, 2026 announcement](https://www
 
 ## Industry response
 
-The committee release does not include a response from the DEA, the FDA, or a kratom trade or advocacy organization. KNT [reported on November 19, 2026][american-kratom-association-asks-grassley-forensic-evidence-kratom-deaths-four-questions-7oh-mgpi-mgm-15-testing] that the American Kratom Association (AKA) asked Grassley to release the forensic records behind deaths the senator has attributed to kratom, citing a release from the association. The AKA [stated on October 9, 2026](https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and MGPI. The AKA's response to the November 18, 2026 meeting is not stated in the committee release.
+The committee release does not include a response from the DEA, the FDA, or a kratom trade or advocacy organization. KNT [reported on November 19, 2026][american-kratom-association-asks-grassley-forensic-evidence-kratom-deaths-four-questions-7oh-mgpi-mgm-15-testing] that the American Kratom Association (AKA) asked Grassley to release the forensic records behind deaths the senator has attributed to kratom, citing a release from the association. The AKA [stated on October 9, 2026](https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and MGPI. The AKA's response to the November 18, 2026 meeting is not stated in the committee release.
 
 Gray DC reported that bills addressing the sale of kratom are pending in Pennsylvania, Michigan, Delaware, and Rhode Island. The outlet did not identify the bills.

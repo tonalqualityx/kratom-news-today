@@ -22,7 +22,7 @@ entities:
   - "Centers for Disease Control and Prevention"
 sources:
   - title: "AKA Demands CBS 60 Minutes Correct Major Errors"
-    url: "https://www.americankratom.org/news/aka-demands-cbs-60-minutes-correct-major-errors"
+    url: "https://fortune.com/press-releases/american-kratom-association-demands-cbs-60-minutes-corrections-2026-11-17/"
     publisher: "American Kratom Association"
     published: "2026-11-17"
     excerpt: "The American Kratom Association stated that the original DEA threshold was 0.5 milligrams per gram and the revised threshold is 1 milligram per gram, which the group called a twofold increase."
@@ -52,7 +52,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-The American Kratom Association (AKA) asked CBS on November 17, 2026 to correct what the group called major errors in the 60 Minutes report on kratom that aired on November 15, 2026, according to an [AKA release](https://www.americankratom.org/news/aka-demands-cbs-60-minutes-correct-major-errors). The Global Kratom Coalition (GKC) published [its own response](https://finance.yahoo.com/healthcare/articles/global-kratom-coalition-reacts-60-231500218.html) the same day, as did [Botanic Tonics](https://www.reuters.com/press-releases/botanic-tonics-responds-60-minutes-kratom-7-oh-2026-11-17/), a company that sells a kava and kratom tonic. All three releases argue that the broadcast did not separate natural kratom leaf, which contains 7-hydroxymitragynine (7-OH) in trace amounts, from concentrated and synthetic 7-OH products. Kratom News Today (KNT) [covered the broadcast][60-minutes-kratom-report-deaths-industry-lobbying-haddow-brower-botanic-tonics-donations-makary-means-resignations-cbs] on November 16, 2026.
+The American Kratom Association (AKA) asked CBS on November 17, 2026 to correct what the group called major errors in the 60 Minutes report on kratom that aired on November 15, 2026, according to an [AKA release](https://fortune.com/press-releases/american-kratom-association-demands-cbs-60-minutes-corrections-2026-11-17/). The Global Kratom Coalition (GKC) published [its own response](https://finance.yahoo.com/healthcare/articles/global-kratom-coalition-reacts-60-231500218.html) the same day, as did [Botanic Tonics](https://www.reuters.com/press-releases/botanic-tonics-responds-60-minutes-kratom-7-oh-2026-11-17/), a company that sells a kava and kratom tonic. All three releases argue that the broadcast did not separate natural kratom leaf, which contains 7-hydroxymitragynine (7-OH) in trace amounts, from concentrated and synthetic 7-OH products. Kratom News Today (KNT) [covered the broadcast][60-minutes-kratom-report-deaths-industry-lobbying-haddow-brower-botanic-tonics-donations-makary-means-resignations-cbs] on November 16, 2026.
 
 The statements are the organizations' own characterizations of the broadcast. The AKA and GKC releases do not report a response from CBS. The [CBS transcript](https://www.cbsnews.com/news/kratom-60-minutes-transcript/) of the segment is public.
 

@@ -16,7 +16,7 @@ entities:
   - "U.S. Department of Health and Human Services"
 sources:
   - title: "Senator Grassley Should Produce the Forensic Evidence"
-    url: "https://www.americankratom.org/news/senator-grassley-should-produce-the-forensic-evidence"
+    url: "https://fortune.com/press-releases/american-kratom-association-sen-grassley-forensic-evidence-kratom-deaths-2026-11-18/"
     publisher: "American Kratom Association"
     published: "2026-11-19"
     excerpt: "The American Kratom Association stated that it is asking Sen. Chuck Grassley to answer four questions about the forensic testing behind each death the senator has attributed to kratom."
@@ -45,7 +45,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-The American Kratom Association (AKA) is asking Senate Judiciary Committee Chairman Chuck Grassley to release the forensic records behind deaths the senator has attributed to kratom, according to a [release](https://www.americankratom.org/news/senator-grassley-should-produce-the-forensic-evidence) the association datelined November 18, 2026. The association argues in the release that a toxicology finding of mitragynine alone does not show whether a death involved natural leaf kratom, a concentrated 7-hydroxymitragynine (7-OH) product, or a synthetic compound sold under the kratom name. The release states that Grassley held an event with families who lost relatives. It does not quote the senator's remarks, and no response from Grassley's office appears in it. The release does not establish which product type was involved in each death, and Kratom News Today (KNT) has not reviewed the underlying records.
+The American Kratom Association (AKA) is asking Senate Judiciary Committee Chairman Chuck Grassley to release the forensic records behind deaths the senator has attributed to kratom, according to a [release](https://fortune.com/press-releases/american-kratom-association-sen-grassley-forensic-evidence-kratom-deaths-2026-11-18/) the association datelined November 18, 2026. The association argues in the release that a toxicology finding of mitragynine alone does not show whether a death involved natural leaf kratom, a concentrated 7-hydroxymitragynine (7-OH) product, or a synthetic compound sold under the kratom name. The release states that Grassley held an event with families who lost relatives. It does not quote the senator's remarks, and no response from Grassley's office appears in it. The release does not establish which product type was involved in each death, and Kratom News Today (KNT) has not reviewed the underlying records.
 
 ## The four questions
 

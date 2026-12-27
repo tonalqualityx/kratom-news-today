@@ -44,7 +44,7 @@ sources:
     published: "2026-10-14"
     excerpt: "The DEA notice states that neither HHS nor DEA has made a finding that these substances are safe to use at below-threshold levels."
   - title: "American Kratom Association Applauds DEA and Department of Justice for Protecting Consumers Through Targeted Scheduling of 7-OH and Mitragynine Pseudoindoxyl"
-    url: "https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl"
+    url: "https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/"
     publisher: "American Kratom Association"
     published: "2026-10-09"
     excerpt: "The American Kratom Association stated that it applauds the DEA and the Justice Department for the targeted scheduling of 7-OH and mitragynine pseudoindoxyl."
@@ -82,6 +82,6 @@ The new letter follows an earlier one. KNT [reported on October 8, 2026][senator
 
 ## Industry response
 
-The release from Grassley's office does not include a response from the DEA, the FDA, or a kratom trade or advocacy organization. The American Kratom Association (AKA) [stated on October 9, 2026](https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and MGPI. The AKA's position on the senators' November letter is not stated in the release.
+The release from Grassley's office does not include a response from the DEA, the FDA, or a kratom trade or advocacy organization. The American Kratom Association (AKA) [stated on October 9, 2026](https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and MGPI. The AKA's position on the senators' November letter is not stated in the release.
 
 Separately on November 17, 2026, the Reason Foundation published a policy paper on state kratom regulation, [which KNT covered the same day][reason-foundation-policy-paper-kratom-alkaloids-review-recommends-states-regulate-age-limits-gmp-testing-labeling-model-bill].

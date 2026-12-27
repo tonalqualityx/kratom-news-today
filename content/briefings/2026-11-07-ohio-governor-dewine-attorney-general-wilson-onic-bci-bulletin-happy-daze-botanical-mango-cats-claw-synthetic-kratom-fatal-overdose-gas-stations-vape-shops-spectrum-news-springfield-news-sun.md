@@ -32,7 +32,7 @@ sources:
     published: "2026-08-25"
     excerpt: "The Justice Department said the DEA's temporary scheduling of three 7-OH-related compounds was directed at manufactured and concentrated opioid products rather than traditional botanical kratom."
   - title: "American Kratom Association Applauds DEA and Department of Justice for Protecting Consumers Through Targeted Scheduling of 7-OH and Mitragynine Pseudoindoxyl"
-    url: "https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl"
+    url: "https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/"
     publisher: "American Kratom Association"
     published: "2026-10-09"
     excerpt: "The association said it applauded the DEA and the Justice Department for what it called targeted scheduling of 7-OH and mitragynine pseudoindoxyl."

@@ -21,7 +21,7 @@ sources:
     published: "2026-06-05"
     excerpt: "U.S. poison centers received 3,434 kratom-related exposure reports in 2025, a roughly 1,200 percent increase from 2015, with worse outcomes tied to multi-substance use."
   - title: "Kratom Calls Skyrocket to Nation's Poison Centers"
-    url: "https://news.med.virginia.edu/research/kratom-calls-skyrocket-to-nations-poison-centers/"
+    url: "https://www.eurekalert.org/news-releases/1121423"
     publisher: "UVA Health"
     published: "2026-06-05"
     excerpt: "UVA Health summarized the CDC MMWR findings, noting the sharp increase in kratom-related poison center reports and the role of multi-substance exposures in worsened outcomes."
@@ -59,7 +59,7 @@ The CDC's Morbidity and Mortality Weekly Report (MMWR) [published data on June 5
 
 The MMWR found that exposures involving kratom combined with other substances produced more severe outcomes than kratom-alone exposures. The report did not break down the data by product type, meaning the figures include both natural kratom leaf products and concentrated preparations containing 7-OH, the kratom-derived alkaloid now under [federal scheduling review][fda-recommends-scheduling-7oh-kansas-signs-ban].
 
-[UVA Health summarized the findings](https://news.med.virginia.edu/research/kratom-calls-skyrocket-to-nations-poison-centers/) on the same day, noting the sharp rise and the multi-substance finding. The [Medical College of Wisconsin](https://www.mcw.edu/newsroom/news-articles/kratom-use-is-surging-in-the-us-with-life-changing-consequences) published a separate summary describing rising kratom exposure data and severe outcomes in poison center reporting.
+[UVA Health summarized the findings](https://www.eurekalert.org/news-releases/1121423) on the same day, noting the sharp rise and the multi-substance finding. The [Medical College of Wisconsin](https://www.mcw.edu/newsroom/news-articles/kratom-use-is-surging-in-the-us-with-life-changing-consequences) published a separate summary describing rising kratom exposure data and severe outcomes in poison center reporting.
 
 ## Context: Product Distinctions in the Data
 
@@ -74,7 +74,7 @@ The MMWR publication lands amid active state-level legislative debates over krat
 ## Sources
 
 - [Kratom-Related Exposures Reported to U.S. Poison Centers, 2015-2025](https://www.cdc.gov/mmwr/volumes/75/wr/mm7511a1.htm), CDC MMWR, June 5, 2026
-- [Kratom Calls Skyrocket to Nation's Poison Centers](https://news.med.virginia.edu/research/kratom-calls-skyrocket-to-nations-poison-centers/), UVA Health, June 5, 2026
+- [Kratom Calls Skyrocket to Nation's Poison Centers](https://www.eurekalert.org/news-releases/1121423), UVA Health, June 5, 2026
 - [Kratom Use Is Surging in the U.S. with Life-Changing Consequences](https://www.mcw.edu/newsroom/news-articles/kratom-use-is-surging-in-the-us-with-life-changing-consequences), Medical College of Wisconsin, June 4, 2026
 - [Emerging Use of Kratom in US: Experts Propose Decision-Making Algorithm](https://www.hopkinsmedicine.org/news/articles/2025/02/emerging-use-of-kratom-in-us-kratom-use-disorder-experts-propose-decision-making-algorithm-for-clinicians), Johns Hopkins Medicine, February 28, 2025
 - [FDA Takes Steps to Restrict 7-OH Opioid Products](https://www.fda.gov/news-events/press-announcements/fda-takes-steps-restrict-7-oh-opioid-products-threatening-american-consumers), FDA, June 1, 2026

@@ -42,7 +42,7 @@ sources:
     published: "2026-11-16"
     excerpt: "Sen. Grassley's office stated that Grassley and seven Republican colleagues are urging the DEA and the FDA to explain and reconsider changes to the emergency scheduling order for kratom-derived substances."
   - title: "American Kratom Association Applauds DEA and Department of Justice for Protecting Consumers Through Targeted Scheduling of 7-OH and Mitragynine Pseudoindoxyl"
-    url: "https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl"
+    url: "https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/"
     publisher: "American Kratom Association"
     published: "2026-10-09"
     excerpt: "The American Kratom Association stated that it applauds the DEA and the Justice Department for the targeted scheduling of 7-OH and mitragynine pseudoindoxyl."
@@ -84,4 +84,4 @@ The paper's conclusions on risk are the authors' reading of the literature. The 
 
 The paper arrived one day after eight Republican senators asked the DEA to reconsider that proposal, according to a [release from Sen. Chuck Grassley's office](https://www.grassley.senate.gov/news/news-releases/grassley-leads-colleagues-in-seeking-explanation-urging-reconsideration-of-changes-to-kratom-derived-scheduling) that Kratom News Today (KNT) [covered on November 17, 2026][grassley-seven-republican-senators-letter-dea-fda-explain-reconsider-7oh-mgpi-threshold-collins-scott-crapo-cassidy-moran-capito-risch]. KNT [reported on October 10, 2026][hhs-dea-new-7oh-mgpi-threshold-1-mg-per-gram-100-to-1-mitragynine-ratio-withdraw-july-notice-kennedy-christine-blanche-aka-litigation-resolved-federal-register-october-14] on the thresholds in the federal proposal.
 
-The American Kratom Association (AKA) [stated on October 9, 2026](https://www.americankratom.org/news/dea-and-department-of-justice-scheduling-of-7-oh-and-mitragynine-pseudoindoxyl) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and mitragynine pseudoindoxyl. None of the sources cited here reports the AKA's position on the Reason Foundation paper.
+The American Kratom Association (AKA) [stated on October 9, 2026](https://fortune.com/press-releases/aka-applauds-dea-doj-scheduling-7-oh-mitragynine-pseudoindoxyl-2026-10-09/) that it applauded the DEA and the Justice Department for the targeted scheduling of 7-OH and mitragynine pseudoindoxyl. None of the sources cited here reports the AKA's position on the Reason Foundation paper.

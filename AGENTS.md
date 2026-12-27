@@ -55,6 +55,7 @@ The push runs `.github/workflows/deploy.yml`: validate, `npm run build`, `script
 - A briefing edit that changes the story gets an update note: `{% update date="..." %}text{% endupdate %}`, plus `date_modified` in the frontmatter.
 - `src/assets/styles.css` and the files in `src/assets/js/` are bundled and hashed by `.eleventy.js` (`ASSET_ENTRIES`). A new top-level CSS or JS file must be added there or it is not emitted under a hashed name.
 - The browser tab title is the story title plus the site name, 80 characters at most (`lib/page-title.js`). A story dated 2026-12-27 or later leaves the site name off when both do not fit.
+- A source page that is gone, with no moved page, reprint or archive copy to link to: in `sources`, replace `url` with `url_removed: "<date>"` (the page then shows the title as plain text) and take the link off the words in the body.
 - `lib/pdf-links.js` makes every link to a PDF open in a new tab and say so. Do not add that by hand.
 - Values in search data go through the `json` filter (`{{ title | json | safe }}`), never inside typed quotes, or quotes and apostrophes reach search engines as HTML codes.
 - The shop ad's photo has an empty description on purpose (`_includes/components/ad-header.njk` and the other `ad-` files): the ad's words and logo say it. Words added to an ad change the text of every page, and the update check then re-reads every link on the site.

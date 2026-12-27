@@ -92,7 +92,8 @@ fileDataMap.forEach((data, file) => {
   if (data.sources && Array.isArray(data.sources)) {
     data.sources.forEach((source, i) => {
       if (!source.title) errors.push(`${file}: Source ${i + 1} missing "title"`);
-      if (!source.url) errors.push(`${file}: Source ${i + 1} missing "url"`);
+      // url_removed: the date a source's page was found gone with no copy to link to
+      if (!source.url && !source.url_removed) errors.push(`${file}: Source ${i + 1} missing "url"`);
       if (!source.publisher) errors.push(`${file}: Source ${i + 1} missing "publisher"`);
     });
   }

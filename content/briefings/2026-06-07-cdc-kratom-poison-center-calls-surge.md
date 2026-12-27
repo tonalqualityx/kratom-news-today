@@ -72,7 +72,7 @@ The CDC data does not reflect that distinction. Poison center reporting captures
 
 The MMWR publication lands amid active state-level legislative debates over kratom. Georgia restricts kratom sales to adults 21 and older under [a 2024 law](/reports/state-of-kratom-regulation-2026-year-end/), and multiple states face July 1 deadlines for kratom laws taking effect.
 
-{% update date="December 27, 2026" %}An earlier version of this briefing gave the wrong dates for several sources. The CDC report and the UVA Health release are dated March 26, 2026, not June 5. The Medical College of Wisconsin summary is dated April 29, 2026, and the FDA announcement is dated July 29, 2025. It also said Georgia signed its kratom restrictions the week of publication; that law was signed in May 2024. The dates in the text and the source list are corrected.{% endupdate %}
+{% update "December 27, 2026" %}An earlier version of this briefing gave the wrong dates for several sources. The CDC report and the UVA Health release are dated March 26, 2026, not June 5. The Medical College of Wisconsin summary is dated April 29, 2026, and the FDA announcement is dated July 29, 2025. It also said Georgia signed its kratom restrictions the week of publication; that law was signed in May 2024. The dates in the text and the source list are corrected.{% endupdate %}
 
 ## Sources
 

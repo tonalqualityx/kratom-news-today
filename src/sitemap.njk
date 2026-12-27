@@ -69,6 +69,17 @@ eleventyExcludeFromCollections: true
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
+{#- The numbered listing pages. The page sizes are the ones in each list's own template. #}
+{%- for list in [["regulation", "regulation", 10], ["business", "business", 10], ["science", "science", 10], ["archive", "briefings", 20]] %}
+{%- set last = (collections[list[1]].length / list[2]) | round(0, "ceil") %}
+{%- for n in range(2, last + 1) %}
+  <url>
+    <loc>{{ site.url }}/{{ list[0] }}/page/{{ n }}/</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.3</priority>
+  </url>
+{%- endfor %}
+{%- endfor %}
 {%- for post in collections.reports %}
   <url>
     <loc>{{ site.url }}{{ post.url }}</loc>

@@ -618,9 +618,20 @@ briefing_file() {   # the file name a story takes in content/briefings/
   echo "$d-$1.md"
 }
 
+# The numbered listing pages today's stories add (a story that takes a list past its last page makes a new one).
+new_listing_pages() {
+  local s drafts=() before after
+  for s in "${GOOD[@]}"; do drafts+=("$TROUBADOR_POSTS/$s/content.md"); done
+  before=$(node "$SITE_DIR/scripts/listing-pages.js" "$SITE_DIR") &&
+    after=$(node "$SITE_DIR/scripts/listing-pages.js" "$SITE_DIR" "${drafts[@]}") || return 1
+  grep -vxF -f <(echo "$before") <<< "$after" | grep . || true
+}
+
 plan_stories() {   # the plan comes before the stories are in the site; --late when main holds something not live yet
-  local s pages=()
+  local s pages=() listings
   for s in "${GOOD[@]}"; do pages+=(--new-page "/briefings/$s/"); done
+  listings=$(new_listing_pages) || return 1
+  for s in $listings; do pages+=(--new-page "$s"); done
   care care plan --root "$SITE_DIR" --job "$CARE_JOB" --kind article --kind photo "${pages[@]}" "$@" \
     --ask "Daily briefings: $(echo "${GOOD[*]}" | cut -c1-280)" || return 1
   # The shop ad's photo has an empty description on purpose: the words and the logo in the same link name it. The check
@@ -628,6 +639,10 @@ plan_stories() {   # the plan comes before the stories are in the site; --late w
   for s in "${GOOD[@]}"; do
     grep -qE '!\[\]|<img' "$TROUBADOR_POSTS/$s/content.md" && continue
     care care keep --root "$SITE_DIR" --job "$CARE_JOB" --need "image-alt:/briefings/$s/" \
+      --why "The shop ad's photo is decorative: the ad's own words and logo name it." || return 1
+  done
+  for s in $listings; do   # a listing page's only pictures are the site's own: the ads
+    care care keep --root "$SITE_DIR" --job "$CARE_JOB" --need "image-alt:$s" \
       --why "The shop ad's photo is decorative: the ad's own words and logo name it." || return 1
   done
 }
@@ -638,8 +653,8 @@ prepare_site() {
   git -C "$SITE_DIR" fetch -q origin main >> "$LOG_FILE" 2>&1 && git -C "$SITE_DIR" reset -q --hard origin/main || {
     log "ERROR: could not bring the site copy up to date."; return 1; }
   rm -f "$SITE_DIR/.wright/care/plan-$CARE_JOB.json"
-  plan_stories || plan_stories --late || { log "ERROR: the update check could not plan these stories."; return 1; }
   [ -d "$SITE_DIR/node_modules" ] || npm --prefix "$SITE_DIR" ci >> "$LOG_FILE" 2>&1 || { log "ERROR: npm ci failed."; return 1; }
+  plan_stories || plan_stories --late || { log "ERROR: the update check could not plan these stories."; return 1; }
   while :; do
     [ "${#GOOD[@]}" -gt 0 ] || return 2
     git -C "$SITE_DIR" clean -fdq content/briefings

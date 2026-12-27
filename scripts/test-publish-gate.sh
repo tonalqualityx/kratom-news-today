@@ -26,7 +26,9 @@ fresh_repo() {
   rm -rf "$T/origin.git" "$T/repo" "$T/state"
   git init -q -b main "$T/repo"
   mkdir -p "$T/repo/content/briefings" "$T/repo/scripts"
-  cp "$HERE/scripts/validate.js" "$HERE/scripts/settle-links.py" "$T/repo/scripts/"
+  cp "$HERE/scripts/validate.js" "$HERE/scripts/settle-links.py" "$HERE/scripts/listing-pages.js" "$T/repo/scripts/"
+  [ -n "${LIST_SIZE:-}" ] && mkdir -p "$T/repo/src/regulation" &&
+    printf -- '---\npagination:\n  size: %s\n---\n' "$LIST_SIZE" > "$T/repo/src/regulation/index.njk"
   printf -- '---\ntitle: "Old one"\nslug: "old-one"\ndate: "2026-12-01"\nsummary: "S."\ntags: ["regulation"]\nsources: []\nrelated_briefings: []\n---\n\nText.\n' > "$T/repo/content/briefings/2026-12-01-old-one.md"
   git -C "$T/repo" add -A
   git -C "$T/repo" -c user.name=t -c user.email=t@example.com commit -qm base
@@ -94,6 +96,12 @@ is "links between the day's stories stay" "$(grep -c '\[a new link\]\[two\]' "$L
 is "the plan names each new page" "$(head -1 "$T/calls" | grep -o 'new-page /[a-z/]*' | xargs)" "new-page /briefings/one/ new-page /briefings/two/"
 
 is "the ad photo is recorded as decorative on each story" "$(grep -c '^care keep .*image-alt:/briefings/' "$T/calls")" "2"
+is "a day that adds no listing page names none" "$(grep -c '/page/' "$T/calls")" "0"
+# A list of one story to a page: the two new stories each add a numbered page.
+LIST_SIZE=1; run "0 -" one two; LIST_SIZE=""
+is "the plan names each new listing page" "$(head -1 "$T/calls" | grep -o 'new-page /regulation/[a-z0-9/]*' | xargs)" "new-page /regulation/page/2/ new-page /regulation/page/3/"
+is "the ad photo is recorded as decorative on each new listing page" "$(grep '^care keep' "$T/calls" | grep -o '/regulation/page/[0-9]/' | xargs)" "/regulation/page/2/ /regulation/page/3/"
+
 cp "$T/posts/two/content.md" "$T/two.md"; echo '![](/assets/x.png)' >> "$T/posts/two/content.md"
 run "0 -" one two
 is "a story with an undescribed picture of its own gets no such pass" "$(grep '^care keep' "$T/calls" | grep -o '/briefings/[a-z]*/')" "/briefings/one/"

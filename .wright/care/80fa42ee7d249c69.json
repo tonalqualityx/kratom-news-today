@@ -1,0 +1,1667 @@
+{
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "schema": 1,
+  "outcome": "passed",
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": "79a614f3-aaa5-4d2a-9b51-80b7a35cecb4",
+  "route": "worker",
+  "job": null,
+  "asked": "Correct the FDA, Georgia and CDC dates in stories that report old events as new",
+  "planned": "before",
+  "planned_at": "2026-12-27T15:46:25Z",
+  "checked_at": "2026-12-27T16:26:39Z",
+  "base": {
+    "commit": "48eb8b2bcbc6a3311c7a40d480a30b4482205c5e",
+    "source": "99f3aca7c07b83ee822c1e4bc55d43588976a09a3baa7b120b3b5d4e694ba0ae",
+    "how": "live-file"
+  },
+  "source": "80fa42ee7d249c69563f3711362a4cc132de3076f1859434bdd3746d1fe3dc7e",
+  "commit": "3ca7d4e379d43f10cbfd06dde649b821aac646d7",
+  "kinds": [
+    {
+      "kind": "text-fix",
+      "from": "plan"
+    }
+  ],
+  "pages": [
+    {
+      "page": "/archive/page/21/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/pennsylvania-kratom-ems-hotspot-legislation/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/rhode-island-first-kratom-license-american-shaman-missouri-suspension/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/wallingford-connecticut-puffcity-raid-two-arrested-7oh-gummy-sold-as-cannabis/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/39/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/40/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/reports/state-of-kratom-regulation-2026/",
+      "change": "changed",
+      "checked": "full"
+    }
+  ],
+  "needs": [
+    {
+      "id": "headings:/archive/page/21/",
+      "need": "headings",
+      "page": "/archive/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Pennsylvania Emerges as Kratom Emergency Hotspot as Lawmakers Draft Consumer Protection Act; h3 Ohio Board of Pharmacy Proposes Schedule I Classification for Mitragyni",
+      "why": null
+    },
+    {
+      "id": "headings:/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "need": "headings",
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Georgia's 2024 Law Set Kratom Age at 21; Connecticut Bans It; h2 What Georgia's Kratom Law Does; h2 Connecticut Pulls Kratom from Shelves After Schedule I Classification; h2 Sources",
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "need": "link-names",
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/39/",
+      "need": "headings",
+      "page": "/regulation/page/39/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 American Medical Association Adopts Policy Targeting Synthetic 7-OH Kratom Products; h3 New York Legislature Unanimously Passes Synthetic Kratom Ban, Sendi",
+      "why": null
+    }
+  ],
+  "nothing_needed": null,
+  "added": [],
+  "existing": [
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC analysis published in late May\" on /briefings/nih-clears-mitragynine-opioid-use-disorder-trial/: The link promises a CDC analysis published in late May, but the page says the CDC report was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"CDC report\" on /briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/: The sentence promises a CDC report published in late May, but the page says the report was published March 26, 2026.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"as Kratom News Today (KNT) reported\" on /briefings/wiener-klinische-wochenschrift-innsbruck-case-report-22-year-old-cardiac-arrest-kratom-tea-mitragynine-500-micrograms-per-liter-pacemaker/: The sentence says KNT reported the same figures, including 233 deaths, but the page gives no death count.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"covered that CDC report\" on /briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/: The sentence says KNT covered the CDC report when it was published, but the page is dated June 7, 2026, more than two months after the report's March 26 publication.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"June recommendation that the DEA schedule concentrated 7-OH products\" on /briefings/dea-temporary-schedule-one-high-7oh-products/: The link promises a June recommendation from the FDA, but the page says the FDA announced it on July 29, 2025, and that only the warning letters were issued in June.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"recommended scheduling concentrated 7-OH products\" on /briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/: The sentence says the FDA made the scheduling recommendation \"earlier this month\", but the page says it was announced on July 29, 2025, and carries a correction saying it was wrongly reported as new.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"KNT's coverage of that analysis\" on /reports/state-of-kratom-regulation-2026/: The sentence says this coverage noted Mayer Brown's view about state-law variation itself, but the page reports only the firm's points on FDA enforcement, state enforcement and product-liability claims and never attributes a view on variation between state laws to it.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/pennsylvania-kratom-ems-hotspot-legislation/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"began drafting the measure in June\" on /briefings/pennsylvania-house-health-committee-26-0-hb-2657-kosierowski-regulation-and-oversight-of-kratom-act-synthetic-ban-21-tobacco-tax/: The link promises that House Democrats began drafting the measure in June, but the page says they announced the bill in May and gives no June start for the drafting.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/pennsylvania-kratom-ems-hotspot-legislation/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"not to properly labeled natural kratom powder\" on /briefings/delaware-house-passes-kratom-regulation-bill/: The link promises Haddow's statement that the spikes in overdoses and poison reports are not due to properly labeled natural kratom powder, but the page only has Haddow telling consumers to check labels and the AKA defending natural leaf, with no statement about what caused the spikes.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/pennsylvania-kratom-ems-hotspot-legislation/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/rhode-island-first-kratom-license-american-shaman-missouri-suspension/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"approved its first kratom manufacturer license on June 5\" on /reports/state-of-kratom-regulation-2026/: The link promises the license was approved on June 5, but the page only says WJAR reported it on June 5 and gives no date for the approval itself.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/rhode-island-first-kratom-license-american-shaman-missouri-suspension/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"Senators Chuck Grassley, Mike Lee, and Susan Collins set\" on /briefings/american-kratom-association-capitol-press-conference-october-13-rayburn-congressional-briefing-october-14-doj-dea-october-9-thresholds-media-mischaracterizations-ole-miss-synthetics-posing-as-kratom/: The sentence says the deadline was set in an October 8 letter, but the page dates the letter October 7, 2026; the October 15 deadline itself is on the page.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"the three senators who asked the DEA on October 8 to schedule the entire plant\" on /briefings/aka-haddow-gizmodo-absolutely-supportive-dea-scheduling-synthetic-7oh-amnesty-consumers-congress-preemptive-derivative-ban-mccabe-michigan-ban-high-addiction-potential-tax-natural-leaf-salmon-state-press-crs-7oh-not-controlled/: The link says the senators asked the DEA on October 8, but the page says the letter was sent October 7, 2026 (October 8 is only the article's publication date).",
+      "count": 1
+    },
+    {
+      "page": "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/",
+      "check": "link-promise",
+      "group": "promises",
+      "title": "the link \"full prohibition signed by Governor Bill Lee in May\" on /reports/state-of-kratom-regulation-2026/: The link promises a prohibition signed by Governor Bill Lee in May, but the page, dated June 9, says the ban still awaits the governor's signature and never mentions a May signing or names Lee.",
+      "count": 1
+    },
+    {
+      "page": "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/wallingford-connecticut-puffcity-raid-two-arrested-7oh-gummy-sold-as-cannabis/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    }
+  ],
+  "scores": [
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/pennsylvania-kratom-ems-hotspot-legislation/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/rhode-island-first-kratom-license-american-shaman-missouri-suspension/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/reports/state-of-kratom-regulation-2026/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": [],
+  "waived": [],
+  "audit_file": ".wright/audits/care-20261227T162639Z.json",
+  "checks": [
+    {
+      "name": "accessibility",
+      "tool": "axe-core",
+      "version": "4.11.1"
+    },
+    {
+      "name": "brand",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cached",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "headlines",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "image-fit",
+      "tool": "playwright",
+      "version": "1.60.0"
+    },
+    {
+      "name": "images",
+      "tool": "cwebp",
+      "version": "1.6.0"
+    },
+    {
+      "name": "lighthouse",
+      "tool": "lighthouse",
+      "version": "13.9.1"
+    },
+    {
+      "name": "promises",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "seo",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "text-over-image",
+      "tool": "playwright",
+      "version": "1.60.0"
+    }
+  ],
+  "machine": "bast",
+  "brand": {
+    "added": 0,
+    "existing": 14,
+    "fixed": 0,
+    "allowed": 0
+  },
+  "promises": [
+    {
+      "page": "/archive/page/21/",
+      "words": "Next",
+      "on": [
+        "/archive/page/20/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/21/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/22/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/aka-urges-ag-enforcement-7oh-florida-ban-expiry/",
+      "words": "urged state attorneys general to enforce existing law against 7-OH products",
+      "on": [
+        "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "words": "AMA first adopted policy targeting synthetic 7-OH in June",
+      "on": [
+        "/briefings/fountain-valley-restricts-high-7oh-kratom-products/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "words": "American Medical Association Adopts Policy Targeting Synthetic 7-OH Kratom Products",
+      "on": [
+        "/briefings/american-medical-association-letter-fda-botanical-drug-rfi-docket-fda-2026-n-9550-whyte-underwood-real-world-guinea-pigs-kratom-cannabis-kava-kanna-commends-dea-emergency-scheduling-mgpi-mgm-15-mgm-16/",
+        "/briefings/american-medical-association-october-2-state-advocacy-update-kratom-issue-brief-2027-sessions-ban-synthesized-purified-derivative-7oh-mgm-15/",
+        "/briefings/fountain-valley-restricts-high-7oh-kratom-products/",
+        "/reports/state-of-kratom-regulation-2026-year-end/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "words": "American Medical Association Adopts Policy Targeting Synthetic 7-OH Kratom Products",
+      "on": [
+        "/archive/page/21/",
+        "/regulation/page/39/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "words": "adopted Resolution 201 in June",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026-year-end/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "words": "adopted policy in June targeting synthetic 7-OH products",
+      "on": [
+        "/briefings/american-medical-association-october-2-state-advocacy-update-kratom-issue-brief-2027-sessions-ban-synthesized-purified-derivative-7oh-mgm-15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+      "words": "reported on June 14, 2026",
+      "on": [
+        "/briefings/american-medical-association-letter-fda-botanical-drug-rfi-docket-fda-2026-n-9550-whyte-underwood-real-world-guinea-pigs-kratom-cannabis-kava-kanna-commends-dea-emergency-scheduling-mgpi-mgm-15-mgm-16/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "words": "Assembly Member Jasmeet Bains' kratom bill",
+      "on": [
+        "/briefings/california-kratom-enforcement-seizures-ag-lawsuit/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "words": "California Kratom Sales Bill Advances With Alkaloid Caps; North Carolina Sets July 2026 Licensing Deadline",
+      "on": [
+        "/briefings/california-kratom-enforcement-seizures-ag-lawsuit/",
+        "/briefings/downey-california-council-directs-staff-draft-7oh-kratom-ordinance/",
+        "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+        "/briefings/north-carolina-advances-kratom-under-21-ban/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "words": "California Kratom Sales Bill Advances With Alkaloid Caps; North Carolina Sets July 2026 Licensing Deadline",
+      "on": [
+        "/archive/page/22/",
+        "/regulation/page/40/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "words": "California's AB 1088",
+      "on": [
+        "/briefings/downey-california-council-directs-staff-draft-7oh-kratom-ordinance/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "words": "California's AB 1088",
+      "on": [
+        "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "words": "July 2026 licensing deadline",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/california-kratom-sales-bill-north-carolina-licensing/",
+      "words": "state licenses by July 1, 2026",
+      "on": [
+        "/briefings/north-carolina-advances-kratom-under-21-ban/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC Morbidity and Mortality Weekly Report",
+      "on": [
+        "/briefings/pennsylvania-kratom-ems-hotspot-legislation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC Reports 1,200 Percent Increase in Kratom-Related Poison Center Calls Over Decade",
+      "on": [
+        "/briefings/huntington-new-york-kratom-adolescents-panel-theresa-mari-kolodny-opioid-americas-poison-centers-901-7oh-reports-first-half-2026/",
+        "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+        "/briefings/pennsylvania-kratom-ems-hotspot-legislation/",
+        "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/",
+        "/briefings/stateline-kratom-7oh-laws-diverge-36-states-rockefeller-14-ban-13-potency-limits-lowe-gkc-supports-feds-haddow-overblown-smith-hart/",
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/",
+        "/briefings/wiener-klinische-wochenschrift-innsbruck-case-report-22-year-old-cardiac-arrest-kratom-tea-mitragynine-500-micrograms-per-liter-pacemaker/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC Reports 1,200 Percent Increase in Kratom-Related Poison Center Calls Over Decade",
+      "on": [
+        "/archive/page/21/",
+        "/regulation/page/39/",
+        "/science/page/9/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC analysis published in late May",
+      "on": [
+        "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "CDC report",
+      "on": [
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "KNT covered in June",
+      "on": [
+        "/briefings/huntington-new-york-kratom-adolescents-panel-theresa-mari-kolodny-opioid-americas-poison-centers-901-7oh-reports-first-half-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "as Kratom News Today (KNT) reported",
+      "on": [
+        "/briefings/wiener-klinische-wochenschrift-innsbruck-case-report-22-year-old-cardiac-arrest-kratom-tea-mitragynine-500-micrograms-per-liter-pacemaker/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "covered in June",
+      "on": [
+        "/briefings/stateline-kratom-7oh-laws-diverge-36-states-rockefeller-14-ban-13-potency-limits-lowe-gkc-supports-feds-haddow-overblown-smith-hart/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "covered that CDC report",
+      "on": [
+        "/briefings/senators-grassley-lee-collins-letter-dea-cole-fda-diamantas-expeditiously-finalize-7oh-emergency-order-permanent-schedule-i-entire-kratom-plant-october-15-reply/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/cdc-kratom-poison-center-calls-surge/",
+      "words": "kratom-related exposures reported to U.S. poison centers from 2015 to 2025",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "7-OH scheduling bill signed by Governor Laura Kelly",
+      "on": [
+        "/briefings/rhode-island-first-kratom-license-american-shaman-missouri-suspension/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "7-hydroxymitragynine (7-OH) products",
+      "on": [
+        "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "FDA Recommends Scheduling 7-Hydroxymitragynine, Distinguishing Concentrated Products From Kratom Leaf",
+      "on": [
+        "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+        "/briefings/botanic-tonics-case-dismissed-new-york-alabama-kratom/",
+        "/briefings/cdc-kratom-poison-center-calls-surge/",
+        "/briefings/dea-temporary-schedule-one-high-7oh-products/",
+        "/briefings/federal-register-publishes-dea-7oh-scheduling-rule/",
+        "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+        "/briefings/kansas-kratom-ban-enforcement-preparation/",
+        "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "FDA Recommends Scheduling 7-Hydroxymitragynine, Distinguishing Concentrated Products From Kratom Leaf",
+      "on": [
+        "/archive/page/21/",
+        "/regulation/page/40/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "FDA continues to push for DEA scheduling of concentrated 7-hydroxymitragynine products",
+      "on": [
+        "/briefings/botanic-tonics-case-dismissed-new-york-alabama-kratom/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "FDA continues to push for scheduling of concentrated 7-OH products",
+      "on": [
+        "/briefings/rhode-island-kratom-bill-missouri-ag-california-regulation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "FDA's recommendation",
+      "on": [
+        "/briefings/federal-register-publishes-dea-7oh-scheduling-rule/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "FDA's scheduling recommendation",
+      "on": [
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "June recommendation that the DEA schedule concentrated 7-OH products",
+      "on": [
+        "/briefings/dea-temporary-schedule-one-high-7oh-products/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "Kansas's 7-OH scheduling law",
+      "on": [
+        "/briefings/georgia-kratom-law-connecticut-schedule-one/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "ban signed by Governor Kelly earlier this year",
+      "on": [
+        "/briefings/kansas-kratom-ban-enforcement-preparation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "does not extend to natural kratom leaf",
+      "on": [
+        "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "federal scheduling review",
+      "on": [
+        "/briefings/cdc-kratom-poison-center-calls-surge/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "recent scheduling recommendation",
+      "on": [
+        "/briefings/botanic-tonics-case-dismissed-new-york-alabama-kratom/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "recommendation that the DEA schedule concentrated 7-OH",
+      "on": [
+        "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "recommendation to schedule 7-OH",
+      "on": [
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "recommended in July 2025 that the DEA schedule concentrated 7-OH products",
+      "on": [
+        "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "recommended in July 2025 that the DEA schedule concentrated 7-OH products",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/fda-recommends-scheduling-7oh-kansas-signs-ban/",
+      "words": "recommended scheduling concentrated 7-OH products",
+      "on": [
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "words": "Georgia House study committee on kratom held a hearing in Athens",
+      "on": [
+        "/briefings/franklin-county-georgia-commissioners-plan-vote-ban-kratom-derived-products-convenience-stores-amended-alcohol-ordinance-hart-county-sayer-regional-effort-7oh-mgm-15-mgm-16/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "words": "Georgia's House Blue-Ribbon Study Committee on Youth Exposure to Kratom Hears Testimony at the University of Georgia in ",
+      "on": [
+        "/briefings/franklin-county-georgia-commissioners-plan-vote-ban-kratom-derived-products-convenience-stores-amended-alcohol-ordinance-hart-county-sayer-regional-effort-7oh-mgm-15-mgm-16/",
+        "/briefings/georgia-attorney-general-carr-ajc-op-ed-default-ban-all-kratom-derived-products-approved-list-contraband-seizure-poison-center-lopez-315-calls-four-deaths-2026-wsb-synthetic-20-to-30-times-more-potent/",
+        "/briefings/georgia-attorney-general-carr-blue-ribbon-study-committee-testimony-remove-kratom-products-shelves-presumed-illegal-approved-list-robert-strang-pope-goughnour-543-poison-center-cases/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "words": "Georgia's House Blue-Ribbon Study Committee on Youth Exposure to Kratom Hears Testimony at the University of Georgia in ",
+      "on": [
+        "/archive/page/12/",
+        "/regulation/page/22/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "words": "September 25, 2026 hearing in Athens",
+      "on": [
+        "/briefings/georgia-attorney-general-carr-blue-ribbon-study-committee-testimony-remove-kratom-products-shelves-presumed-illegal-approved-list-robert-strang-pope-goughnour-543-poison-center-cases/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+      "words": "said at a hearing last month",
+      "on": [
+        "/briefings/georgia-attorney-general-carr-ajc-op-ed-default-ban-all-kratom-derived-products-approved-list-contraband-seizure-poison-center-lopez-315-calls-four-deaths-2026-wsb-synthetic-20-to-30-times-more-potent/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-investigation-7oh-limits-testing-gap/",
+      "words": "reported that products in Georgia's legal market were measuring far above the state's one-milligram-per-serving 7-OH lim",
+      "on": [
+        "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "words": "Georgia's 2024 Law Set Kratom Age at 21; Connecticut Bans It",
+      "on": [
+        "/briefings/cdc-kratom-poison-center-calls-surge/",
+        "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/",
+        "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+        "/briefings/wallingford-connecticut-puffcity-raid-two-arrested-7oh-gummy-sold-as-cannabis/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "words": "Georgia's 2024 Law Set Kratom Age at 21; Connecticut Bans It",
+      "on": [
+        "/archive/page/21/",
+        "/regulation/page/39/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "words": "Georgia's HB 181",
+      "on": [
+        "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "words": "added 7-OH to the state's kratom definition, restricted sales to adults 21 and older, and required behind-the-counter pl",
+      "on": [
+        "/briefings/georgia-house-study-committee-kratom-hearing-university-of-georgia-athens-townsend-enforcement/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "words": "kratom restrictions",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "words": "pulled product from shelves across the state",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-law-connecticut-schedule-one/",
+      "words": "retailers began pulling products from shelves in March",
+      "on": [
+        "/briefings/wallingford-connecticut-puffcity-raid-two-arrested-7oh-gummy-sold-as-cannabis/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "words": "Georgia Kratom Study Committee Holds First Meeting as Chair Weighs Healthcare Oversight or Ban",
+      "on": [
+        "/briefings/stateline-kratom-7oh-laws-diverge-36-states-rockefeller-14-ban-13-potency-limits-lowe-gkc-supports-feds-haddow-overblown-smith-hart/",
+        "/briefings/tennessee-workers-comp-kratom-drug-testing/",
+        "/briefings/van-buren-county-tennessee-7oh-seizure/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "words": "Georgia Kratom Study Committee Holds First Meeting as Chair Weighs Healthcare Oversight or Ban",
+      "on": [
+        "/archive/page/20/",
+        "/regulation/page/36/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "words": "KNT covered this week",
+      "on": [
+        "/briefings/tennessee-workers-comp-kratom-drug-testing/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "words": "is now in effect across the state",
+      "on": [
+        "/briefings/van-buren-county-tennessee-7oh-seizure/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/georgia-kratom-study-committee-tennessee-ban-in-effect/",
+      "words": "took effect in July",
+      "on": [
+        "/briefings/stateline-kratom-7oh-laws-diverge-36-states-rockefeller-14-ban-13-potency-limits-lowe-gkc-supports-feds-haddow-overblown-smith-hart/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "words": "Idaho Falls Bans Kratom Sales as Coroner Cites Six Deaths; Florida Family Sues Botanic Tonics Over Feel Free Extract",
+      "on": [
+        "/briefings/arizona-attorney-general-mayes-sues-botanic-tonics-feel-free-consumer-fraud-act-first-in-nation/",
+        "/briefings/coeur-dalene-idaho-council-kratom-ordinance-21-plus-permit-2-percent-7oh-cap/",
+        "/briefings/pocatello-idaho-city-council-directs-staff-proceed-kratom-sales-ban-ordinance-no-possession-penalty-bascom-124-idaho-deaths-since-2020-hope-solier-schei-idaho-state-journal/",
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "words": "Idaho Falls Bans Kratom Sales as Coroner Cites Six Deaths; Florida Family Sues Botanic Tonics Over Feel Free Extract",
+      "on": [
+        "/archive/page/21/",
+        "/business/page/14/",
+        "/regulation/page/39/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "words": "Idaho Falls city council unanimously banned kratom sales",
+      "on": [
+        "/briefings/tennessee-kratom-ban-missouri-alabama-ag-enforcement/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "words": "KNT reported on June 8, 2026",
+      "on": [
+        "/briefings/pocatello-idaho-city-council-directs-staff-proceed-kratom-sales-ban-ordinance-no-possession-penalty-bascom-124-idaho-deaths-since-2020-hope-solier-schei-idaho-state-journal/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "words": "adopted its own ban earlier this year",
+      "on": [
+        "/briefings/coeur-dalene-idaho-council-kratom-ordinance-21-plus-permit-2-percent-7oh-cap/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "words": "filed a wrongful-death suit over Feel Free",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/idaho-falls-kratom-ban-botanic-tonics-wrongful-death/",
+      "words": "filed a wrongful-death suit over feel free the same month",
+      "on": [
+        "/briefings/arizona-attorney-general-mayes-sues-botanic-tonics-feel-free-consumer-fraud-act-first-in-nation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "words": "KNT's coverage of that analysis",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "already broken"
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "words": "Mayer Brown Maps Kratom Litigation Risk as South Dakota, Minnesota Advance Restrictions",
+      "on": [
+        "/briefings/dare-county-kratom-ordinance-minnesota-age-21/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "words": "Mayer Brown Maps Kratom Litigation Risk as South Dakota, Minnesota Advance Restrictions",
+      "on": [
+        "/archive/page/21/",
+        "/business/page/14/",
+        "/regulation/page/39/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "words": "South Dakota and Minnesota advanced restrictions",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/litigation-landscape-south-dakota-minnesota-restrictions/",
+      "words": "floated a Schedule II classification for kratom alongside the age limit",
+      "on": [
+        "/briefings/dare-county-kratom-ordinance-minnesota-age-21/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "words": "Missouri AG Expands Kratom Probe to 22 Entities, Targeting Supply Chain; Ohio Introduces Consumer Protection Act",
+      "on": [
+        "/briefings/aka-urges-ag-enforcement-7oh-florida-ban-expiry/",
+        "/briefings/california-sues-kratom-manufacturer-litigation-risk-grows/",
+        "/briefings/ohio-board-of-pharmacy-proposes-schedule-i-mitragynine/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "words": "Missouri AG Expands Kratom Probe to 22 Entities, Targeting Supply Chain; Ohio Introduces Consumer Protection Act",
+      "on": [
+        "/archive/page/21/",
+        "/regulation/page/40/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "words": "expanded her statewide kratom investigation to 22 entities",
+      "on": [
+        "/briefings/california-sues-kratom-manufacturer-litigation-risk-grows/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "words": "expanded it with demands to 22 supply-chain entities",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "words": "introduced HB 587, the Kratom Consumer Protection Act",
+      "on": [
+        "/briefings/ohio-board-of-pharmacy-proposes-schedule-i-mitragynine/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "words": "introduced a Kratom Consumer Protection Act",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-ag-expands-kratom-probe-ohio-consumer-protection-act/",
+      "words": "ongoing wave of state attorney general enforcement",
+      "on": [
+        "/briefings/aka-urges-ag-enforcement-7oh-florida-ban-expiry/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "Legislature passed in June",
+      "on": [
+        "/briefings/saratoga-county-new-york-committee-advances-total-kratom-ban-board-of-supervisors/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "New York Legislature Unanimously Passes Synthetic Kratom Ban, Sending 7-OH Bill to Hochul",
+      "on": [
+        "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/",
+        "/briefings/dutchess-county-executive-eyes-full-kratom-ban/",
+        "/briefings/dutchess-county-executive-serino-signs-partial-kratom-ban-7oh/",
+        "/briefings/hochul-signs-new-york-law-s8925a-a9156b-banning-sales-concentrated-synthetic-7oh-products-2-percent-total-alkaloids-1-mg-serving-90-days/",
+        "/briefings/new-york-assemblyman-brian-maher-urges-hochul-sign-synthetic-kratom-bill-2-percent-total-alkaloids-1-mg-7oh-per-serving-dea-bulletin-14449-exposures-ulster-county-legislature-calls-signature-daily-freeman/",
+        "/briefings/new-york-counties-weigh-local-bans-on-retail-kratom-sales/",
+        "/briefings/new-york-post-investigation-52-nyc-smoke-shops-eight-sold-mgpi-mgm-15-tablets-kama-opia-rush-7oh-legal-new-york-34-stores-steck-hochul-synthetic-ban-review/",
+        "/briefings/new-york-post-kratom-industry-lobbying-aka-1-million-opensecrets-botanic-tonics-ross-1-1-million-kennedy-pacs-rnc-stop-gas-station-heroin-checkmate-750000-steck-haddow-seat-at-the-table/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "New York Legislature Unanimously Passes Synthetic Kratom Ban, Sending 7-OH Bill to Hochul",
+      "on": [
+        "/archive/page/21/",
+        "/regulation/page/39/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed a ban on synthetic and concentrated 7-OH products",
+      "on": [
+        "/briefings/new-york-counties-weigh-local-bans-on-retail-kratom-sales/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed a ban on synthetic and concentrated 7-OH products",
+      "on": [
+        "/briefings/suffolk-county-kratom-ban-vote-exempts-natural-loose-leaf/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed a bill in June banning synthetic 7-OH products",
+      "on": [
+        "/briefings/dutchess-county-executive-eyes-full-kratom-ban/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed both chambers in June",
+      "on": [
+        "/briefings/new-york-post-investigation-52-nyc-smoke-shops-eight-sold-mgpi-mgm-15-tablets-kama-opia-rush-7oh-legal-new-york-34-stores-steck-hochul-synthetic-ban-review/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed both chambers in June",
+      "on": [
+        "/briefings/new-york-post-kratom-industry-lobbying-aka-1-million-opensecrets-botanic-tonics-ross-1-1-million-kennedy-pacs-rnc-stop-gas-station-heroin-checkmate-750000-steck-haddow-seat-at-the-table/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed both chambers unanimously in June",
+      "on": [
+        "/briefings/ulster-county-committee-delays-synthetic-kratom-ban-vote/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed both houses of the Legislature in June",
+      "on": [
+        "/briefings/new-york-assemblyman-brian-maher-urges-hochul-sign-synthetic-kratom-bill-2-percent-total-alkaloids-1-mg-7oh-per-serving-dea-bulletin-14449-exposures-ulster-county-legislature-calls-signature-daily-freeman/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed by the legislature in June",
+      "on": [
+        "/briefings/dutchess-county-executive-serino-signs-partial-kratom-ban-7oh/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "passed its own synthetic-kratom ban",
+      "on": [
+        "/briefings/ama-adopts-policy-targeting-synthetic-7oh-kratom/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "reported at the time",
+      "on": [
+        "/briefings/hochul-signs-new-york-law-s8925a-a9156b-banning-sales-concentrated-synthetic-7oh-products-2-percent-total-alkaloids-1-mg-serving-90-days/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "reported the Legislature's passage of that bill on June 11, 2026",
+      "on": [
+        "/briefings/upstate-new-york-counties-kratom-sales-bans-hamilton-county-november-5-columbia-tables-herkimer-warren-scribner-carlucci-times-union/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/new-york-legislature-passes-synthetic-kratom-7oh-ban/",
+      "words": "unanimously passed the Synthetic Kratom Kills Act",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+      "words": "NIH to Test Mitragynine as Experimental Opioid Use Disorder Treatment in First Human Trial",
+      "on": [
+        "/briefings/propublica-investigation-mccurdy-kratom-research-funding/",
+        "/briefings/washington-state-university-7-5-million-nih-grant-kratom-chronic-pain-sleep-mary-paine-mouse-studies-arizona-human-sleep-study-low-back-pain-authenticated-kratom-unc-greensboro/",
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+      "words": "NIH to Test Mitragynine as Experimental Opioid Use Disorder Treatment in First Human Trial",
+      "on": [
+        "/archive/page/21/",
+        "/science/page/8/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/nih-clears-mitragynine-opioid-use-disorder-trial/",
+      "words": "cleared a first-in-human trial of mitragynine for opioid use disorder",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    }
+  ],
+  "digest": "sha256:1cdcc40f498200ce1b5cd10f94376bdafb884539877e5d2181a7582257f1eef3"
+}

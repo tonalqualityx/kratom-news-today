@@ -27,6 +27,7 @@ fresh_repo() {
   git init -q -b main "$T/repo"
   mkdir -p "$T/repo/content/briefings" "$T/repo/scripts"
   cp "$HERE/scripts/validate.js" "$HERE/scripts/settle-links.py" "$HERE/scripts/listing-pages.js" "$T/repo/scripts/"
+  echo "# the gate file before" > "$T/repo/scripts/care_gate.py"
   [ -n "${LIST_SIZE:-}" ] && mkdir -p "$T/repo/src/regulation" &&
     printf -- '---\npagination:\n  size: %s\n---\n' "$LIST_SIZE" > "$T/repo/src/regulation/index.njk"
   printf -- '---\ntitle: "Old one"\nslug: "old-one"\ndate: "2026-12-01"\nsummary: "S."\ntags: ["regulation"]\nsources: []\nrelated_briefings: []\n---\n\nText.\n' > "$T/repo/content/briefings/2026-12-01-old-one.md"
@@ -58,7 +59,8 @@ ANSWERS="$T/answers"              # one line per check: its exit code, then the 
 care() {
   local line; echo "$*" >> "$T/calls"
   case "$2" in
-    plan|keep) return 0;;
+    plan) echo "# the gate file now" > "$SITE_DIR/scripts/care_gate.py";;   # as care.py plan does with an old copy
+    keep) return 0;;
     check)
       line=$(head -1 "$ANSWERS"); sed -i 1d "$ANSWERS"
       mkdir -p "$T/state/$(basename "$SITE_DIR")"
@@ -93,6 +95,7 @@ is "a slug that is not a slug is ignored" "$(written_stories "$T/later" "$T/out"
 run "0 -" one two
 is "a passed check publishes both" "$RESULT" "0|one two|2"
 is "links between the day's stories stay" "$(grep -c '\[a new link\]\[two\]' "$LAST/content/briefings/2026-12-26-one.md")" "1"
+is "the gate file the plan brought is published with the stories" "$(git -C "$T/origin.git" show main:scripts/care_gate.py)" "# the gate file now"
 is "the plan names each new page" "$(head -1 "$T/calls" | grep -o 'new-page /[a-z/]*' | xargs)" "new-page /briefings/one/ new-page /briefings/two/"
 
 is "the ad photo is recorded as decorative on each story" "$(grep -c '^care keep .*image-alt:/briefings/' "$T/calls")" "2"

@@ -683,6 +683,8 @@ prepare_site() {
     || log "WARN: the headline review did not pass (see above); the update check decides."
   git -C "$SITE_DIR" add content/briefings
   if git -C "$SITE_DIR" diff --cached --quiet; then log "ERROR: these stories are already in the site."; return 1; fi
+  # The plan brings the site's copy of the gate file up to date; it goes out with the stories.
+  if [ -f "$SITE_DIR/scripts/care_gate.py" ]; then git -C "$SITE_DIR" add scripts/care_gate.py; fi
   git -C "$SITE_DIR" commit -q -m "$(commit_message)" >> "$LOG_FILE" 2>&1
 }
 

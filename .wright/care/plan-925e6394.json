@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "outcome": null,
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": "925e6394-762b-4c39-bc73-f8776398d7ce",
+  "route": "session",
+  "job": null,
+  "asked": "Put the shop ad fix for the daily publish live",
+  "planned": "before",
+  "planned_at": "2026-12-29T15:48:13Z",
+  "checked_at": null,
+  "base": {
+    "commit": "67fab9980ece47b990ae1f46efbf09876c4e0c3a",
+    "source": "b6826b5f26dd5cc3c5d39af7b6506359b4369e8e84dcb4d6054ce771e3266555",
+    "how": "live-file"
+  },
+  "source": null,
+  "commit": null,
+  "kinds": [
+    {
+      "kind": "other",
+      "from": "plan"
+    }
+  ],
+  "pages": [],
+  "needs": [],
+  "framed_games": null,
+  "nothing_planned": "No page changes (code, settings or a later-dated article). The check builds both versions to confirm it.",
+  "found": {},
+  "shows_hours": [],
+  "no_page": true,
+  "brand": [
+    {
+      "id": "color",
+      "says": "Only the site's own color tokens, at passing contrast"
+    },
+    {
+      "id": "type",
+      "says": "Only the site's own fonts and type sizes"
+    },
+    {
+      "id": "spacing",
+      "says": "The site's spacing tokens and section rhythm"
+    },
+    {
+      "id": "component",
+      "says": "A component and variant from the site's library, not a one off"
+    },
+    {
+      "id": "imagery",
+      "says": "Pictures match the site's image style: crop and scale, never CSS zoom"
+    },
+    {
+      "id": "voice",
+      "says": "Words match the client's voice and the writing standard"
+    }
+  ],
+  "promises": {
+    "into_topics": [
+      "content"
+    ],
+    "into": [],
+    "from": []
+  },
+  "speed": {
+    "risk": true,
+    "why": [
+      "Unknown, so assume it can"
+    ]
+  },
+  "site_plan": [],
+  "care_block": true
+}

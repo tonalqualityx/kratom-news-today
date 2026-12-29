@@ -26,6 +26,19 @@ ROOT_MD = re.compile(rb"^[^/]+\.md$")
 KEEPABLE = ("title", "description", "share-text", "share-image", "internal-link", "image-alt")
 NOTHING_NEEDED = ("words_only", "no_page_changed", "no_change")
 
+# Every check a passed record must name (task d4441ba0): a check that was skipped quietly must never read as a pass.
+# A test holds these to what care.py records.
+CHECKS = ("accessibility", "text-over-image", "image-fit", "lighthouse", "seo", "images", "promises", "headlines",
+          "brand", "cached")
+LAUNCH_CHECKS = ("image-fit", "lighthouse", "seo", "images")      # a launch has no live version to compare with
+
+
+def checks_missing(record) -> list:
+    """The required checks the record does not name."""
+    launch = any(isinstance(k, dict) and k.get("kind") == "launch" for k in record.get("kinds") or [])
+    ran = {c.get("name") for c in record.get("checks") or [] if isinstance(c, dict)}
+    return [name for name in (LAUNCH_CHECKS if launch else CHECKS) if name not in ran]
+
 # Private pages a site may leave out of its version, named in the care block as `leave_out` (spec 15). No other path is
 # accepted, so the setting can never let a public page past the check.
 MAY_LEAVE_OUT = ("reports/", ".report-registry.json")
@@ -110,6 +123,12 @@ def record_problem(record, source):
         return "it lists failures the update added"
     if outcome == "passed" and not record.get("scores"):
         return "it has no scores"
+    if outcome == "passed":
+        absent = checks_missing(record)
+        if absent:
+            return "it does not show that these checks ran: %s" % ", ".join(absent)
+        if not record.get("machine"):
+            return "it does not say which machine ran the check"
     needs = record.get("needs") or []
     if not needs and record.get("nothing_needed") not in NOTHING_NEEDED:
         return "it lists no changes and no reason why none were needed"

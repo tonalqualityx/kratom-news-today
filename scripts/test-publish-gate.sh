@@ -131,5 +131,22 @@ sed -i 's/^title: .*/title: "Story two has a title that goes on and on and on, f
 run "0 -" one two
 is "a story npm run validate refuses is held back" "$RESULT" "0|one|1"
 
+# The pull that starts the run: a newer version of the script takes over, once.
+script_on_main() {   # script_on_main <its one line>: put it on origin's main from another clone
+  rm -rf "$T/other"; git clone -q "$T/origin.git" "$T/other"; mkdir -p "$T/other/scripts"
+  echo "$1" > "$T/other/scripts/daily-publish.sh"; git -C "$T/other" add -A
+  git -C "$T/other" -c user.name=t -c user.email=t@example.com commit -qm script; git -C "$T/other" push -q origin HEAD:main
+}
+pulled() { (pull_latest; echo "went on, exit $?"); }
+unset KNT_RESTARTED
+fresh_repo; script_on_main 'echo old'; git -C "$T/repo" pull -q --ff-only origin main
+is "a pull with no newer script goes on" "$(pulled)" "went on, exit 0"
+script_on_main 'echo "new version, restarted=$KNT_RESTARTED"'
+is "a pull that brings a newer script starts it" "$(pulled)" "new version, restarted=1"
+script_on_main 'echo "newer still"'
+is "it starts again only once" "$(KNT_RESTARTED=1; pulled)" "went on, exit 0"
+rm -rf "$T/origin.git"
+is "a pull that fails is a failure" "$(pulled)" "went on, exit 1"
+
 echo; echo "==== RESULT: $PASS passed, $FAIL failed ===="
 [ "$FAIL" -eq 0 ]

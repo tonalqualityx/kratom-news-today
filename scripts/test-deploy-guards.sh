@@ -46,6 +46,14 @@ fi
 check_liveness "this-slug-does-not-exist-zzz-000" >/dev/null 2>&1 \
   && bad "nonexistent slug should FAIL liveness" || ok "nonexistent slug fails liveness (guard bites)"
 
+# A sitemap longer than a pipe holds, the story on its first line: found every time, and a story it lacks still fails.
+big_sitemap() {
+  ( curl() { case "$*" in *sitemap*) echo "/briefings/story-on-line-one/"; seq 1 60000;; *) echo 200;; esac; }
+    for _ in $(seq 10); do check_liveness "$1" >/dev/null 2>&1 || echo miss; done | grep -c miss )
+}
+res="$(big_sitemap story-on-line-one)|$(big_sitemap story-not-there)"
+[ "$res" = "0|10" ] && ok "a story in a long sitemap is always found ($res)" || bad "long sitemap expected 0|10 misses got $res"
+
 echo "== Test 2: wait_for_deploy_and_verify control flow (fault-injected) =="
 SEQ_CONCL=$(mktemp); SEQ_LIVE=$(mktemp); RETRY_CT=$(mktemp)
 _find_deploy_run() { echo "TESTRUN"; }

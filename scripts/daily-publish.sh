@@ -477,7 +477,7 @@ check_liveness() {
     if [ "$code" != "200" ]; then
       log "LIVENESS FAIL: $SITE_URL/briefings/$slug/ returned HTTP $code (expected 200)."
       ok=1
-    elif ! printf '%s' "$sitemap" | grep -q "$slug"; then
+    elif [[ "$sitemap" != *"$slug"* ]]; then   # not a pipe into grep -q: with pipefail that missed stories that were there
       log "LIVENESS FAIL: slug '$slug' not found in $SITEMAP_URL."
       ok=1
     else
@@ -741,6 +741,19 @@ publish_stories() {
   return 1
 }
 
+# Bring the checkout up to date. When the pull brings a newer version of this script, start that one, once: bash goes on
+# with the version it started, so a fix used to miss the very run that downloaded it (Dec 28 2026: nothing published).
+pull_latest() {
+  local script="$REPO_DIR/scripts/daily-publish.sh" before
+  before=$(sha256sum < "$script") || return 1
+  git -C "$REPO_DIR" pull --ff-only origin main >> "$LOG_FILE" 2>&1 || return 1
+  if [ -z "${KNT_RESTARTED:-}" ] && [ "$(sha256sum < "$script")" != "$before" ]; then
+    log "The pull brought a newer version of this script. Starting that one."
+    export KNT_RESTARTED=1
+    exec bash "$script"
+  fi
+}
+
 # Allow `KNT_LIB_ONLY=1 source scripts/daily-publish.sh` to load the functions and
 # config above WITHOUT executing the pipeline below — used by the test harness.
 if [ -n "${KNT_LIB_ONLY:-}" ]; then
@@ -758,7 +771,7 @@ cd "$REPO_DIR"
 
 # Pull latest to avoid conflicts
 log "Pulling latest from origin..."
-git pull --ff-only origin main >> "$LOG_FILE" 2>&1 || {
+pull_latest || {
   log "ERROR: git pull failed"
   notice "⚠ KNT daily publish failed: git pull error. Check $LOG_FILE"
   exit 1

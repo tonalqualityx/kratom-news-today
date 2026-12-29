@@ -1,0 +1,246 @@
+{
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "schema": 1,
+  "outcome": "passed",
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": "c0ff1915-bf56-406f-a6df-26fa1b9ab7ba",
+  "route": "worker",
+  "job": null,
+  "asked": "Fix the methodology link on the year-end report: it points to a spot on the page that does not exist",
+  "planned": "before",
+  "planned_at": "2026-12-29T12:34:26Z",
+  "checked_at": "2026-12-29T12:43:47Z",
+  "base": {
+    "commit": "663e2f8b2a0920a6375975c08c3ba093b79a0234",
+    "source": "de80a69670420cb2980cce5e58e5803fa48f0b5658ce1fe66dc2b1f50dd0346a",
+    "how": "live-file"
+  },
+  "source": "b6826b5f26dd5cc3c5d39af7b6506359b4369e8e84dcb4d6054ce771e3266555",
+  "commit": "4bf5103f2334d64d7589a5bfd9f2bb24259d603d",
+  "kinds": [
+    {
+      "kind": "link",
+      "from": "plan"
+    }
+  ],
+  "pages": [
+    {
+      "page": "/reports/state-of-kratom-regulation-2026-year-end/",
+      "change": "changed",
+      "checked": "full"
+    }
+  ],
+  "needs": [
+    {
+      "id": "link-names:/reports/state-of-kratom-regulation-2026-year-end/",
+      "need": "link-names",
+      "page": "/reports/state-of-kratom-regulation-2026-year-end/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    }
+  ],
+  "nothing_needed": null,
+  "added": [],
+  "existing": [
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "scores": [
+    {
+      "page": "/reports/state-of-kratom-regulation-2026-year-end/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": [],
+  "waived": [],
+  "audit_file": ".wright/audits/care-20261229T124347Z.json",
+  "checks": [
+    {
+      "name": "accessibility",
+      "tool": "axe-core",
+      "version": "4.11.1"
+    },
+    {
+      "name": "brand",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cached",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "headlines",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "image-fit",
+      "tool": "playwright",
+      "version": "1.60.0"
+    },
+    {
+      "name": "images",
+      "tool": "cwebp",
+      "version": "1.6.0"
+    },
+    {
+      "name": "lighthouse",
+      "tool": "lighthouse",
+      "version": "13.9.1"
+    },
+    {
+      "name": "promises",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "seo",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "text-over-image",
+      "tool": "playwright",
+      "version": "1.60.0"
+    }
+  ],
+  "machine": "bast",
+  "brand": {
+    "added": 0,
+    "existing": 14,
+    "fixed": 0,
+    "allowed": 0
+  },
+  "promises": [
+    {
+      "page": "/reports/state-of-kratom-regulation-2026-year-end/",
+      "words": "The State of Kratom Regulation: 2026 Year-End Report",
+      "on": [
+        "/reports/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/reports/state-of-kratom-regulation-2026-year-end/",
+      "words": "The State of Kratom Regulation: 2026 Year-End Report",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/reports/state-of-kratom-regulation-2026-year-end/",
+      "words": "a 2024 law",
+      "on": [
+        "/briefings/cdc-kratom-poison-center-calls-surge/"
+      ],
+      "result": "holds"
+    }
+  ],
+  "digest": "sha256:f154cc7bbfe89065e2e879553dacf9f6dfc2665d68845eed1e4271b889f44d60"
+}

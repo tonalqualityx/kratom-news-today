@@ -29,7 +29,9 @@ fresh_repo() {
   cp "$HERE/scripts/validate.js" "$HERE/scripts/settle-links.py" "$HERE/scripts/listing-pages.js" "$T/repo/scripts/"
   echo "# the gate file before" > "$T/repo/scripts/care_gate.py"
   [ -n "${LIST_SIZE:-}" ] && mkdir -p "$T/repo/src/regulation" &&
-    printf -- '---\npagination:\n  size: %s\n---\n' "$LIST_SIZE" > "$T/repo/src/regulation/index.njk"
+    printf -- '---\nlayout: layouts/beat.njk\npagination:\n  size: %s\n---\n' "$LIST_SIZE" > "$T/repo/src/regulation/index.njk"
+  [ -n "${AD_AT:-}" ] && mkdir -p "$T/repo/_includes/layouts" &&
+    sed "s/loop.index0 == [0-9]*/loop.index0 == $AD_AT/" "$HERE/_includes/layouts/beat.njk" > "$T/repo/_includes/layouts/beat.njk"
   printf -- '---\ntitle: "Old one"\nslug: "old-one"\ndate: "2026-12-01"\nsummary: "S."\ntags: ["regulation"]\nsources: []\nrelated_briefings: []\n---\n\nText.\n' > "$T/repo/content/briefings/2026-12-01-old-one.md"
   git -C "$T/repo" add -A
   git -C "$T/repo" -c user.name=t -c user.email=t@example.com commit -qm base
@@ -104,6 +106,15 @@ is "a day that adds no listing page names none" "$(grep -c '/page/' "$T/calls")"
 LIST_SIZE=1; run "0 -" one two; LIST_SIZE=""
 is "the plan names each new listing page" "$(head -1 "$T/calls" | grep -o 'new-page /regulation/[a-z0-9/]*' | xargs)" "new-page /regulation/page/2/ new-page /regulation/page/3/"
 is "the ad photo is recorded as decorative on each new listing page" "$(grep '^care keep' "$T/calls" | grep -o '/regulation/page/[0-9]/' | xargs)" "/regulation/page/2/ /regulation/page/3/"
+
+# A page already on the site that gets the shop ad today (Dec 29 2026: page 42 of Regulation, nothing published).
+LIST_SIZE=10; AD_AT=2; run "0 -" one two; AD_AT=1
+is "the plan names the page that shows the shop ad for the first time" "$(head -1 "$T/calls" | grep -o -- '--pages /[a-z0-9/]*' | xargs)" "--pages /regulation/"
+is "its ad photo and share image are answered" "$(grep '^care keep' "$T/calls" | grep -o '[a-z-]*:/regulation/' | xargs)" "image-alt:/regulation/ share-image:/regulation/"
+run "0 -" one two; is "a story short of the ad names that page too" "$(head -1 "$T/calls" | grep -c -- '--pages')" "1"
+AD_AT=0; run "0 -" one two; is "a page that had the ad already is not named" "$(head -1 "$T/calls" | grep -c -- '--pages')" "0"
+AD_AT=3; run "0 -" one two; is "a page still too short for the ad is not named" "$(head -1 "$T/calls" | grep -c -- '--pages')" "0"
+LIST_SIZE=""; AD_AT=""
 
 cp "$T/posts/two/content.md" "$T/two.md"; echo '![](/assets/x.png)' >> "$T/posts/two/content.md"
 run "0 -" one two

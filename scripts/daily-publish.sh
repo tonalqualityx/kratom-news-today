@@ -618,20 +618,25 @@ briefing_file() {   # the file name a story takes in content/briefings/
   echo "$d-$1.md"
 }
 
-# The numbered listing pages today's stories add (a story that takes a list past its last page makes a new one).
-new_listing_pages() {
+# The listing pages today's stories bring into a list: new numbered pages (a story that takes a list past its last page
+# makes one), or with --with-feed-ad the pages that now have enough stories to show the shop ad.
+new_listing_pages() {   # new_listing_pages [--with-feed-ad]
   local s drafts=() before after
   for s in "${GOOD[@]}"; do drafts+=("$TROUBADOR_POSTS/$s/content.md"); done
-  before=$(node "$SITE_DIR/scripts/listing-pages.js" "$SITE_DIR") &&
-    after=$(node "$SITE_DIR/scripts/listing-pages.js" "$SITE_DIR" "${drafts[@]}") || return 1
+  before=$(node "$SITE_DIR/scripts/listing-pages.js" "$@" "$SITE_DIR") &&
+    after=$(node "$SITE_DIR/scripts/listing-pages.js" "$@" "$SITE_DIR" "${drafts[@]}") || return 1
   grep -vxF -f <(echo "$before") <<< "$after" | grep . || true
 }
 
 plan_stories() {   # the plan comes before the stories are in the site; --late when main holds something not live yet
-  local s pages=() listings
+  local s pages=() listings ads
   for s in "${GOOD[@]}"; do pages+=(--new-page "/briefings/$s/"); done
   listings=$(new_listing_pages) || return 1
   for s in $listings; do pages+=(--new-page "$s"); done
+  # A listing page already on the site that shows the shop ad for the first time: its picture is new to that page.
+  ads=$(new_listing_pages --with-feed-ad) || return 1
+  ads=$(grep -vxF -f <(echo "$listings") <<< "$ads" | grep . || true)
+  for s in $ads; do pages+=(--pages "$s"); done
   care care plan --root "$SITE_DIR" --job "$CARE_JOB" --kind article --kind photo "${pages[@]}" "$@" \
     --ask "Daily briefings: $(echo "${GOOD[*]}" | cut -c1-280)" || return 1
   # The shop ad's photo has an empty description on purpose: the words and the logo in the same link name it. The check
@@ -641,9 +646,13 @@ plan_stories() {   # the plan comes before the stories are in the site; --late w
     care care keep --root "$SITE_DIR" --job "$CARE_JOB" --need "image-alt:/briefings/$s/" \
       --why "The shop ad's photo is decorative: the ad's own words and logo name it." || return 1
   done
-  for s in $listings; do   # a listing page's only pictures are the site's own: the ads
+  for s in $listings $ads; do   # a listing page's only pictures are the site's own: the ads
     care care keep --root "$SITE_DIR" --job "$CARE_JOB" --need "image-alt:$s" \
       --why "The shop ad's photo is decorative: the ad's own words and logo name it." || return 1
+  done
+  for s in $ads; do
+    care care keep --root "$SITE_DIR" --job "$CARE_JOB" --need "share-image:$s" \
+      --why "The new picture is the shop ad, not the page's own: the share image stays." || return 1
   done
 }
 

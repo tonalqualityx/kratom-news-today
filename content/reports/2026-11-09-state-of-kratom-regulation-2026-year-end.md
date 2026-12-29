@@ -501,6 +501,8 @@ Research for this edition found errors in the June 12 report and its dataset. Th
 - **Michigan.** HB 5537 passed the House on March 18, not in May.
 - **Kansas.** Kratom News Today described HB 2365 as a kratom ban. The enrolled text schedules 7-OH and does not name mitragynine or kratom leaf.
 
+<a id="methodology"></a>
+
 ## Methodology
 
 **Scope and window.** This edition covers federal, state and notable local kratom regulatory activity in the United States from June 12 through November 9, 2026, and gives a status for all 50 states and the District of Columbia as of November 9.

@@ -793,12 +793,12 @@
    "model": "opus medium"
   },
   "/": {
-   "version": "dc77402e7fb92d81a24d98760c18193f4cdeb0b5a7f0b732087942969b4a4064",
+   "version": "c63849e8741ab7109173068a22fd95e90b31df435d923b0799722a1075e7eaea",
    "sales_page": false,
-   "why_page": "This is the front page of a news site whose job is to get visitors to read kratom news briefings, with a newsletter signup and labeled sponsor ads as secondary elements.",
+   "why_page": "This is the front page of a news site: its job is to have visitors read kratom news briefings, with a free email signup and labeled sponsor ads as side elements.",
    "passed": true,
    "results": [],
-   "reviewed": "2026-12-27",
+   "reviewed": "2026-12-30",
    "model": "opus medium"
   },
   "/regulation/page/42/": {
@@ -808,6 +808,15 @@
    "passed": true,
    "results": [],
    "reviewed": "2026-12-27",
+   "model": "opus medium"
+  },
+  "/archive/page/23/": {
+   "version": "95a28c4bfa1eb6d0e57ed95ca3ed46e4bdc8ead9d853ef814c9e380d190ec340",
+   "sales_page": false,
+   "why_page": "It is a paginated archive of news briefings on a news site, listing articles to read with nothing to buy, book or ask for.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2026-12-30",
    "model": "opus medium"
   }
  },

@@ -793,12 +793,12 @@
    "model": "opus medium"
   },
   "/": {
-   "version": "c63849e8741ab7109173068a22fd95e90b31df435d923b0799722a1075e7eaea",
+   "version": "ff4f5b6c09eb800e49375d8a48f021292b4324fa3d5dce9583e60ba8ed9be440",
    "sales_page": false,
-   "why_page": "This is the front page of a news site: its job is to have visitors read kratom news briefings, with a free email signup and labeled sponsor ads as side elements.",
+   "why_page": "This is the home page of a news publication whose job is to give readers news briefings and an email newsletter, with the only shopping links being labelled sponsored ads.",
    "passed": true,
    "results": [],
-   "reviewed": "2026-12-30",
+   "reviewed": "2026-12-31",
    "model": "opus medium"
   },
   "/regulation/page/42/": {

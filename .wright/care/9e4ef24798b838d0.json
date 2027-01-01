@@ -1,0 +1,3601 @@
+{
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "schema": 1,
+  "outcome": "passed",
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": null,
+  "route": "job",
+  "job": "knt-daily-publish",
+  "asked": "Daily briefings: missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg north-chicago-illinois-bans-sale-delivery-natural-synt",
+  "planned": "before",
+  "planned_at": "2027-01-01T12:56:58Z",
+  "checked_at": "2027-01-01T12:59:58Z",
+  "base": {
+    "commit": "6ecfed90b97fa93b8de27d2fe213fbd66f2eac49",
+    "source": "91a38762782ec357871439ee37bca9e16c0809dea230b6ff8178423178351d17",
+    "how": "live-file"
+  },
+  "source": "9e4ef24798b838d092c90a1c45b91e59df03354749b9581a7476110c3c92bd34",
+  "commit": "cd43519c826c078a8f8f1525fb081726839297bd",
+  "kinds": [
+    {
+      "kind": "article",
+      "from": "plan"
+    },
+    {
+      "kind": "photo",
+      "from": "plan"
+    }
+  ],
+  "pages": [
+    {
+      "page": "/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/archive/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/10/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/11/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/12/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/13/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/14/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/15/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/16/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/17/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/18/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/19/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/2/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/20/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/21/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/22/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/23/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/3/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/4/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/5/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/6/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/7/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/8/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/archive/page/9/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "change": "new",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "change": "new",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "change": "new",
+      "checked": "full"
+    },
+    {
+      "page": "/regulation/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/10/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/11/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/12/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/13/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/14/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/15/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/16/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/17/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/18/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/19/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/2/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/20/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/21/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/22/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/23/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/24/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/25/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/26/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/27/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/28/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/29/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/3/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/30/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/31/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/32/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/33/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/34/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/35/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/36/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/37/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/38/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/39/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/4/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/40/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/41/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/42/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/43/",
+      "change": "new",
+      "checked": "full"
+    },
+    {
+      "page": "/regulation/page/5/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/6/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/7/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/8/",
+      "change": "changed",
+      "checked": "static"
+    },
+    {
+      "page": "/regulation/page/9/",
+      "change": "changed",
+      "checked": "static"
+    }
+  ],
+  "needs": [
+    {
+      "id": "title:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "title",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Missouri Senators File Bills to Ban High-7-OH Kratom Products",
+      "why": null
+    },
+    {
+      "id": "title:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "title",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Mobile County, Alabama Seizes 1,000 Suspected Kratom Packages",
+      "why": null
+    },
+    {
+      "id": "title:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "title",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "North Chicago, Illinois Bans Natural and Synthetic Kratom Sales",
+      "why": null
+    },
+    {
+      "id": "title:/regulation/page/43/",
+      "need": "title",
+      "page": "/regulation/page/43/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Regulation — Kratom News Today",
+      "why": null
+    },
+    {
+      "id": "description:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "description",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Missouri Sens. Mike Henderson and Maggie Nurrenbern have prefiled bills that would prohibit kratom products containing more than 800 parts per million of 7-hydroxymitragynine (7-OH), the Missouri Inde",
+      "why": null
+    },
+    {
+      "id": "description:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "description",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Investigators in Mobile County, Alabama, seized about 1,000 packages of suspected kratom-related products from four gas stations on December 30, 2026, FOX10 reported. Coverage of the seizure does not ",
+      "why": null
+    },
+    {
+      "id": "description:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "description",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "North Chicago, Illinois voted to prohibit the sale or delivery of natural and synthesized kratom, the Daily Herald reported on December 31, 2026. Violations can bring fines of up to $750 plus costs fo",
+      "why": null
+    },
+    {
+      "id": "description:/regulation/page/43/",
+      "need": "description",
+      "page": "/regulation/page/43/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+      "why": null
+    },
+    {
+      "id": "share-text:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "share-text",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Missouri Senators File Bills to Ban High-7-OH Kratom Products | Missouri Sens. Mike Henderson and Maggie Nurrenbern have prefiled bills that would prohibit kratom products containing more than 800 par",
+      "why": null
+    },
+    {
+      "id": "share-text:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "share-text",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Mobile County, Alabama Seizes 1,000 Suspected Kratom Packages | Investigators in Mobile County, Alabama, seized about 1,000 packages of suspected kratom-related products from four gas stations on Dece",
+      "why": null
+    },
+    {
+      "id": "share-text:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "share-text",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "North Chicago, Illinois Bans Natural and Synthetic Kratom Sales | North Chicago, Illinois voted to prohibit the sale or delivery of natural and synthesized kratom, the Daily Herald reported on Decembe",
+      "why": null
+    },
+    {
+      "id": "share-text:/regulation/page/43/",
+      "need": "share-text",
+      "page": "/regulation/page/43/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "Regulation | Kratom regulation coverage: FDA actions, state legislation, court decisions, and enforcement.",
+      "why": null
+    },
+    {
+      "id": "share-image:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "share-image",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "https://kratomnewstoday.com/assets/og-images/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent.png",
+      "why": null
+    },
+    {
+      "id": "share-image:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "share-image",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "https://kratomnewstoday.com/assets/og-images/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg.png",
+      "why": null
+    },
+    {
+      "id": "share-image:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "share-image",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "https://kratomnewstoday.com/assets/og-images/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald.png",
+      "why": null
+    },
+    {
+      "id": "share-image:/regulation/page/43/",
+      "need": "share-image",
+      "page": "/regulation/page/43/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "https://kratomnewstoday.com/assets/default-og.png",
+      "why": null
+    },
+    {
+      "id": "schema-type:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "schema-type",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "BreadcrumbList, CreativeWork, ImageObject, ListItem, NewsArticle, NewsMediaOrganization",
+      "why": null
+    },
+    {
+      "id": "schema-type:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "schema-type",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "BreadcrumbList, CreativeWork, ImageObject, ListItem, NewsArticle, NewsMediaOrganization",
+      "why": null
+    },
+    {
+      "id": "schema-type:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "schema-type",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "BreadcrumbList, CreativeWork, ImageObject, ListItem, NewsArticle, NewsMediaOrganization",
+      "why": null
+    },
+    {
+      "id": "schema-type:/regulation/page/43/",
+      "need": "schema-type",
+      "page": "/regulation/page/43/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "NewsMediaOrganization, Organization",
+      "why": null
+    },
+    {
+      "id": "sitemap:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "sitemap",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "listed",
+      "why": null
+    },
+    {
+      "id": "sitemap:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "sitemap",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "listed",
+      "why": null
+    },
+    {
+      "id": "sitemap:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "sitemap",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "listed",
+      "why": null
+    },
+    {
+      "id": "sitemap:/regulation/page/43/",
+      "need": "sitemap",
+      "page": "/regulation/page/43/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "listed",
+      "why": null
+    },
+    {
+      "id": "internal-link:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "internal-link",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "/, /archive/, /briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/, /regulation/",
+      "why": null
+    },
+    {
+      "id": "internal-link:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "internal-link",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "/, /archive/, /regulation/",
+      "why": null
+    },
+    {
+      "id": "internal-link:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "internal-link",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "/, /archive/, /briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/, /regulation/",
+      "why": null
+    },
+    {
+      "id": "internal-link:/regulation/page/43/",
+      "need": "internal-link",
+      "page": "/regulation/page/43/",
+      "group": "search",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "/regulation/page/42/",
+      "why": null
+    },
+    {
+      "id": "headings:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "headings",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Missouri Senators File Bills to Ban High-7-OH Kratom Products; h2 The federal order and the state investigation; h2 Joplin turned down a local ban; h2 Sources",
+      "why": null
+    },
+    {
+      "id": "headings:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "headings",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Mobile County, Alabama Seizes 1,000 Suspected Kratom Packages; h2 Detectives are reviewing store inventory; h2 Other Alabama seizures; h2 Sources",
+      "why": null
+    },
+    {
+      "id": "headings:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "headings",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "h1 North Chicago, Illinois Bans Natural and Synthetic Kratom Sales; h2 Other Illinois towns have set their own rules; h2 The federal order leaves natural leaf unscheduled; h2 Sources",
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/43/",
+      "need": "headings",
+      "page": "/regulation/page/43/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Trump Floats Federal Approval for 'Natural 7-OH,' Pivoting From Administration's Scheduling Push; h3 Washington Local Governments Fill Kratom Regulatory Va",
+      "why": null
+    },
+    {
+      "id": "image-alt:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "image-alt",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "kept",
+      "before": null,
+      "after": "Kratom News Today; Herba Re-Leaf",
+      "why": "The shop ad's photo is decorative: the ad's own words and logo name it."
+    },
+    {
+      "id": "image-alt:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "image-alt",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "kept",
+      "before": null,
+      "after": "Kratom News Today; Herba Re-Leaf",
+      "why": "The shop ad's photo is decorative: the ad's own words and logo name it."
+    },
+    {
+      "id": "image-alt:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "image-alt",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "kept",
+      "before": null,
+      "after": "Kratom News Today; Herba Re-Leaf",
+      "why": "The shop ad's photo is decorative: the ad's own words and logo name it."
+    },
+    {
+      "id": "image-alt:/regulation/page/43/",
+      "need": "image-alt",
+      "page": "/regulation/page/43/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "kept",
+      "before": null,
+      "after": "Kratom News Today; Herba Re-Leaf",
+      "why": "The shop ad's photo is decorative: the ad's own words and logo name it."
+    },
+    {
+      "id": "image-size:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "image-size",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "images",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "logo.svg, lXvnFyW-71-200.webp, C7FWuc1w6J-120.webp",
+      "why": null
+    },
+    {
+      "id": "image-size:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "image-size",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "images",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "logo.svg, lXvnFyW-71-200.webp, C7FWuc1w6J-120.webp",
+      "why": null
+    },
+    {
+      "id": "image-size:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "image-size",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "images",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "logo.svg, lXvnFyW-71-200.webp, C7FWuc1w6J-120.webp",
+      "why": null
+    },
+    {
+      "id": "image-size:/regulation/page/43/",
+      "need": "image-size",
+      "page": "/regulation/page/43/",
+      "group": "images",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": "logo.svg, lXvnFyW-71-200.webp, C7FWuc1w6J-120.webp",
+      "why": null
+    },
+    {
+      "id": "headings:/",
+      "need": "headings",
+      "page": "/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Missouri Senators File Bills to Ban High-7-OH Kratom Products; h2 Recent Briefings; h3 Mobile County, Alabama Seizes 1,000 Suspected Kratom Packages; h3 North Chicago, Illinois Bans Natural and Syn",
+      "why": null
+    },
+    {
+      "id": "link-names:/",
+      "need": "link-names",
+      "page": "/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/",
+      "need": "headings",
+      "page": "/archive/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Missouri Senators File Bills to Ban High-7-OH Kratom Products; h3 Mobile County, Alabama Seizes 1,000 Suspected Kratom Packages",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/",
+      "need": "link-names",
+      "page": "/archive/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/10/",
+      "need": "headings",
+      "page": "/archive/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 New York Assemblyman Brian Maher Urges Gov. Kathy Hochul to Sign the Synthetic Kratom Bill That Passed Both Chambers in June, Which Would Prohibit Sales of Products Co",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/10/",
+      "need": "link-names",
+      "page": "/archive/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/10/",
+      "need": "schema-facts",
+      "page": "/archive/page/10/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/11/",
+      "need": "headings",
+      "page": "/archive/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Castle Rock, Colorado Gives Final 6-1 Approval to Its Retail Kratom Sales Ban on October 6, Effective in November With Fines of Up to $2,650 and Up to a Year in Jail P",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/11/",
+      "need": "link-names",
+      "page": "/archive/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/11/",
+      "need": "schema-facts",
+      "page": "/archive/page/11/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/12/",
+      "need": "headings",
+      "page": "/archive/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Washington Poison Center Issues a Safety Alert on Counterfeit 'Cat's Claw' Supplements Found to Contain Undisclosed 7-OH, MGM-15, and Mitragynine Pseudoindoxyl, Saying",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/12/",
+      "need": "link-names",
+      "page": "/archive/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/13/",
+      "need": "headings",
+      "page": "/archive/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 STAT Reports Experts Agree Kratom and 7-OH Should Be Regulated but Split on How, With Alameda Health System's Andrew Herring Saying 'Make It Illegal,' UNC's Nabarun Da",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/13/",
+      "need": "link-names",
+      "page": "/archive/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/14/",
+      "need": "headings",
+      "page": "/archive/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Fulton County, Georgia Commissioners Back a Resolution Calling for a Statewide Ban on Synthetic Kratom and for Natural Kratom to Be Sold Only Behind Pharmacy Counters,",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/14/",
+      "need": "link-names",
+      "page": "/archive/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/15/",
+      "need": "headings",
+      "page": "/archive/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Czech Cabinet Approves 'Lex Kratom' Amendment Raising the Purchase Age to 21, Banning Online and Cross-Border Sales, Adding an Excise Tax of CZK 2 to 20 Per Gram, and ",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/15/",
+      "need": "link-names",
+      "page": "/archive/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/16/",
+      "need": "headings",
+      "page": "/archive/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Massachusetts Kratom Ban Meets 'Quiet Compliance' as Local Health Officials Report Little Pushback and a Salem Shop Owner Suing the State Says He Cannot Survive Two Mo",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/16/",
+      "need": "link-names",
+      "page": "/archive/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/16/",
+      "need": "schema-facts",
+      "page": "/archive/page/16/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/17/",
+      "need": "headings",
+      "page": "/archive/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Kansas City Kratom Company Destroys $10 Million in Products After DEA's Emergency Scheduling of Synthetic Compounds; h3 Massachusetts Emergency Kratom Ban Takes Effect",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/17/",
+      "need": "link-names",
+      "page": "/archive/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/17/",
+      "need": "schema-facts",
+      "page": "/archive/page/17/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/18/",
+      "need": "headings",
+      "page": "/archive/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Study in Addiction Reports 65-Fold Rise in U.S. Poison Center Kratom Cases From 2010 to 2023; h3 DEA Temporary Scheduling Order for Concentrated 7-OH Remains Unpublish",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/18/",
+      "need": "link-names",
+      "page": "/archive/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/19/",
+      "need": "headings",
+      "page": "/archive/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 North Carolina House Delays Vote on Hemp and Kratom Bill Until After November as Governor Stein Objects to Its Kratom Provisions; h3 Dare County, North Carolina Approv",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/19/",
+      "need": "link-names",
+      "page": "/archive/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/2/",
+      "need": "headings",
+      "page": "/archive/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Rhode Island Health Department Updates Kratom Risk Materials; h3 Wisconsin Study Links Only Full Kratom Bans to Fewer Exposures",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/2/",
+      "need": "link-names",
+      "page": "/archive/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/20/",
+      "need": "headings",
+      "page": "/archive/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Mount Carmel, Illinois, Moves Toward Local Ban on Synthetic 7-OH Kratom Products; h3 Tennessee Sheriff Seizes 120 Units of Synthetic 7-OH Products in Van Buren County ",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/20/",
+      "need": "link-names",
+      "page": "/archive/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/21/",
+      "need": "headings",
+      "page": "/archive/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Kansas Officials Detail Kratom Enforcement Plans as July 1 Ban Approaches, Washington City Considers Its Own Prohibition; h3 Lawrence and Johnson County Prepare for Ju",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/21/",
+      "need": "link-names",
+      "page": "/archive/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/22/",
+      "need": "headings",
+      "page": "/archive/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Idaho Falls Bans Kratom Sales as Coroner Cites Six Deaths; Florida Family Sues Botanic Tonics Over Feel Free Extract; h3 CDC Reports 1,200 Percent Increase in Kratom-R",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/22/",
+      "need": "link-names",
+      "page": "/archive/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/23/",
+      "need": "headings",
+      "page": "/archive/page/23/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Ohio's Synthetic Kratom Ban Takes Effect as Board of Pharmacy Weighs Extending Restrictions to Natural Leaf; h3 New Hampshire House Passes Bill Targeting Enhanced 7-OH",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/23/",
+      "need": "link-names",
+      "page": "/archive/page/23/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/3/",
+      "need": "headings",
+      "page": "/archive/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Wayne, Michigan Adopts Ban on Natural and Synthetic Kratom Sales; h3 Arizona Prosecutors Tell Retailers to Check Shelves for 7-OH",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/3/",
+      "need": "link-names",
+      "page": "/archive/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/4/",
+      "need": "headings",
+      "page": "/archive/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 QuickMD Reports Kratom and 7-OH Treatment Visits Top 200,000; h3 DEA's Schedule I Orders on Enhanced 7-OH and MGPI Take Effect",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/4/",
+      "need": "link-names",
+      "page": "/archive/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/5/",
+      "need": "headings",
+      "page": "/archive/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Sequim, Washington Advances Ban on Kratom Sales and Advertising; h3 Staten Island DA Urges Kratom Ban Beyond New York's 7-OH Limits",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/5/",
+      "need": "link-names",
+      "page": "/archive/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/6/",
+      "need": "headings",
+      "page": "/archive/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Town of Amsterdam, New York Bans Kratom Sales; h3 7-HOPE Alliance Files Two DEA Petitions on Proposed 7-OH Order",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/6/",
+      "need": "link-names",
+      "page": "/archive/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/7/",
+      "need": "headings",
+      "page": "/archive/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Grassley, Seven Senators Ask DEA to Reconsider 7-OH Threshold; h3 Reason Foundation Paper Urges States to Regulate Kratom",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/7/",
+      "need": "link-names",
+      "page": "/archive/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/8/",
+      "need": "headings",
+      "page": "/archive/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 Arkansas Gas Station Owner Faces Felony Charge Over 62 Kratom Pills; h3 LA County Medical Examiner Ties Southwest Passenger Death to 7-OH",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/8/",
+      "need": "link-names",
+      "page": "/archive/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/8/",
+      "need": "schema-facts",
+      "page": "/archive/page/8/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/archive/page/9/",
+      "need": "headings",
+      "page": "/archive/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Archive; h2 All briefings; h3 California Governor's Office Says the Department of Public Health Has Embargoed or Destroyed Approximately $10 Million in Kratom and 7-OH Products and Is Pursuing Lega",
+      "why": null
+    },
+    {
+      "id": "link-names:/archive/page/9/",
+      "need": "link-names",
+      "page": "/archive/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/archive/page/9/",
+      "need": "schema-facts",
+      "page": "/archive/page/9/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "form-labels:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "form-labels",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "need": "link-names",
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "form-labels:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "form-labels",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "need": "link-names",
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "form-labels:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "form-labels",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "need": "link-names",
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/",
+      "need": "headings",
+      "page": "/regulation/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Missouri Senators File Bills to Ban High-7-OH Kratom Products; h3 Mobile County, Alabama Seizes 1,000 Suspected Kratom Packages",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/",
+      "need": "link-names",
+      "page": "/regulation/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/10/",
+      "need": "headings",
+      "page": "/regulation/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Town of Amsterdam, New York Bans Kratom Sales; h3 7-HOPE Alliance Files Two DEA Petitions on Proposed 7-OH Order",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/10/",
+      "need": "link-names",
+      "page": "/regulation/page/10/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/11/",
+      "need": "headings",
+      "page": "/regulation/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 American Kratom Association Asks Grassley for Forensic Evidence; h3 Gainesville, Georgia Bars Alcohol Retailers From Selling Kratom",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/11/",
+      "need": "link-names",
+      "page": "/regulation/page/11/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/12/",
+      "need": "headings",
+      "page": "/regulation/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Grassley, Seven Senators Ask DEA to Reconsider 7-OH Threshold; h3 Reason Foundation Paper Urges States to Regulate Kratom",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/12/",
+      "need": "link-names",
+      "page": "/regulation/page/12/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/13/",
+      "need": "headings",
+      "page": "/regulation/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Philadelphia Kratom Ban Lawsuit Moves to Federal Court; h3 New Hampshire Senator Proposes Schedule I Status for Kratom",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/13/",
+      "need": "link-names",
+      "page": "/regulation/page/13/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/14/",
+      "need": "headings",
+      "page": "/regulation/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Arkansas Gas Station Owner Faces Felony Charge Over 62 Kratom Pills; h3 LA County Medical Examiner Ties Southwest Passenger Death to 7-OH",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/14/",
+      "need": "link-names",
+      "page": "/regulation/page/14/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/15/",
+      "need": "headings",
+      "page": "/regulation/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Humboldt County Drug Task Force Serves Search Warrants on Three Eureka Smoke Shops, Seizes Kratom and 7-OH Drinks and Pills Along With Flavored Tobacco, an",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/15/",
+      "need": "link-names",
+      "page": "/regulation/page/15/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/15/",
+      "need": "schema-facts",
+      "page": "/regulation/page/15/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/16/",
+      "need": "headings",
+      "page": "/regulation/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 California Governor's Office Says the Department of Public Health Has Embargoed or Destroyed Approximately $10 Million in Kratom and 7-OH Products and Is P",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/16/",
+      "need": "link-names",
+      "page": "/regulation/page/16/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/16/",
+      "need": "schema-facts",
+      "page": "/regulation/page/16/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/17/",
+      "need": "headings",
+      "page": "/regulation/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 A University of Mississippi Natural Products Center Preprint Reports Undeclared Kratom Alkaloids in All 46 Products Labeled 'Cat's Claw' Bought Online and ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/17/",
+      "need": "link-names",
+      "page": "/regulation/page/17/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/17/",
+      "need": "schema-facts",
+      "page": "/regulation/page/17/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/18/",
+      "need": "headings",
+      "page": "/regulation/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Georgia Attorney General Chris Carr Tells the House Blue-Ribbon Study Committee That Convenience Stores Should Pull Kratom Products 'Today' and Asks Lawmak",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/18/",
+      "need": "link-names",
+      "page": "/regulation/page/18/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/19/",
+      "need": "headings",
+      "page": "/regulation/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 American Kratom Association's Mac Haddow Tells Gizmodo the Group Is 'Absolutely Supportive' of the DEA Scheduling Synthetic 7-OH Products, Calls for an Amn",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/19/",
+      "need": "link-names",
+      "page": "/regulation/page/19/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/2/",
+      "need": "headings",
+      "page": "/regulation/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Two Idaho Counties Ban Kratom Sales; h3 South Carolina Bill Would Put Mitragynine in Schedule I",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/2/",
+      "need": "link-names",
+      "page": "/regulation/page/2/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/20/",
+      "need": "headings",
+      "page": "/regulation/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Austin Police 'Highly Recommends That Citizens Not Consume Products Labeled as Containing 7-OH,' Spokesperson Clara Ash Says, Citing FDA Warnings on Concen",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/20/",
+      "need": "link-names",
+      "page": "/regulation/page/20/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/20/",
+      "need": "schema-facts",
+      "page": "/regulation/page/20/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/21/",
+      "need": "headings",
+      "page": "/regulation/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 New York Post Reports the American Kratom Association Has Spent More Than $1 Million on Federal Lobbying Over a Decade, Including $443,000 in 2026, and Tha",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/21/",
+      "need": "link-names",
+      "page": "/regulation/page/21/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/21/",
+      "need": "schema-facts",
+      "page": "/regulation/page/21/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/22/",
+      "need": "headings",
+      "page": "/regulation/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Pennsylvania House Votes 202-0 to Pass HB 2657, Rep. Bridget Kosierowski's Kratom Regulation Bill, Which as Amended Would Limit Natural Kratom Products to ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/22/",
+      "need": "link-names",
+      "page": "/regulation/page/22/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/23/",
+      "need": "headings",
+      "page": "/regulation/page/23/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Shelby County District Attorney Steve Mulroy and the West Tennessee Violent Crime and Drug Task Force Announce the Seizure of Nearly 30,000 Packages of Kra",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/23/",
+      "need": "link-names",
+      "page": "/regulation/page/23/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/24/",
+      "need": "headings",
+      "page": "/regulation/page/24/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Georgia's House Blue-Ribbon Study Committee on Youth Exposure to Kratom Hears Testimony at the University of Georgia in Athens, Where Chairman Rick Townsen",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/24/",
+      "need": "link-names",
+      "page": "/regulation/page/24/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/24/",
+      "need": "schema-facts",
+      "page": "/regulation/page/24/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/25/",
+      "need": "headings",
+      "page": "/regulation/page/25/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Colorado Attorney General Phil Weiser Announces $152,000 Settlement With DNB Distro and the 15-Store Million Smoke N Vape Chain Over Kratom Products That E",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/25/",
+      "need": "link-names",
+      "page": "/regulation/page/25/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/25/",
+      "need": "schema-facts",
+      "page": "/regulation/page/25/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/26/",
+      "need": "headings",
+      "page": "/regulation/page/26/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Marion County, Florida Commissioners Unanimously Adopt a 1,500-Foot Buffer Keeping New Smoke, Vape, and Kratom Shops Away From Schools, Daycares, Churches,",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/26/",
+      "need": "link-names",
+      "page": "/regulation/page/26/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/26/",
+      "need": "schema-facts",
+      "page": "/regulation/page/26/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/27/",
+      "need": "headings",
+      "page": "/regulation/page/27/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Czech Cabinet Approves 'Lex Kratom' Amendment Raising the Purchase Age to 21, Banning Online and Cross-Border Sales, Adding an Excise Tax of CZK 2 to 20 Pe",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/27/",
+      "need": "link-names",
+      "page": "/regulation/page/27/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/28/",
+      "need": "headings",
+      "page": "/regulation/page/28/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 medRxiv Preprint From FDA, Uniformed Services University, and University of Colorado Cardiologists Reports Disproportionate Ventricular Arrhythmia and QTc-",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/28/",
+      "need": "link-names",
+      "page": "/regulation/page/28/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/29/",
+      "need": "headings",
+      "page": "/regulation/page/29/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Ulster County Committee Delays Vote on Concentrated and Synthetic Kratom Ban at County Executive's Request, Citing 'Fast-Moving' State and Federal Action; ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/29/",
+      "need": "link-names",
+      "page": "/regulation/page/29/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/3/",
+      "need": "headings",
+      "page": "/regulation/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Rhode Island Health Department Updates Kratom Risk Materials; h3 Wisconsin Study Links Only Full Kratom Bans to Fewer Exposures",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/3/",
+      "need": "link-names",
+      "page": "/regulation/page/3/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/30/",
+      "need": "headings",
+      "page": "/regulation/page/30/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Newsom Administration Says Enforcement Has Removed Nearly 15,300 Illegal Hemp, Kratom, and 7-OH Products From California Store Shelves; h3 Naperville City ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/30/",
+      "need": "link-names",
+      "page": "/regulation/page/30/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/31/",
+      "need": "headings",
+      "page": "/regulation/page/31/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 North Dakota Legislature Prepares for Kratom Special Session With Public Testimony Set for Tuesday; h3 Oneida County Executive Signs Countywide Kratom Sale",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/31/",
+      "need": "link-names",
+      "page": "/regulation/page/31/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/32/",
+      "need": "headings",
+      "page": "/regulation/page/32/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 American Kratom Association Files Formal Complaint Over Georgia Kratom Study Committee Chairman's Conduct; h3 Albany County Announces Public Health Order B",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/32/",
+      "need": "link-names",
+      "page": "/regulation/page/32/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/32/",
+      "need": "schema-facts",
+      "page": "/regulation/page/32/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/33/",
+      "need": "headings",
+      "page": "/regulation/page/33/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 LFTD Partners Tells Investors Pending 7-OH Scheduling Could Cut Revenue Roughly in Half, Records $1.4 Million Kratom Inventory Reserve; h3 Four Kratom Bill",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/33/",
+      "need": "link-names",
+      "page": "/regulation/page/33/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "schema-facts:/regulation/page/33/",
+      "need": "schema-facts",
+      "page": "/regulation/page/33/",
+      "group": "search",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/34/",
+      "need": "headings",
+      "page": "/regulation/page/34/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Senator Moreno Introduces Bill to Permanently Schedule Synthetic 7-OH and Kratom-Derived Analogs; h3 Missouri Attorney General Bars Green Dragon and Its Ow",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/34/",
+      "need": "link-names",
+      "page": "/regulation/page/34/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/35/",
+      "need": "headings",
+      "page": "/regulation/page/35/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 North Dakota Governor Orders Statewide Ban on All Kratom Products Effective August 5, Calls September 2 Special Session; h3 Two Florida Adults Charged With",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/35/",
+      "need": "link-names",
+      "page": "/regulation/page/35/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/36/",
+      "need": "headings",
+      "page": "/regulation/page/36/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 North Carolina Law Enforcement Leaders Press House to Pass Bill Regulating Kratom Alongside Hemp THC and Xylazine; h3 Dauphin County Coroner Issues Kratom ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/36/",
+      "need": "link-names",
+      "page": "/regulation/page/36/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/37/",
+      "need": "headings",
+      "page": "/regulation/page/37/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Tisbury Becomes Second Martha's Vineyard Town to Ban Kratom Sales; h3 Kitsap Public Health District Board Reviews Kratom Safety Data as Washington Remains ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/37/",
+      "need": "link-names",
+      "page": "/regulation/page/37/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/38/",
+      "need": "headings",
+      "page": "/regulation/page/38/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 American Kratom Association Endorses DEA Scheduling of Concentrated 7-OH Products; h3 DEA Sets August 5 as Earliest Date for 7-OH Scheduling Order, With No",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/38/",
+      "need": "link-names",
+      "page": "/regulation/page/38/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/39/",
+      "need": "headings",
+      "page": "/regulation/page/39/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Kratom Industry Renews Federal Court Challenge to Utah Law, Arguing Beverage Manufacturing Is Impossible Under New Rules; h3 Idaho Coroner Seeks Countywide",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/39/",
+      "need": "link-names",
+      "page": "/regulation/page/39/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/4/",
+      "need": "headings",
+      "page": "/regulation/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Interviewed 7-OH Consumers Favor Regulation Over Criminalization; h3 Pennsylvania Opens Survey on Kratom and 7-OH Use Through January 15",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/4/",
+      "need": "link-names",
+      "page": "/regulation/page/4/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/40/",
+      "need": "headings",
+      "page": "/regulation/page/40/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Mattawa Becomes Third Grant County City to Ban Kratom Sales; h3 North Carolina Committee Advances Bill Banning Kratom Sales to Anyone Under 21",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/40/",
+      "need": "link-names",
+      "page": "/regulation/page/40/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/41/",
+      "need": "headings",
+      "page": "/regulation/page/41/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Government Drops Case Against Botanic Tonics as New York, Alabama Move on Kratom Restrictions; h3 Mayer Brown Maps Kratom Litigation Risk as South Dakota, ",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/41/",
+      "need": "link-names",
+      "page": "/regulation/page/41/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/42/",
+      "need": "headings",
+      "page": "/regulation/page/42/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 New York Governor Signs Kratom Age Limit and Warning Label Bills; Michigan House Passes Outright Ban; h3 Kansas Governor Signs 7-OH Scheduling Bill; Washin",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/42/",
+      "need": "link-names",
+      "page": "/regulation/page/42/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "form-labels:/regulation/page/43/",
+      "need": "form-labels",
+      "page": "/regulation/page/43/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/43/",
+      "need": "link-names",
+      "page": "/regulation/page/43/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/5/",
+      "need": "headings",
+      "page": "/regulation/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 South Carolina Points 7-OH Users to Treatment and Free Naloxone; h3 Proposed Settlement Covers Buyers of Krave Kratom and 7-OH Products",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/5/",
+      "need": "link-names",
+      "page": "/regulation/page/5/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/6/",
+      "need": "headings",
+      "page": "/regulation/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Columbia County, New York Bans Kratom, Natural Leaf Included; h3 Families and Kratom Users Plan Events Before Senate Kratom Hearing",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/6/",
+      "need": "link-names",
+      "page": "/regulation/page/6/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/7/",
+      "need": "headings",
+      "page": "/regulation/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Georgia Judge Asks Cook County to Bar Kratom Where Alcohol Is Sold; h3 Baltimore Defends Its Kratom Consumer Protection Lawsuit",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/7/",
+      "need": "link-names",
+      "page": "/regulation/page/7/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/8/",
+      "need": "headings",
+      "page": "/regulation/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Quincy, Washington Limits Kratom Sales to Adults 21 and Older; h3 Eureka Police Seize 99 Kratom Containers in Tobacco Shop Inspection",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/8/",
+      "need": "link-names",
+      "page": "/regulation/page/8/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "headings:/regulation/page/9/",
+      "need": "headings",
+      "page": "/regulation/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": "h1 Regulation; h2 Latest from Regulation; h3 Pocatello Police Set November 30 Deadline to End Kratom Sales; h3 CDC Report Describes San Francisco Death Involving MGM-15",
+      "why": null
+    },
+    {
+      "id": "link-names:/regulation/page/9/",
+      "need": "link-names",
+      "page": "/regulation/page/9/",
+      "group": "accessibility",
+      "from": "seen",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    }
+  ],
+  "nothing_needed": null,
+  "added": [],
+  "existing": [
+    {
+      "page": "/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "scores": [
+    {
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "before": null,
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "before": null,
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "before": null,
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/regulation/page/43/",
+      "before": null,
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": [],
+  "waived": [],
+  "audit_file": ".wright/audits/care-20270101T125958Z.json",
+  "checks": [
+    {
+      "name": "accessibility",
+      "tool": "axe-core",
+      "version": "4.11.1"
+    },
+    {
+      "name": "brand",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cached",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "headlines",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "image-fit",
+      "tool": "playwright",
+      "version": "1.60.0"
+    },
+    {
+      "name": "images",
+      "tool": "cwebp",
+      "version": "1.6.0"
+    },
+    {
+      "name": "lighthouse",
+      "tool": "lighthouse",
+      "version": "13.9.1"
+    },
+    {
+      "name": "promises",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "seo",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "text-over-image",
+      "tool": "playwright",
+      "version": "1.60.0"
+    }
+  ],
+  "machine": "bast",
+  "brand": {
+    "added": 0,
+    "existing": 14,
+    "fixed": 0,
+    "allowed": 0
+  },
+  "promises": [
+    {
+      "page": "/",
+      "words": "Home",
+      "on": [
+        "/about/",
+        "/archive/",
+        "/archive/page/10/",
+        "/archive/page/11/",
+        "/archive/page/12/",
+        "/archive/page/13/",
+        "/archive/page/14/",
+        "/archive/page/15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/",
+      "words": "Kratom News Today",
+      "on": [
+        "/about/",
+        "/archive/",
+        "/archive/page/10/",
+        "/archive/page/11/",
+        "/archive/page/12/",
+        "/archive/page/13/",
+        "/archive/page/14/",
+        "/archive/page/15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/",
+      "words": "← Back to Home",
+      "on": [
+        "/about/",
+        "/contact/",
+        "/corrections/",
+        "/editorial-policy/",
+        "/privacy/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/2/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/10/",
+      "words": "Next",
+      "on": [
+        "/archive/page/9/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/10/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/11/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/11/",
+      "words": "Next",
+      "on": [
+        "/archive/page/10/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/11/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/12/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/12/",
+      "words": "Next",
+      "on": [
+        "/archive/page/11/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/12/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/13/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/13/",
+      "words": "Next",
+      "on": [
+        "/archive/page/12/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/13/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/14/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/14/",
+      "words": "Next",
+      "on": [
+        "/archive/page/13/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/14/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/15/",
+      "words": "Next",
+      "on": [
+        "/archive/page/14/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/15/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/16/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/16/",
+      "words": "Next",
+      "on": [
+        "/archive/page/15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/16/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/17/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/17/",
+      "words": "Next",
+      "on": [
+        "/archive/page/16/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/17/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/18/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/18/",
+      "words": "Next",
+      "on": [
+        "/archive/page/17/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/18/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/19/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/19/",
+      "words": "Next",
+      "on": [
+        "/archive/page/18/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/19/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/20/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/2/",
+      "words": "Next",
+      "on": [
+        "/archive/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/2/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/3/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/20/",
+      "words": "Next",
+      "on": [
+        "/archive/page/19/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/20/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/21/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/21/",
+      "words": "Next",
+      "on": [
+        "/archive/page/20/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/21/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/22/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/22/",
+      "words": "Next",
+      "on": [
+        "/archive/page/21/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/22/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/23/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/23/",
+      "words": "Next",
+      "on": [
+        "/archive/page/22/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/3/",
+      "words": "Next",
+      "on": [
+        "/archive/page/2/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/3/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/4/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/4/",
+      "words": "Next",
+      "on": [
+        "/archive/page/3/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/4/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/5/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/5/",
+      "words": "Next",
+      "on": [
+        "/archive/page/4/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/5/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/6/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/6/",
+      "words": "Next",
+      "on": [
+        "/archive/page/5/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/6/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/7/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/7/",
+      "words": "Next",
+      "on": [
+        "/archive/page/6/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/7/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/8/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/8/",
+      "words": "Next",
+      "on": [
+        "/archive/page/7/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/8/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/9/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/9/",
+      "words": "Next",
+      "on": [
+        "/archive/page/8/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/archive/page/9/",
+      "words": "Previous",
+      "on": [
+        "/archive/page/10/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/alabama-ivey-taylor-marshall-kratom-disguised-as-drinks-operation-southern-shield-83-warrants-123000-doses-adfs-mitragynine/",
+      "words": "83 search warrants and the seizure of nearly 123,000 doses",
+      "on": [
+        "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/dea-7oh-mgpi-schedule-i-orders-take-effect-december-9-federal-register-raleigh-retailers-wral-stateline-901-poison-center-reports-new-jersey-s2271/",
+      "words": "in effect since December 9",
+      "on": [
+        "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/dea-7oh-mgpi-schedule-i-orders-take-effect-december-9-federal-register-raleigh-retailers-wral-stateline-901-poison-center-reports-new-jersey-s2271/",
+      "words": "in effect since December 9",
+      "on": [
+        "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/dupage-county-board-member-kari-galassi-concentrated-7oh-tablets-candy-packaging-gas-station-hinsdale-october-27-testing-warning-labels-packaging-restrictions-bans-darien-naperville-wheaton-hinsdale-journal/",
+      "words": "DuPage County Board Member Kari Galassi Tells the County Board She Found Concentrated 7-OH Tablets Packaged to Resemble ",
+      "on": [
+        "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/dupage-county-board-member-kari-galassi-concentrated-7oh-tablets-candy-packaging-gas-station-hinsdale-october-27-testing-warning-labels-packaging-restrictions-bans-darien-naperville-wheaton-hinsdale-journal/",
+      "words": "a DuPage County Board member's warning about concentrated 7-hydroxymitragynine (7-OH) tablets",
+      "on": [
+        "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/joplin-missouri-city-council-7-1-rejects-kratom-ban-backs-21-and-over-sales-minnesota-hanson-2027-regulation-bill-joplin-globe/",
+      "words": "voted 7-1 against banning kratom",
+      "on": [
+        "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/lawrence-county-alabama-coroner-norwood-three-deaths-kratom-mitragynine-toxicology-store-raids-100-pounds-moulton-advertiser/",
+      "words": "took about 100 pounds of product off store shelves",
+      "on": [
+        "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-attorney-general-hanaway-nine-more-civil-investigative-demands-31-total-cease-and-desist-kc-distro-karmic-genesis-concentrated-7oh-schedule-i-analogue-missouri-adopted-mgpi-mgm-15-september-25-vapor-maven-joplin/",
+      "words": "31 civil investigative demands",
+      "on": [
+        "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-sb-147-nurrenbern-kratom-sales-labeling-800-ppm-7oh-limit-2027-session-west-virginia-derivatives-bill/",
+      "words": "Senate Bill 147",
+      "on": [
+        "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "words": "Missouri Senators File Bills to Ban High-7-OH Kratom Products",
+      "on": [
+        "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "words": "Missouri Senators File Bills to Ban High-7-OH Kratom Products",
+      "on": [
+        "/archive/",
+        "/",
+        "/regulation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/missouri-senators-henderson-nurrenbern-bills-ban-kratom-above-800-ppm-7oh-schedule-i-proposal-missouri-independent/",
+      "words": "Read the full briefing",
+      "on": [
+        "/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/",
+      "words": "Mobile County, Alabama Seizes 1,000 Suspected Kratom Packages",
+      "on": [
+        "/archive/",
+        "/",
+        "/regulation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "words": "North Chicago, Illinois Bans Natural and Synthetic Kratom Sales",
+      "on": [
+        "/briefings/mobile-county-alabama-sheriff-seizes-1000-kratom-related-packages-four-gas-stations-search-warrants-fox10-wkrg/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/",
+      "words": "North Chicago, Illinois Bans Natural and Synthetic Kratom Sales",
+      "on": [
+        "/archive/",
+        "/",
+        "/regulation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/streator-illinois-council-approves-synthetic-kratom-ban-natural-leaf-over-21-concentration-limits-certificate-of-analysis-mclaughlin-bedei-effingham-county-unanimous-all-kratom-phenibut-7oh-ban-fines-250-750/",
+      "words": "banned synthetic kratom in October",
+      "on": [
+        "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/vernon-hills-illinois-approves-ban-kratom-products-7oh-derivatives-1000-fine-december-25-downers-grove-unanimous-chicago-tribune/",
+      "words": "approved a ban on kratom products",
+      "on": [
+        "/briefings/north-chicago-illinois-bans-sale-delivery-natural-synthetic-kratom-750-daily-fine-daily-herald/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/2/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/",
+      "words": "Regulation",
+      "on": [
+        "/about/",
+        "/archive/",
+        "/archive/page/10/",
+        "/archive/page/11/",
+        "/archive/page/12/",
+        "/archive/page/13/",
+        "/archive/page/14/",
+        "/archive/page/15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/",
+      "words": "regulation coverage",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026-year-end/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/",
+      "words": "regulation coverage",
+      "on": [
+        "/reports/state-of-kratom-regulation-2026/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/",
+      "words": "← Back to Regulation",
+      "on": [
+        "/briefings/60-minutes-kratom-report-deaths-industry-lobbying-haddow-brower-botanic-tonics-donations-makary-means-resignations-cbs/",
+        "/briefings/7-hope-alliance-condemns-dea-emergency-scheduling-7oh-criminalize-consumers-no-federal-testing-age-limit-labeling-standards/",
+        "/briefings/7-hope-alliance-files-two-dea-petitions-clarification-proposed-7oh-mgpi-temporary-schedule-i-thresholds-testing-methods-rush-subeck/",
+        "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+        "/briefings/aka-endorses-dea-7oh-scheduling-action/",
+        "/briefings/aka-federal-lawsuit-dea-emergency-scheduling-order/",
+        "/briefings/aka-formal-complaint-georgia-kratom-study-committee/",
+        "/briefings/aka-haddow-demands-new-york-times-correction-or-retraction-october-28-mgpi-article-sulzberger-combined-7oh-mgpi-threshold-100-to-1-ratio-notice-of-intent-not-final-order/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/10/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/9/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/10/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/11/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/11/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/10/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/11/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/12/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/12/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/11/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/12/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/13/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/13/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/12/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/13/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/14/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/14/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/13/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/14/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/15/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/14/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/15/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/16/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/16/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/15/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/16/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/17/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/17/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/16/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/17/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/18/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/18/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/17/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/18/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/19/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/19/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/18/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/19/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/20/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/2/",
+      "words": "Next",
+      "on": [
+        "/regulation/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/2/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/3/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/20/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/19/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/20/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/21/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/21/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/20/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/21/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/22/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/22/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/21/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/22/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/23/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/23/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/22/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/23/",
+      "words": "Previous",
+      "on": [
+        "/regulation/page/24/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/regulation/page/24/",
+      "words": "Next",
+      "on": [
+        "/regulation/page/23/"
+      ],
+      "result": "holds"
+    }
+  ],
+  "digest": "sha256:979fc162ecd9c55e4daeb15ac09b4996eded0622b22dbe328e6e51803a5cc56a"
+}

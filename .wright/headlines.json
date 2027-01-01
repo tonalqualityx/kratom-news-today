@@ -793,12 +793,12 @@
    "model": "opus medium"
   },
   "/": {
-   "version": "ff4f5b6c09eb800e49375d8a48f021292b4324fa3d5dce9583e60ba8ed9be440",
+   "version": "cddd576caee2a5531d8693806d02fd72bb37511e7aa71ec0cdcae28e5e7271f1",
    "sales_page": false,
-   "why_page": "This is the home page of a news publication whose job is to give readers news briefings and an email newsletter, with the only shopping links being labelled sponsored ads.",
+   "why_page": "It is the home page of a news publication whose job is to get visitors reading kratom news briefings, with a newsletter signup and labeled sponsor ads as secondary elements rather than an offer of its own to buy or book.",
    "passed": true,
    "results": [],
-   "reviewed": "2026-12-31",
+   "reviewed": "2027-01-01",
    "model": "opus medium"
   },
   "/regulation/page/42/": {
@@ -817,6 +817,15 @@
    "passed": true,
    "results": [],
    "reviewed": "2026-12-30",
+   "model": "opus medium"
+  },
+  "/regulation/page/43/": {
+   "version": "55d889b3dceb17d6d7c30f6bae31895beba626023bd3813c8055e67c6e9f7a19",
+   "sales_page": false,
+   "why_page": "This is a paginated news archive that lists regulation articles for readers, not a page built to get them to buy, book or ask.",
+   "passed": true,
+   "results": [],
+   "reviewed": "2027-01-01",
    "model": "opus medium"
   }
  },

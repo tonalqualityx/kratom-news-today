@@ -1,0 +1,49 @@
+{
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "schema": 1,
+  "outcome": "no_change",
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": "aaed1ce0-345f-4be6-94bc-05865a131d6c",
+  "route": "session",
+  "job": null,
+  "asked": "Checked inside the update on card 4eca52d5 and card 925e6394",
+  "checked_at": "2027-01-01T06:01:54Z",
+  "base": {
+    "commit": "5df23fdedbbafb309557fe049cc06425314b9762",
+    "source": "4c345f721b71d54fab62220fa9be59c9959f6aa8562f588130d8bab21d70fd91",
+    "how": "live-file"
+  },
+  "source": "4c345f721b71d54fab62220fa9be59c9959f6aa8562f588130d8bab21d70fd91",
+  "commit": "379fde26ffe2992134bb46ca9496d9777744d5ca",
+  "kinds": [],
+  "pages": [],
+  "needs": [],
+  "nothing_needed": "no_change",
+  "added": [],
+  "existing": [],
+  "fixed": [],
+  "scores": [],
+  "images": [],
+  "waived": [],
+  "audit_file": null,
+  "inside": [
+    {
+      "task_id": "4eca52d5-8e8a-4da0-8c25-22c64395e6b1",
+      "job": null,
+      "source": "de80a69670420cb2980cce5e58e5803fa48f0b5658ce1fe66dc2b1f50dd0346a",
+      "commit": "e4b4c30c9039b7ce729a418920f04d865acb22f4"
+    },
+    {
+      "task_id": "925e6394-762b-4c39-bc73-f8776398d7ce",
+      "job": null,
+      "source": "76735dfb80a1f344e9ddb7987d4572b7cf617f08806db23431415096eaf3a8fc",
+      "commit": "8982424b41a6e591b4ab782f79df2409c09232ff"
+    }
+  ],
+  "digest": "sha256:54ffd9d21f98f9d655f3dd1bb12e15e61f348f39c395531369fc65dbe314b109"
+}

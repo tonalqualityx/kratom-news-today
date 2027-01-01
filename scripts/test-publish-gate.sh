@@ -61,7 +61,8 @@ ANSWERS="$T/answers"              # one line per check: its exit code, then the 
 care() {
   local line; echo "$*" >> "$T/calls"
   case "$2" in
-    plan) echo "# the gate file now" > "$SITE_DIR/scripts/care_gate.py";;   # as care.py plan does with an old copy
+    plan) ls "$SITE_DIR/content/briefings" | grep -c 2026-12-26 >> "$T/in_site_at_plan"
+      echo "# the gate file now" > "$SITE_DIR/scripts/care_gate.py";;   # as care.py plan does with an old copy
     keep) return 0;;
     check)
       line=$(head -1 "$ANSWERS"); sed -i 1d "$ANSWERS"
@@ -141,6 +142,17 @@ is "a push that lost a race takes a new round" "$RESULT" "0|one|1"
 sed -i 's/^title: .*/title: "Story two has a title that goes on and on and on, far over the eighty characters allowed"/' "$T/posts/two/content.md"
 run "0 -" one two
 is "a story npm run validate refuses is held back" "$RESULT" "0|one|1"
+# The held story would have started a listing page (page 3 of a list of one): the plan must not name it.
+LIST_SIZE=1; : > "$T/in_site_at_plan"; run "0 -" one two; LIST_SIZE=""
+is "the plan leaves out the held story's page and the listing page it would have started" \
+  "$(grep '^care plan' "$T/calls" | grep -o -- '--new-page /[a-z0-9/]*' | awk '{print $2}' | xargs)" "/briefings/one/ /regulation/page/2/"
+is "nothing is kept for the held story or its listing page" "$(grep '^care keep' "$T/calls" | grep -cE '/briefings/two/|/page/3/')" "0"
+is "the plan is still made before the stories are in the site" "$(xargs < "$T/in_site_at_plan")" "0"
+is "the gate file the plan brought still goes out" "$(git -C "$T/origin.git" show main:scripts/care_gate.py)" "# the gate file now"
+cp "$T/two.md" "$T/posts/two/content.md"; sed -i 's/^tags:$/tags: [/' "$T/posts/two/content.md"
+run "0 -" one two
+is "a story whose frontmatter cannot be read does not stop the others" "$RESULT" "0|one|1"
+cp "$T/two.md" "$T/posts/two/content.md"
 
 # The pull that starts the run: a newer version of the script takes over, once.
 script_on_main() {   # script_on_main <its one line>: put it on origin's main from another clone

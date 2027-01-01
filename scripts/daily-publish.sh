@@ -656,24 +656,32 @@ plan_stories() {   # the plan comes before the stories are in the site; --late w
   done
 }
 
-# One round's commit: main as it is now, plus the stories in GOOD. Stories the validator names are held back.
+# The site copy back to main as it is now, with none of today's stories in it.
+reset_copy() {
+  git -C "$SITE_DIR" reset -q --hard origin/main && git -C "$SITE_DIR" clean -fdq content/briefings
+}
+# The stories in GOOD into the site copy, with links to any story not there taken out.
+copy_stories() {
+  local s f files=()
+  for s in "${GOOD[@]}"; do
+    f="$SITE_DIR/content/briefings/$(briefing_file "$s")"
+    cp "$TROUBADOR_POSTS/$s/content.md" "$f" || return 1
+    files+=("$f")
+  done
+  python3 "$SITE_DIR/scripts/settle-links.py" "$SITE_DIR" "${files[@]}" >> "$LOG_FILE" 2>&1
+}
+
+# One round's commit: main as it is now, plus the stories in GOOD. Stories the validator names are held back, and the
+# update is planned only after that, so the plan never names a held story's page or a listing page only it would start.
 prepare_site() {
-  local s f files out bad
-  git -C "$SITE_DIR" fetch -q origin main >> "$LOG_FILE" 2>&1 && git -C "$SITE_DIR" reset -q --hard origin/main || {
+  local s out bad
+  git -C "$SITE_DIR" fetch -q origin main >> "$LOG_FILE" 2>&1 && reset_copy || {
     log "ERROR: could not bring the site copy up to date."; return 1; }
   rm -f "$SITE_DIR/.wright/care/plan-$CARE_JOB.json"
   [ -d "$SITE_DIR/node_modules" ] || npm --prefix "$SITE_DIR" ci >> "$LOG_FILE" 2>&1 || { log "ERROR: npm ci failed."; return 1; }
-  plan_stories || plan_stories --late || { log "ERROR: the update check could not plan these stories."; return 1; }
   while :; do
     [ "${#GOOD[@]}" -gt 0 ] || return 2
-    git -C "$SITE_DIR" clean -fdq content/briefings
-    files=()
-    for s in "${GOOD[@]}"; do
-      f="$SITE_DIR/content/briefings/$(briefing_file "$s")"
-      cp "$TROUBADOR_POSTS/$s/content.md" "$f" || return 1
-      files+=("$f")
-    done
-    python3 "$SITE_DIR/scripts/settle-links.py" "$SITE_DIR" "${files[@]}" >> "$LOG_FILE" 2>&1 || return 1
+    reset_copy && copy_stories || return 1
     out=$(cd "$SITE_DIR" && node scripts/validate.js 2>&1) && break
     echo "$out" >> "$LOG_FILE"
     bad=0
@@ -684,6 +692,9 @@ prepare_site() {
     done
     [ "$bad" -eq 1 ] || { log "ERROR: npm run validate failed, and not on today's stories."; return 1; }
   done
+  reset_copy || return 1   # the plan is made on the site without the stories
+  plan_stories || plan_stories --late || { log "ERROR: the update check could not plan these stories."; return 1; }
+  copy_stories || return 1
   (cd "$SITE_DIR" && in_turn npm run build) >> "$LOG_FILE" 2>&1 || { log "ERROR: the site build failed with today's stories."; return 1; }
   # The home page's headline is the newest story. A second agent reads it once per version; the check asks for that.
   # Without --pages it reads only headlines the live site does not show yet, such as a new listing page's.

@@ -1,0 +1,210 @@
+{
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "schema": 1,
+  "outcome": "passed",
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": "57b6a4b2-8851-4b8b-b2c5-162aca82f3e8",
+  "route": "session",
+  "job": null,
+  "asked": "Daily publish plans the update after validation holds a story back",
+  "planned": "late",
+  "planned_at": "2027-01-01T06:07:10Z",
+  "checked_at": "2027-01-01T06:08:25Z",
+  "base": {
+    "commit": "6cf5ae7b1eacad9d98e0400a0c224c6b6825b930",
+    "source": "4c345f721b71d54fab62220fa9be59c9959f6aa8562f588130d8bab21d70fd91",
+    "how": "live-file"
+  },
+  "source": "91a38762782ec357871439ee37bca9e16c0809dea230b6ff8178423178351d17",
+  "commit": "de3dfdd41602ac16d3dbc330b972ae3954f4193b",
+  "kinds": [
+    {
+      "kind": "other",
+      "from": "plan"
+    }
+  ],
+  "pages": [],
+  "needs": [],
+  "nothing_needed": "no_page_changed",
+  "added": [],
+  "existing": [
+    {
+      "page": "/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "scores": [
+    {
+      "page": "/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": [],
+  "waived": [],
+  "audit_file": ".wright/audits/care-20270101T060825Z.json",
+  "checks": [
+    {
+      "name": "accessibility",
+      "tool": "axe-core",
+      "version": "4.11.1"
+    },
+    {
+      "name": "brand",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cached",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "headlines",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "image-fit",
+      "tool": "playwright",
+      "version": "1.60.0"
+    },
+    {
+      "name": "images",
+      "tool": "cwebp",
+      "version": "1.6.0"
+    },
+    {
+      "name": "lighthouse",
+      "tool": "lighthouse",
+      "version": "13.9.1"
+    },
+    {
+      "name": "promises",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "seo",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "text-over-image",
+      "tool": "playwright",
+      "version": "1.60.0"
+    }
+  ],
+  "machine": "bast",
+  "brand": {
+    "added": 0,
+    "existing": 14,
+    "fixed": 0,
+    "allowed": 0
+  },
+  "promises": [],
+  "digest": "sha256:4cbc7be8496b01d38f03f7e9430d9e7f2f8e3df3f5610e9c887e6f1e511ed267"
+}

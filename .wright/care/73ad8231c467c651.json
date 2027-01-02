@@ -1,0 +1,521 @@
+{
+  "tool": "wright-care",
+  "tool_version": "1.0.0",
+  "schema": 1,
+  "outcome": "passed",
+  "site": {
+    "citadel_site_id": "0d518d85-7e75-4cc9-9d25-ee3ea03f168b",
+    "repo": "tonalqualityx/kratom-news-today",
+    "live_url": "https://kratomnewstoday.com"
+  },
+  "task_id": "ee400e05-9e8d-448a-894f-0e0ca120466c",
+  "route": "session",
+  "job": null,
+  "asked": "Fix three dead source links in three briefings; correct the sentence about the Hamilton Morris documentary release",
+  "planned": "before",
+  "planned_at": "2027-01-02T12:09:07Z",
+  "checked_at": "2027-01-02T12:12:10Z",
+  "base": {
+    "commit": "34f688f2e79a60165da007acde5fab25c300c843",
+    "source": "9e4ef24798b838d092c90a1c45b91e59df03354749b9581a7476110c3c92bd34",
+    "how": "live-file"
+  },
+  "source": "73ad8231c467c651f4460124fcae591fee2c9fe49662d949867cf40f595e959e",
+  "commit": "252142f06deb07fa57cce88c9aa6563e66ebb38a",
+  "kinds": [
+    {
+      "kind": "link",
+      "from": "plan"
+    },
+    {
+      "kind": "text-fix",
+      "from": "plan"
+    }
+  ],
+  "pages": [
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "change": "changed",
+      "checked": "full"
+    },
+    {
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "change": "changed",
+      "checked": "full"
+    }
+  ],
+  "needs": [
+    {
+      "id": "link-names:/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "need": "link-names",
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "need": "link-names",
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "need": "link-names",
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    }
+  ],
+  "nothing_needed": null,
+  "added": [],
+  "existing": [
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "scores": [
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": [],
+  "waived": [],
+  "audit_file": ".wright/audits/care-20270102T121210Z.json",
+  "checks": [
+    {
+      "name": "accessibility",
+      "tool": "axe-core",
+      "version": "4.11.1"
+    },
+    {
+      "name": "brand",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cached",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "headlines",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "image-fit",
+      "tool": "playwright",
+      "version": "1.60.0"
+    },
+    {
+      "name": "images",
+      "tool": "cwebp",
+      "version": "1.6.0"
+    },
+    {
+      "name": "lighthouse",
+      "tool": "lighthouse",
+      "version": "13.9.1"
+    },
+    {
+      "name": "promises",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "seo",
+      "tool": "wright-care",
+      "version": "1.0.0"
+    },
+    {
+      "name": "text-over-image",
+      "tool": "playwright",
+      "version": "1.60.0"
+    }
+  ],
+  "machine": "bast",
+  "brand": {
+    "added": 0,
+    "existing": 14,
+    "fixed": 0,
+    "allowed": 0
+  },
+  "promises": [
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "30-day statutory waiting period ended August 5",
+      "on": [
+        "/briefings/acmt-position-statement-restrict-nonprescription-7oh-sales/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "August 5, the earliest date the order could issue",
+      "on": [
+        "/briefings/dea-7oh-temporary-scheduling-order-still-unpublished/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "August 5, the statutory earliest date",
+      "on": [
+        "/briefings/lftd-partners-10q-7oh-scheduling-revenue-risk/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "DEA's pending temporary Schedule I action",
+      "on": [
+        "/briefings/north-dakota-special-session-four-kratom-bills/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "Federal Comment Window on 7-OH Scheduling Closes, With DEA Order Possible as Soon as August 5",
+      "on": [
+        "/briefings/acmt-position-statement-restrict-nonprescription-7oh-sales/",
+        "/briefings/aka-warns-pseudoindoxyl-scheduling-could-reach-natural-leaf/",
+        "/briefings/baltimore-sues-kratom-manufacturers-deceptive-marketing/",
+        "/briefings/case-report-documents-opioid-like-7oh-withdrawal/",
+        "/briefings/dare-county-kratom-ordinance-minnesota-age-21/",
+        "/briefings/dea-7oh-temporary-scheduling-order-still-unpublished/",
+        "/briefings/florida-toddler-death-kratom-manslaughter-charges/",
+        "/briefings/hhs-7oh-threshold-comment-period-closes-30000-comments/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "Federal Comment Window on 7-OH Scheduling Closes, With DEA Order Possible as Soon as August 5",
+      "on": [
+        "/archive/page/19/",
+        "/regulation/page/35/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "The public comment windows closed on July 31",
+      "on": [
+        "/briefings/florida-toddler-death-kratom-manslaughter-charges/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "The public comment windows closed on July 31",
+      "on": [
+        "/briefings/north-dakota-kratom-deaths-emergency-rules/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "can issue any day on or after August 5",
+      "on": [
+        "/briefings/baltimore-sues-kratom-manufacturers-deceptive-marketing/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "can issue any day on or after August 5",
+      "on": [
+        "/briefings/aka-warns-pseudoindoxyl-scheduling-could-reach-natural-leaf/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "could not issue before August 5 by statute",
+      "on": [
+        "/briefings/dare-county-kratom-ordinance-minnesota-age-21/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "earlier comment window on the proposal closed July 31",
+      "on": [
+        "/briefings/hhs-extends-7oh-comment-period-september-10/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "earliest date a temporary order could take effect",
+      "on": [
+        "/briefings/north-dakota-lawmakers-favor-kratom-regulation-over-ban/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "earliest date a temporary scheduling order could take effect",
+      "on": [
+        "/briefings/missouri-ag-bars-green-dragon-kratom-7oh-sales/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "earliest date an order could take effect",
+      "on": [
+        "/briefings/pennsylvania-7oh-enforcement-san-diego-smoke-shop-lawsuit/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "federal comment window closed at the start of August",
+      "on": [
+        "/briefings/massachusetts-emergency-order-all-kratom-schedule-one/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "its earliest possible effective date is August 5",
+      "on": [
+        "/briefings/north-dakota-executive-order-bans-all-kratom/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "moved in July to place temporarily in Schedule I",
+      "on": [
+        "/briefings/north-dakota-working-group-kratom-testimony-bill-deadline/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "statutory earliest date for the final order arrived August 5",
+      "on": [
+        "/briefings/case-report-documents-opioid-like-7oh-withdrawal/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "words": "the original comment window closed July 31",
+      "on": [
+        "/briefings/hhs-7oh-threshold-comment-period-closes-30000-comments/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "words": "Global Kratom Coalition Promotes a Missouri Medicine Review by Mark S. Gold and Nicole M. Avena, 'Kratom in Clinical Pra",
+      "on": [
+        "/briefings/frontiers-in-pharmacology-defining-kratom-perspective-grundmann-mccurdy-brown-four-product-categories-40-mg-mitragynine-per-serving-0-01-percent-7oh-leaf-ceiling-global-kratom-coalition-blanket-bans/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "words": "Global Kratom Coalition Promotes a Missouri Medicine Review by Mark S. Gold and Nicole M. Avena, 'Kratom in Clinical Pra",
+      "on": [
+        "/archive/page/12/",
+        "/science/page/6/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "words": "a Missouri Medicine review by Mark S. Gold and Nicole M. Avena",
+      "on": [
+        "/briefings/frontiers-in-pharmacology-defining-kratom-perspective-grundmann-mccurdy-brown-four-product-categories-40-mg-mitragynine-per-serving-0-01-percent-7oh-leaf-ceiling-global-kratom-coalition-blanket-bans/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "words": "Judge Pauses Philadelphia Kratom Ban for Some Stores",
+      "on": [
+        "/briefings/huntington-beach-california-bans-kratom-sales-advertising-distribution-orange-county-fountain-valley-2-percent-7oh-daily-pilot/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "words": "Judge Pauses Philadelphia Kratom Ban for Some Stores",
+      "on": [
+        "/archive/",
+        "/business/",
+        "/regulation/page/2/"
+      ],
+      "result": "holds"
+    },
+    {
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "words": "blocked that city from enforcing its kratom ban",
+      "on": [
+        "/briefings/huntington-beach-california-bans-kratom-sales-advertising-distribution-orange-county-fountain-valley-2-percent-7oh-daily-pilot/"
+      ],
+      "result": "holds"
+    }
+  ],
+  "digest": "sha256:73736ff8d1c41c406286d0e1d2599ee715c2da494ee0a28a2ebca79253af6537"
+}

@@ -1,0 +1,209 @@
+{
+  "framed_note": null,
+  "changed": [
+    [
+      "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "changed"
+    ],
+    [
+      "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "changed"
+    ],
+    [
+      "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "changed"
+    ]
+  ],
+  "full": [
+    "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+    "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+    "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/"
+  ],
+  "added": [],
+  "problems": [],
+  "needs": [
+    {
+      "id": "link-names:/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "need": "link-names",
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "need": "link-names",
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    },
+    {
+      "id": "link-names:/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "need": "link-names",
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "group": "accessibility",
+      "from": "plan",
+      "answer": "done",
+      "before": null,
+      "after": null,
+      "why": null
+    }
+  ],
+  "existing": [
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "check": "title",
+      "group": "search",
+      "title": "the page title is over 80 characters",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0a130d is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #0d1911 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #21422b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #2b6cb0 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #4a5568 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #aeb8af is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #eef0ea is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f3c333 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #f59e0b is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fad350 is not one of the site's own",
+      "count": 2
+    },
+    {
+      "page": "site",
+      "check": "brand-color",
+      "group": "brand",
+      "title": "color #fef3c7 is not one of the site's own",
+      "count": 1
+    },
+    {
+      "page": "site",
+      "check": "brand-font",
+      "group": "brand",
+      "title": "font roboto is not one of the site's own",
+      "count": 1
+    }
+  ],
+  "fixed": [],
+  "waived": [],
+  "scores": [
+    {
+      "page": "/briefings/7oh-comment-window-closes-dea-order-august-5/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/global-kratom-coalition-missouri-medicine-review-gold-avena-kratom-in-clinical-practice-natural-leaf-concentrated-synthetic-7oh/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    },
+    {
+      "page": "/briefings/philadelphia-judge-kisielewski-preliminary-injunction-pauses-kratom-ban-cbd-kratom-pennsylvania-healthy-alternatives-association-natural-leaf-inquirer/",
+      "before": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      },
+      "after": {
+        "performance": 100,
+        "accessibility": 100,
+        "best_practices": 100,
+        "seo": 100
+      }
+    }
+  ],
+  "images": []
+}

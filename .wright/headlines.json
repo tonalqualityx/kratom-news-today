@@ -793,12 +793,12 @@
    "model": "opus medium"
   },
   "/": {
-   "version": "cddd576caee2a5531d8693806d02fd72bb37511e7aa71ec0cdcae28e5e7271f1",
+   "version": "7f0d5d4bec2822b951fd86e90cf4c5dfd733e110e8d734fd876d6f3a1e96cce4",
    "sales_page": false,
-   "why_page": "It is the home page of a news publication whose job is to get visitors reading kratom news briefings, with a newsletter signup and labeled sponsor ads as secondary elements rather than an offer of its own to buy or book.",
+   "why_page": "This is the home page of a news site whose job is to get visitors to read kratom news briefings, with a newsletter signup and sponsored ads as secondary items, not to sell its own product or service.",
    "passed": true,
    "results": [],
-   "reviewed": "2027-01-01",
+   "reviewed": "2027-01-02",
    "model": "opus medium"
   },
   "/regulation/page/42/": {
@@ -820,12 +820,12 @@
    "model": "opus medium"
   },
   "/regulation/page/43/": {
-   "version": "55d889b3dceb17d6d7c30f6bae31895beba626023bd3813c8055e67c6e9f7a19",
+   "version": "6d548f958e9f6cebea0044ffaaa66a6be149c47a573c348446056ba6e06d2808",
    "sales_page": false,
-   "why_page": "This is a paginated news archive that lists regulation articles for readers, not a page built to get them to buy, book or ask.",
+   "why_page": "This is a paginated news archive listing regulation articles on a news site, so its job is to help readers find and read stories, not to get them to buy, book or ask.",
    "passed": true,
    "results": [],
-   "reviewed": "2027-01-01",
+   "reviewed": "2027-01-02",
    "model": "opus medium"
   }
  },

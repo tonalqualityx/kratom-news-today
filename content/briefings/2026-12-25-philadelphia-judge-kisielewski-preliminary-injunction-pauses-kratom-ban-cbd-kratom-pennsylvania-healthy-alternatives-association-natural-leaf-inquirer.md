@@ -26,8 +26,8 @@ sources:
     published: "2026-12-24"
     excerpt: "Common Pleas Judge Brian R. Kisielewski enjoined enforcement of the city's ban against three CBD Kratom stores and members of the Pennsylvania Healthy Alternatives Association, allowing sales of natural leaf kratom under age, labeling, and testing rules."
   - title: "CBD Kratom Resumes Natural-Leaf Kratom Sales in Philadelphia Following Court Order"
-    url: "https://finance.yahoo.com/healthcare/articles/cbd-kratom-resumes-natural-leaf-211600288.html"
-    publisher: "CBD Kratom (PR Newswire, via Yahoo Finance)"
+    url: "https://www.prnewswire.com/news-releases/cbd-kratom-resumes-natural-leaf-kratom-sales-in-philadelphia-following-court-order-302974917.html"
+    publisher: "CBD Kratom (PR Newswire)"
     published: "2026-12-24"
     excerpt: "The company said a preliminary injunction dated December 21, 2026 lets covered sellers offer natural leaf products with no synthetic alkaloids and no more than 2% 7-OH in the alkaloid fraction."
   - title: "Philadelphia's kratom ban, hemp restrictions take effect Thursday: Here's what we know"
@@ -66,7 +66,7 @@ Which other stores are covered is unclear. The association's membership list is 
 
 Common Pleas Judge Brian R. Kisielewski issued the preliminary injunction. Covered stores must follow the ordinance's age, labeling, and testing requirements, the Inquirer reported.
 
-CBD Kratom described the terms in a [December 24 press release](https://finance.yahoo.com/healthcare/articles/cbd-kratom-resumes-natural-leaf-211600288.html). The company said covered sellers may not sell to anyone under 21 or offer products with synthetic alkaloids or synthetically derived compounds. It said 7-hydroxymitragynine (7-OH) is limited to what occurs naturally in the leaf and may not exceed 2 percent of a product's alkaloid fraction. Each product must be tested by an accredited, independent third-party laboratory, according to the release.
+CBD Kratom described the terms in a [December 24 press release](https://www.prnewswire.com/news-releases/cbd-kratom-resumes-natural-leaf-kratom-sales-in-philadelphia-following-court-order-302974917.html). The company said covered sellers may not sell to anyone under 21 or offer products with synthetic alkaloids or synthetically derived compounds. It said 7-hydroxymitragynine (7-OH) is limited to what occurs naturally in the leaf and may not exceed 2 percent of a product's alkaloid fraction. Each product must be tested by an accredited, independent third-party laboratory, according to the release.
 
 Under the terms the company described, concentrated and synthetic 7-OH products are not covered by the order. Leaf that carries only trace natural 7-OH is not subject to the Drug Enforcement Administration's [temporary Schedule I controls that began December 9][dea-7oh-mgpi-schedule-i-orders-take-effect-december-9-federal-register-raleigh-retailers-wral-stateline-901-poison-center-reports-new-jersey-s2271], [Stateline reported](https://stateline.org/2026/12/08/federal-ban-on-potent-7-oh-other-kratom-derivatives-takes-effect-nationwide/).
 

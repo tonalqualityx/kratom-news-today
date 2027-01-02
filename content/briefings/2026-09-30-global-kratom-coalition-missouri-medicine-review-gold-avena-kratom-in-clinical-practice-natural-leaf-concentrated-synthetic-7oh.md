@@ -22,11 +22,11 @@ sources:
     publisher: "Global Kratom Coalition via GlobeNewswire"
     published: "2026-09-30"
     excerpt: "'Physicians, regulators and consumers need to know whether they are discussing natural kratom leaf or a concentrated synthetic 7-OH product,' said Dr. Avena. Matthew Lowe, executive director of the Global Kratom Coalition, said the review 'gives clinicians a clear framework: ask what product a patient used, document it precisely.'"
-  - title: "New Medical Review Urges Physicians to Distinguish Natural Kratom Leaf from High-Potency Synthetic Products"
-    url: "https://www.rutlandherald.com/features/health/new-medical-review-urges-physicians-to-distinguish-natural-kratom-leaf-from-high-potency-synthetic-products/article_5b65bee4-7fef-5526-80f8-b8833117dbfd.html"
-    publisher: "Global Kratom Coalition release, syndicated by the Rutland Herald"
+  - title: "New Medical Review Urges Physicians to Distinguish Natural Kratom Leaf From High-Potency Synthetic Products"
+    url: "https://pinionnewswire.com/press-release/new-medical-review-urges-physicians-to-distinguish-natural-kratom-leaf-from-high-potency-synthetic-products/"
+    publisher: "Global Kratom Coalition (Pinion Newswire)"
     published: "2026-09-29"
-    excerpt: "Washington, DC, September 29, 2026. The review, 'Kratom in Clinical Practice: What Physicians Need to Know,' by Mark S. Gold, M.D., and Nicole M. Avena, Ph.D., appears in Missouri Medicine, the peer-reviewed journal of the Missouri State Medical Association."
+    excerpt: "The release, dated September 29, 2026, says 'Kratom in Clinical Practice: What Physicians Need to Know,' by Mark S. Gold, M.D., and Nicole M. Avena, Ph.D., appears in Missouri Medicine, the peer-reviewed journal of the Missouri State Medical Association."
   - title: "Kratom in Clinical Practice: What Physicians Need to Know"
     url: "https://pubmed.ncbi.nlm.nih.gov/42757335/"
     publisher: "Missouri Medicine (PubMed record)"
@@ -44,7 +44,7 @@ herald_options_snapshot:
   embedding_model: "text-embedding-3-small"
 ---
 
-The Global Kratom Coalition is circulating a peer-reviewed clinical review that argues physicians cannot assess a kratom-related case without first establishing whether the patient used natural leaf or a concentrated 7-hydroxymitragynine (7-OH) product, according to a [release the coalition distributed through GlobeNewswire](https://www.globenewswire.com/news-release/2026/09/30/3371512/0/en/global-kratom-coalition-highlights-new-medical-review-on-natural-vs-synthetic-kratom-products.html) on September 30, 2026. A version of the same release carrying a September 29 Washington dateline [ran in the Rutland Herald](https://www.rutlandherald.com/features/health/new-medical-review-urges-physicians-to-distinguish-natural-kratom-leaf-from-high-potency-synthetic-products/article_5b65bee4-7fef-5526-80f8-b8833117dbfd.html) and other outlets a day earlier.
+The Global Kratom Coalition is circulating a peer-reviewed clinical review that argues physicians cannot assess a kratom-related case without first establishing whether the patient used natural leaf or a concentrated 7-hydroxymitragynine (7-OH) product, according to a [release the coalition distributed through GlobeNewswire](https://www.globenewswire.com/news-release/2026/09/30/3371512/0/en/global-kratom-coalition-highlights-new-medical-review-on-natural-vs-synthetic-kratom-products.html) on September 30, 2026. A version of the same release, dated September 29, [ran on Pinion Newswire](https://pinionnewswire.com/press-release/new-medical-review-urges-physicians-to-distinguish-natural-kratom-leaf-from-high-potency-synthetic-products/) and other outlets a day earlier.
 
 The paper, ["Kratom in Clinical Practice: What Physicians Need to Know,"](https://pubmed.ncbi.nlm.nih.gov/42757335/) appears in the July-August 2026 issue of Missouri Medicine, the journal of the Missouri State Medical Association, at volume 123, issue 4, pages 292 to 297, according to its PubMed record, which lists a first publication date of July 1, 2026 and a free full text in PubMed Central. The authors are Mark S. Gold, a professor of neuroscience and psychiatry at the University of Florida College of Medicine, and Nicole M. Avena, an associate professor of neuroscience at the Icahn School of Medicine at Mount Sinai. The review has been available for roughly three months; the coalition's promotion of it is the new development, and it follows [law enforcement records in the Ole Miss death investigations][lafayette-county-affidavit-smax-pseudo-dhm-tablets-both-ole-miss-scenes-7oh-preliminary-mgm-15-untested-aka-students-should-have-been-warned] in which, according to a Lafayette County Metro Narcotics affidavit, the products found at the scenes were packaged tablets labeled as pseudo-DHM, with preliminary testing finding 7-OH in some pills, and not natural leaf kratom; investigators have said no link to the deaths has been confirmed.
 
